@@ -46,9 +46,9 @@ const MS = ({ part: g }) => {
         [A, T] = k.useState(0);
       if (!v.length) return null;
       const X = v.length,
-        Y = Math.max(1, Math.ceil(X / $b)),
-        z = A * $b,
-        N = v.slice(z, z + $b),
+        Y = Math.max(1, Math.ceil(X / Kb)),
+        z = A * Kb,
+        N = v.slice(z, z + Kb),
         G = v.reduce((H, L, M) => {
           const Q = `q_${L.id}_${M}`;
           return (

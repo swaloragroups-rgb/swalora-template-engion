@@ -6,6 +6,7 @@ import it from "../components/ActivityFooter.tsx";
 
 const k = React;
 const f = { jsx, jsxs, Fragment };
+const Yb = 4;
 
 const DA = () => {
       const g = window.QUIZ_DATA,
