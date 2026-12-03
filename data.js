@@ -1551,17 +1551,17 @@ window.QUIZ_DATA = {
             { label: "f", text: "Dan loves art." }
         ],
         items: [
-            { id: 1, image: "/images/1.png", correct: "e" },
-            { id: 2, image: "/images/2.png", correct: "b" },
-            { id: 3, image: "/images/3.png", correct: "c" },
-            { id: 4, image: "/images/4.png", correct: "a" }
+            { id: 1, image: "./images/1.png", correct: "e" },
+            { id: 2, image: "./images/2.png", correct: "b" },
+            { id: 3, image: "./images/3.png", correct: "c" },
+            { id: 4, image: "./images/4.png", correct: "a" }
         ]
     },
 
     ability_chart_fill: {
         titlePrefix: "B",
         title: "Complete the sentences about what Vijay, Padma and Maya can and cannot do. Use the chart below.",
-        chartImage: "/images/image.png",
+        chartImage: "./images/image.png",
         questions: [
             { id: 1, textBefore: "Vijay", textAfter: "cut vegetables.", answer: "cannot" },
             { id: 2, textBefore: "Padma", textAfter: "clean the table.", answer: "can" },
@@ -1803,10 +1803,10 @@ window.QUIZ_DATA = {
         titlePrefix: "A",
         title: "Listen and number.",
         questions: [
-            { id: 1, image: "/images/1.png", correct: "b" },
-            { id: 2, image: "/images/2.png", correct: "a" },
-            { id: 3, image: "/images/3.png", correct: "d" },
-            { id: 4, image: "/images/4.png", correct: "c" },
+            { id: 1, image: "./images/1.png", correct: "b" },
+            { id: 2, image: "./images/2.png", correct: "a" },
+            { id: 3, image: "./images/3.png", correct: "d" },
+            { id: 4, image: "./images/4.png", correct: "c" },
         ]
     },
 
@@ -1830,40 +1830,40 @@ window.QUIZ_DATA = {
                 id: 1,
                 before: "They", options: ["am", "are"], after: "brothers.", correctWord: "are",
                 images: [
-                    { id: "a", src: "/images/q1a.png", correct: false },
-                    { id: "b", src: "/images/q1b.png", correct: true }
+                    { id: "a", src: "./images/q1a.png", correct: false },
+                    { id: "b", src: "./images/q1b.png", correct: true }
                 ]
             },
             {
                 id: 2,
                 before: "The cat", options: ["is", "am"], after: "black.", correctWord: "is",
                 images: [
-                    { id: "a", src: "/images/q2a.png", correct: true },
-                    { id: "b", src: "/images/q2b.png", correct: false }
+                    { id: "a", src: "./images/q2a.png", correct: true },
+                    { id: "b", src: "./images/q2b.png", correct: false }
                 ]
             },
             {
                 id: 3,
                 before: "You", options: ["is", "are"], after: "eight.", correctWord: "are",
                 images: [
-                    { id: "a", src: "/images/q3a.png", correct: false },
-                    { id: "b", src: "/images/q3b.png", correct: true }
+                    { id: "a", src: "./images/q3a.png", correct: false },
+                    { id: "b", src: "./images/q3b.png", correct: true }
                 ]
             },
             {
                 id: 4,
                 before: "The cat", options: ["is", "am"], after: "black.", correctWord: "is",
                 images: [
-                    { id: "a", src: "/images/q2a.png", correct: true },
-                    { id: "b", src: "/images/q2b.png", correct: false }
+                    { id: "a", src: "./images/q2a.png", correct: true },
+                    { id: "b", src: "./images/q2b.png", correct: false }
                 ]
             },
             {
                 id: 5,
                 before: "You", options: ["is", "are"], after: "eight.", correctWord: "are",
                 images: [
-                    { id: "a", src: "/images/q3a.png", correct: false },
-                    { id: "b", src: "/images/q3b.png", correct: true }
+                    { id: "a", src: "./images/q3a.png", correct: false },
+                    { id: "b", src: "./images/q3b.png", correct: true }
                 ]
             }
         ]
