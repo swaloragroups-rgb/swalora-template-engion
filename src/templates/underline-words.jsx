@@ -13,7 +13,7 @@ const cN = () => {
       const g = window.QUIZ_DATA,
         d = g.underline_words,
         p = d?.title || g.title || "",
-        v = d?.titlePrefix || g.description || "",
+        v = d?.titlePrefix || g.titlePrefix || "",
         b = d?.questions || [],
         [w, _] = k.useState(0),
         [U, A] = k.useState({}),

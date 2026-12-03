@@ -57,7 +57,7 @@ const rN = () => {
           f.jsx("h2", {
             className:
               "text-[24px] font-semibold text-center mb-10 text-[var(--theme-color)]",
-            children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.matching_text_number?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.matching_text_number?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), "Drag the numbers and drop them in the correct boxes."] }),
+            children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.matching_text_number?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.matching_text_number?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), window.QUIZ_DATA?.title || "Drag the numbers and drop them in the correct boxes."] }),
           }),
           f.jsxs("div", {
             className: "grid md:grid-cols-2 gap-6 flex-1",

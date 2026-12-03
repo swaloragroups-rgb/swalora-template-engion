@@ -241,7 +241,7 @@ var US = {
             "h-10 bg-[var(--theme-color-active)] text-white flex items-center px-8 shrink-0",
           children: f.jsx("h1", {
             className: "text-[15px] font-bold",
-            children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), "Word List"] }),
+            children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), g?.title || "Word List"] }),
           }),
         }),
         f.jsx("div", {
