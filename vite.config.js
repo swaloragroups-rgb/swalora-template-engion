@@ -57,20 +57,6 @@ const PRODUCTION_INDEX_HTML = `<!doctype html>
 </html>
 `;
 
-function copyDirRecursive(src, dst) {
-  if (!fs.existsSync(src)) return;
-  fs.mkdirSync(dst, { recursive: true });
-  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
-    const srcPath = path.join(src, entry.name);
-    const dstPath = path.join(dst, entry.name);
-    if (entry.isDirectory()) {
-      copyDirRecursive(srcPath, dstPath);
-    } else {
-      fs.copyFileSync(srcPath, dstPath);
-    }
-  }
-}
-
 function emitProductionShellPlugin() {
   return {
     name: "emit-production-shell",
@@ -78,12 +64,6 @@ function emitProductionShellPlugin() {
       const distDir = path.resolve(__dirname, "dist");
       if (fs.existsSync(distDir)) {
         fs.writeFileSync(path.join(distDir, "index.html"), PRODUCTION_INDEX_HTML, "utf-8");
-        const dataJs = path.resolve(__dirname, "data.js");
-        if (fs.existsSync(dataJs)) {
-          fs.copyFileSync(dataJs, path.join(distDir, "data.js"));
-        }
-        copyDirRecursive(path.resolve(__dirname, "images"), path.join(distDir, "images"));
-        copyDirRecursive(path.resolve(__dirname, "audios"), path.join(distDir, "audios"));
       }
     },
   };
@@ -96,7 +76,8 @@ export default defineConfig({
       plugins: [],
     },
   },
-  publicDir: false,
+  // Static quiz data and media live in public/ and are copied to dist as-is.
+  publicDir: "public",
   build: {
     outDir: "dist",
     emptyOutDir: true,

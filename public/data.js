@@ -70,47 +70,47 @@ window.QUIZ_DATA = {
             {
                 "id": 7,
                 "word": "global village",
-                "audio": "audios/global village.mp3"
+                "audio": "./audio/global village.mp3"
             },
             {
                 "id": 8,
                 "word": "hackers",
-                "audio": "audios/hackers.mp3"
+                "audio": "./audio/hackers.mp3"
             },
             {
                 "id": 9,
                 "word": "philosopher",
-                "audio": "audios/philosopher.mp3"
+                "audio": "./audio/philosopher.mp3"
             },
             {
                 "id": 10,
                 "word": "potential",
-                "audio": "audios/potential.mp3"
+                "audio": "./audio/potential.mp3"
             },
             {
                 "id": 11,
                 "word": "prediction",
-                "audio": "audios/prediction.mp3"
+                "audio": "./audio/prediction.mp3"
             },
             {
                 "id": 12,
                 "word": "revolution",
-                "audio": "audios/revolution.mp3"
+                "audio": "./audio/revolution.mp3"
             },
             {
                 "id": 13,
                 "word": "snail mail",
-                "audio": "audios/snail mail.mp3"
+                "audio": "./audio/snail mail.mp3"
             },
             {
                 "id": 14,
                 "word": "streaming",
-                "audio": "audios/streaming.mp3"
+                "audio": "./audio/streaming.mp3"
             },
             {
                 "id": 15,
                 "word": "town square",
-                "audio": "audios/town square.mp3"
+                "audio": "./audio/town square.mp3"
             }
         ]
     },
@@ -1901,3 +1901,27 @@ window.QUIZ_DATA = {
     },
 
 };
+
+// Resolve media relative to this data file. This keeps assets working both
+// from /public during development and from the generated dist/ deployment.
+(() => {
+    const scriptUrl = document.currentScript?.src || window.location.href;
+    const mediaPrefixes = ["./images/", "images/", "./audio/", "audio/"];
+
+    const resolveMedia = (value) => {
+        if (typeof value !== "string" || !mediaPrefixes.some((prefix) => value.startsWith(prefix))) {
+            return value;
+        }
+        return new URL(value, scriptUrl).href;
+    };
+
+    const walk = (value) => {
+        if (Array.isArray(value)) return value.map(walk);
+        if (value && typeof value === "object") {
+            Object.keys(value).forEach((key) => { value[key] = walk(value[key]); });
+        }
+        return resolveMedia(value);
+    };
+
+    window.QUIZ_DATA = walk(window.QUIZ_DATA);
+})();

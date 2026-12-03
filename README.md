@@ -4,7 +4,24 @@ React + TypeScript + Vite + Tailwind CSS v4 interactive template engine.
 
 ## How It Works
 
-`index.html` loads `data.js` (`window.QUIZ_DATA`), and `src/App.tsx` reads `window.QUIZ_DATA.type` and renders the matching template (one template at a time). Both `ActivityTypesEnum` values (e.g. `"alphabetical-sentence"`) and `data.js` object keys (e.g. `"alphabetical_sentence"`, `"fib_with_img"`) are supported.
+`public/data.js` provides `window.QUIZ_DATA`, and `src/App.tsx` renders the selected template. The left **Choose Template** sidebar lets users switch between all registered activity templates without reloading the page. Both `ActivityTypesEnum` values (e.g. `"alphabetical-sentence"`) and data keys (e.g. `"alphabetical_sentence"`, `"fib_with_img"`) are supported.
+
+## Project Structure
+
+```text
+public/
+  data.js       # Quiz content and media references
+  images/       # Static image assets
+  audio/        # Static audio assets
+src/
+  components/   # Shared UI such as the template sidebar
+  templates/    # Individual activity templates
+  styles/       # Global application styles
+  App.tsx       # Workspace layout and template switching
+  main.tsx      # React entry point
+```
+
+Vite copies everything in `public/` into the production output. The data file resolves media relative to its own URL, so the same structure works in local development, the build output, and GitHub Pages.
 
 ## Commands
 

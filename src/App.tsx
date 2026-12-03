@@ -1,4 +1,5 @@
 import React from "react";
+import TemplateSidebar from "./components/TemplateSidebar.tsx";
 import { TEMPLATE_RENDERERS } from "./templates/index.tsx";
 
 declare global {
@@ -28,22 +29,21 @@ function findTemplateRenderer(typeValue: string) {
   return matchedKey ? TEMPLATE_RENDERERS[matchedKey] : undefined;
 }
 
-export default function App() {
-  const quizData = typeof window !== "undefined" ? window.QUIZ_DATA : undefined;
+function QuizWorkspace({
+  quizData,
+}: {
+  quizData: NonNullable<Window["QUIZ_DATA"]>;
+}) {
+  const [activeType, setActiveType] = React.useState(quizData.type || "");
 
-  if (!quizData) {
-    return (
-      <div className="w-full h-screen flex items-center justify-center bg-[#f5f5f5] font-['Poppins',sans-serif]">
-        <p className="text-slate-500 text-lg">
-          No quiz data found. Make sure{" "}
-          <code className="bg-slate-100 px-2 py-0.5 rounded text-sm">data.js</code>{" "}
-          is loaded.
-        </p>
-      </div>
-    );
-  }
+  const handleTemplateChange = (nextType: string) => {
+    // Keep legacy templates that read window.QUIZ_DATA in sync with React.
+    if (window.QUIZ_DATA) {
+      window.QUIZ_DATA.type = nextType;
+    }
+    setActiveType(nextType);
+  };
 
-  const activeType = quizData.type || "";
   const renderTemplate = findTemplateRenderer(activeType);
 
   if (!renderTemplate) {
@@ -59,5 +59,32 @@ export default function App() {
     );
   }
 
-  return <React.Fragment key={activeType}>{renderTemplate(quizData)}</React.Fragment>;
+  return (
+    <div className="flex min-h-screen flex-col bg-slate-50 lg:flex-row">
+      <TemplateSidebar activeType={activeType} onSelect={handleTemplateChange} />
+      <main className="min-w-0 flex-1 overflow-x-hidden bg-white">
+        <React.Fragment key={activeType}>
+          {renderTemplate({ ...quizData, type: activeType })}
+        </React.Fragment>
+      </main>
+    </div>
+  );
+}
+
+export default function App() {
+  const quizData = typeof window !== "undefined" ? window.QUIZ_DATA : undefined;
+
+  if (!quizData) {
+    return (
+      <div className="flex h-screen w-full items-center justify-center bg-[#f5f5f5] font-['Poppins',sans-serif]">
+        <p className="text-lg text-slate-500">
+          No quiz data found. Make sure{" "}
+          <code className="rounded bg-slate-100 px-2 py-0.5 text-sm">data.js</code>{" "}
+          is loaded.
+        </p>
+      </div>
+    );
+  }
+
+  return <QuizWorkspace quizData={quizData} />;
 }
