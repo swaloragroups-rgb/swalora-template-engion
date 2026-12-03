@@ -40,7 +40,7 @@ const mN = ({ data: g }) => {
               f.jsx("div", {
                 className: "mb-4 text-center",
                 children: f.jsx("h2", {
-                  className: "text-[#333333] font-bold text-[20px]",
+                  className: "text-[var(--theme-text)] font-bold text-[20px]",
                   children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
@@ -56,7 +56,7 @@ const mN = ({ data: g }) => {
                       children: [
                         f.jsx("div", {
                           className:
-                            "w-6 h-6 shrink-0 bg-[#f8c12a] text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm mt-0.5",
+                            "w-6 h-6 shrink-0 bg-[var(--theme-primary)] text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm mt-0.5",
                           children: L.id,
                         }),
                         f.jsxs("div", {
@@ -69,7 +69,7 @@ const mN = ({ data: g }) => {
                                   "div",
                                   {
                                     className:
-                                      "bg-[#d1e9f0] px-3 py-0.5 rounded-full text-[#333] font-medium text-[16px] shadow-sm",
+                                      "bg-[var(--theme-primary-soft)] px-3 py-0.5 rounded-full text-[var(--theme-text)] font-medium text-[16px] shadow-sm",
                                     children: j,
                                   },
                                   J,
@@ -92,7 +92,7 @@ const mN = ({ data: g }) => {
                                           Y(Q, J, Z.target.value),
                                         disabled: T,
                                         className: `w-full max-w-[120px] border-b-2 border-dotted text-center outline-none transition-all text-[16px] py-0.5 font-bold
-                              ${T ? (C ? "text-emerald-600 border-emerald-500 bg-emerald-50/50" : "text-red-600 border-red-500 bg-red-50/50") : "border-gray-400 focus:border-[var(--theme-color)] text-slate-700 bg-transparent"}
+                              ${T ? (C ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error)]") : "border-gray-400 focus:border-[var(--theme-color)] text-slate-700 bg-transparent"}
                             `,
                                         placeholder: "............",
                                       }),

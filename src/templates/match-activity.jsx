@@ -108,7 +108,7 @@ const sN = () => {
                                 children: [
                                   f.jsx("div", {
                                     className: `w-12 md:w-14 h-10 md:h-12 flex items-center justify-center rounded-lg border-2 text-base md:text-xl font-bold bg-white shrink-0
-                                                ${_ ? (C ? "border-green-500 text-green-600" : "border-red-500 text-red-600") : "border-[var(--color-theme)]"}`,
+                                                ${_ ? (C ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-[var(--color-theme)]"}`,
                                     children: _
                                       ? J
                                       : f.jsx("input", {

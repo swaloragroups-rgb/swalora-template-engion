@@ -74,20 +74,20 @@ const xN = ({ data: g }) => {
                         onChange: (xe) => Y(M, Q, xe.target.value),
                         disabled: T,
                         className: `w-[120px] border-b-2 border-dotted text-center text-[20px] font-bold outline-none transition-all py-1
-                ${T ? (re ? "text-emerald-600 border-emerald-500 bg-emerald-50/50" : "text-red-600 border-red-500 bg-red-50/50") : "border-blue-400 focus:border-[var(--theme-color)] text-[var(--theme-color)] bg-transparent"}
+                ${T ? (re ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error)]") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] bg-transparent"}
               `,
                         placeholder: ".........",
                       }),
                       T &&
                         !re &&
                         f.jsxs("span", {
-                          className: "text-emerald-600 font-bold text-sm mt-1",
+                          className: "text-[var(--theme-success)] font-bold text-sm mt-1",
                           children: ["(", W, ")"],
                         }),
                     ],
                   })
                 : f.jsx("span", {
-                    className: "text-[22px] font-medium text-[#444]",
+                    className: "text-[22px] font-medium text-[var(--theme-text)]",
                     children: J,
                   }),
             ],
@@ -104,7 +104,7 @@ const xN = ({ data: g }) => {
               f.jsx("div", {
                 className: "mb-8 text-center",
                 children: f.jsx("h2", {
-                  className: "text-[#333333] font-bold text-[26px]",
+                  className: "text-[var(--theme-text)] font-bold text-[26px]",
                   children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
@@ -129,7 +129,7 @@ const xN = ({ data: g }) => {
                             children: [
                               f.jsx("div", {
                                 className:
-                                  "w-8 h-8 shrink-0 bg-[#f8c12a] text-white rounded-full flex items-center justify-center font-bold text-lg shadow-sm",
+                                  "w-8 h-8 shrink-0 bg-[var(--theme-primary)] text-white rounded-full flex items-center justify-center font-bold text-lg shadow-sm",
                                 children: M.id,
                               }),
                               L(M.id, "left", M.left),

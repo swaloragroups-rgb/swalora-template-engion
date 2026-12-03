@@ -13,7 +13,7 @@ const nN = () => {
       const g = window.QUIZ_DATA;
       if (!g || g.type !== "arrange-order")
         return f.jsx("div", {
-          className: "text-center text-red-500 mt-10",
+          className: "text-center text-[var(--theme-error)] mt-10",
           children: "No Arrange Order Data Found",
         });
       const d = g.arrange_order?.questions || [],
@@ -47,8 +47,8 @@ const nN = () => {
           }));
           return f.jsx("span", {
             ref: L,
-            className: `px-4 py-2 bg-green-600 text-white rounded-md cursor-move shadow
-        hover:bg-green-700 transition
+            className: `px-4 py-2 bg-[var(--theme-success)] text-white rounded-md cursor-move shadow
+        hover:bg-[var(--theme-primary-hover)] transition
         ${H ? "opacity-50" : ""}`,
             children: F,
           });
@@ -76,7 +76,7 @@ const nN = () => {
               f.jsx("div", {
                 ref: L,
                 className: `min-w-[80px] h-10 flex items-center justify-center border rounded-md text-sm px-2 font-bold
-          ${_ ? (j ? "border-green-500 bg-green-50 text-green-700" : J ? "border-red-500 bg-red-50 text-red-700" : "border-gray-300 shadow-inner") : H ? "bg-blue-50 border-blue-300" : "bg-[var(--theme-bgcolor)] border-gray-300"}`,
+          ${_ ? (j ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]" : J ? "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]" : "border-gray-300 shadow-inner") : H ? "bg-[var(--theme-primary-soft)] border-[var(--theme-primary-border)]" : "bg-[var(--theme-bgcolor)] border-gray-300"}`,
                 children: M[F] || "",
               }),
               f.jsx(rn, { answer: Q[F], visible: !!J }),

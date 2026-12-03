@@ -248,7 +248,7 @@ var US = {
           className: "flex-1 p-4 overflow-hidden",
           children: f.jsxs("div", {
             className:
-              "w-full h-full bg-white border border-[#e3e3e3] rounded-sm shadow-sm flex flex-col overflow-hidden",
+              "w-full h-full bg-white border border-[var(--theme-border)] rounded-sm shadow-sm flex flex-col overflow-hidden",
             children: [
               f.jsx("div", {
                 className: "flex-1 overflow-y-auto",
@@ -256,9 +256,9 @@ var US = {
                   f.jsxs(
                     "div",
                     {
-                      className: `flex items-center gap-4 px-5 py-4 min-h-[56px] border-b border-[#efefef]
-                  ${X % 2 === 0 ? "bg-[#fff4ee]" : "bg-white"}
-                  ${v === T.id ? "bg-[#ffe8d9]" : ""}
+                      className: `flex items-center gap-4 px-5 py-4 min-h-[56px] border-b border-[var(--theme-border)]
+                  ${X % 2 === 0 ? "bg-[var(--theme-primary-soft)]" : "bg-white"}
+                  ${v === T.id ? "bg-[var(--theme-primary-light)]" : ""}
                 `,
                       children: [
                         f.jsx("button", {
@@ -271,7 +271,7 @@ var US = {
                               : f.jsx(CN, { size: 10, className: "ml-[1px]" }),
                         }),
                         f.jsx("span", {
-                          className: `text-[16px] font-semibold text-[#111] tracking-wide transition-all duration-300 ${d ? "opacity-0 invisible" : "opacity-100 visible"}`,
+                          className: `text-[16px] font-semibold text-[var(--theme-text)] tracking-wide transition-all duration-300 ${d ? "opacity-0 invisible" : "opacity-100 visible"}`,
                           children: T.word,
                         }),
                       ],
@@ -282,7 +282,7 @@ var US = {
               }),
               f.jsxs("div", {
                 className:
-                  "h-16 bg-white border-t border-[#e1e1e1] flex items-center justify-between px-4 shrink-0",
+                  "h-16 bg-white border-t border-[var(--theme-border)] flex items-center justify-between px-4 shrink-0",
                 children: [
                   f.jsx("button", {
                     onClick: () => p(!d),
@@ -300,7 +300,7 @@ var US = {
                         b(null));
                     },
                     className:
-                      "px-5 py-2 bg-[var(--theme-bgcolor)] text-[#666] text-sm font-semibold rounded-md hover:bg-gray-200 transition",
+                      "px-5 py-2 bg-[var(--theme-bgcolor)] text-[var(--theme-muted)] text-sm font-semibold rounded-md hover:bg-gray-200 transition",
                     children: "Reset",
                   }),
                 ],

@@ -42,29 +42,29 @@ const PA = ({ data: g }) => {
                 className: "mb-8 text-center",
                 children: f.jsx("h2", {
                   className:
-                    "text-[#333333] font-bold text-[28px] uppercase tracking-tight",
+                    "text-[var(--theme-text)] font-bold text-[28px] uppercase tracking-tight",
                   children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
               f.jsx("div", {
                 className:
-                  "border-[3px] border-[#d4d4d4] rounded-[24px] overflow-hidden shadow-xl bg-[#f0f4f8]",
+                  "border-[3px] border-[var(--theme-border)] rounded-[24px] overflow-hidden shadow-xl bg-[var(--theme-surface)]",
                 children: f.jsxs("table", {
                   className: "w-full border-collapse bg-white",
                   children: [
                     f.jsx("thead", {
                       children: f.jsxs("tr", {
-                        className: "bg-linear-to-r from-[#e8f1f8] to-[#f4f1f8]",
+                        className: "bg-linear-to-r from-[var(--theme-primary-soft)] to-[var(--theme-surface)]",
                         children: [
                           f.jsx("th", {
                             className:
-                              "py-5 px-6 border-b-2 border-r-2 border-[#e0e0e0] w-[12%]",
+                              "py-5 px-6 border-b-2 border-r-2 border-[var(--theme-border)] w-[12%]",
                           }),
                           p.map((L, M) =>
                             f.jsx(
                               "th",
                               {
-                                className: `py-5 text-[24px] font-bold text-[#333] border-b-2 border-[#e0e0e0] ${M === 0 ? "border-r-2" : ""}`,
+                                className: `py-5 text-[24px] font-bold text-[var(--theme-text)] border-b-2 border-[var(--theme-border)] ${M === 0 ? "border-r-2" : ""}`,
                                 children: L,
                               },
                               M,
@@ -85,16 +85,16 @@ const PA = ({ data: g }) => {
                             children: [
                               f.jsx("td", {
                                 className:
-                                  "py-4 px-4 text-center border-b border-r-2 border-[#e0e0e0]",
+                                  "py-4 px-4 text-center border-b border-r-2 border-[var(--theme-border)]",
                                 children: f.jsx("div", {
                                   className:
-                                    "w-9 h-9 mx-auto rounded-full bg-[#e8eef6] text-[#556b82] font-bold flex items-center justify-center text-[18px]",
+                                    "w-9 h-9 mx-auto rounded-full bg-[var(--theme-primary-soft)] text-[var(--theme-text)] font-bold flex items-center justify-center text-[18px]",
                                   children: L.id,
                                 }),
                               }),
                               f.jsx("td", {
                                 className:
-                                  "py-4 px-8 border-b border-r-2 border-[#e0e0e0] text-[22px]",
+                                  "py-4 px-8 border-b border-r-2 border-[var(--theme-border)] text-[22px]",
                                 children:
                                   L.answerKey === "singular"
                                     ? f.jsxs("div", {
@@ -110,27 +110,27 @@ const PA = ({ data: g }) => {
                                             placeholder:
                                               "................................",
                                             className: `w-full text-center outline-none border-b-2 border-dotted transition-all duration-300 font-bold
-                              ${_ ? (j ? "text-emerald-600 border-emerald-500 bg-emerald-50/30" : "text-red-600 border-red-500 bg-red-50/30") : "border-blue-300 focus:border-[var(--theme-color)] text-[var(--theme-color)] placeholder:text-gray-300"}
+                              ${_ ? (j ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]/30" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]/30") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] placeholder:text-gray-300"}
                             `,
                                           }),
                                           _ &&
                                             !j &&
                                             f.jsxs("div", {
                                               className:
-                                                "text-emerald-600 font-bold text-sm mt-1",
+                                                "text-[var(--theme-success)] font-bold text-sm mt-1",
                                               children: ["(", L.singular, ")"],
                                             }),
                                         ],
                                       })
                                     : f.jsx("div", {
                                         className:
-                                          "text-center text-[#444] font-medium",
+                                          "text-center text-[var(--theme-text)] font-medium",
                                         children: L.singular,
                                       }),
                               }),
                               f.jsx("td", {
                                 className:
-                                  "py-4 px-8 border-b border-[#e0e0e0] text-[22px]",
+                                  "py-4 px-8 border-b border-[var(--theme-border)] text-[22px]",
                                 children:
                                   L.answerKey === "plural"
                                     ? f.jsxs("div", {
@@ -146,21 +146,21 @@ const PA = ({ data: g }) => {
                                             placeholder:
                                               "................................",
                                             className: `w-full text-center outline-none border-b-2 border-dotted transition-all duration-300 font-bold
-                              ${_ ? (j ? "text-emerald-600 border-emerald-500 bg-emerald-50/30" : "text-red-600 border-red-500 bg-red-50/30") : "border-blue-300 focus:border-[var(--theme-color)] text-[var(--theme-color)] placeholder:text-gray-300"}
+                              ${_ ? (j ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]/30" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]/30") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] placeholder:text-gray-300"}
                             `,
                                           }),
                                           _ &&
                                             !j &&
                                             f.jsxs("div", {
                                               className:
-                                                "text-emerald-600 font-bold text-sm mt-1",
+                                                "text-[var(--theme-success)] font-bold text-sm mt-1",
                                               children: ["(", L.plural, ")"],
                                             }),
                                         ],
                                       })
                                     : f.jsx("div", {
                                         className:
-                                          "text-center text-[#444] font-medium",
+                                          "text-center text-[var(--theme-text)] font-medium",
                                         children: L.plural,
                                       }),
                               }),

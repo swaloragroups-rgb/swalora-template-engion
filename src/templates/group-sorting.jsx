@@ -102,7 +102,7 @@ const jN = () => {
                           return f.jsxs(
                             "div",
                             {
-                              className: `mt-2 p-2 rounded-lg border-2 border-solid flex flex-col items-center ${w ? (H ? "bg-green-100 border-green-400" : "bg-red-100 border-red-400") : "bg-white border-gray-300"}`,
+                              className: `mt-2 p-2 rounded-lg border-2 border-solid flex flex-col items-center ${w ? (H ? "bg-[var(--theme-success-soft)] border-[var(--theme-success-border)]" : "bg-[var(--theme-error-soft)] border-[var(--theme-error-border)]") : "bg-white border-gray-300"}`,
                               children: [
                                 F.image &&
                                   f.jsx("img", {

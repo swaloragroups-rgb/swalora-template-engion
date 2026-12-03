@@ -30,9 +30,9 @@ const DA = () => {
             J = Q === d[M].correctIndex;
           return b
             ? J
-              ? "border-green-500 bg-green-500"
+              ? "border-[var(--theme-success-border)] bg-[var(--theme-success)]"
               : j && !J
-                ? "border-red-500 bg-red-500"
+                ? "border-[var(--theme-error-border)] bg-[var(--theme-error)]"
                 : "border-gray-300 bg-transparent"
             : j
               ? "border-[var(--theme-color-active)] bg-[var(--theme-color-active)]"

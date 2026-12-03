@@ -54,11 +54,11 @@ const AA = () => {
                       let M = "bg-gray-100 border-gray-300";
                       U
                         ? L
-                          ? (M = "bg-green-200 border-green-500 text-green-800")
+                          ? (M = "bg-[var(--theme-success-soft)] border-[var(--theme-success-border)] text-[var(--theme-success)]")
                           : H &&
                             !L &&
-                            (M = "bg-red-200 border-red-500 text-red-800")
-                        : H && (M = "bg-blue-200 border-blue-400");
+                            (M = "bg-[var(--theme-error-soft)] border-[var(--theme-error-border)] text-[var(--theme-error)]")
+                        : H && (M = "bg-[var(--theme-primary-light)] border-[var(--theme-primary-border)]");
                       const Q = typeof K == "string" ? K : K.label,
                         j = typeof K == "object" ? K.image : null;
                       return f.jsxs(

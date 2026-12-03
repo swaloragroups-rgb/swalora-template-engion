@@ -36,7 +36,7 @@ const vN = ({ data: g }) => {
                   f.jsx("div", {
                     className: "mb-10",
                     children: f.jsx("h2", {
-                      className: "text-[#333333] font-bold text-[22px]",
+                      className: "text-[var(--theme-text)] font-bold text-[22px]",
                       children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), Y] }),
                     }),
                   }),
@@ -65,13 +65,13 @@ const vN = ({ data: g }) => {
                                   onChange: (K) => U(N, K.target.value),
                                   disabled: w,
                                   className: `w-[48px] h-[48px] rounded-[8px] bg-white text-center text-[22px] font-bold outline-none border-2 transition-all
-                        ${w ? (G ? "border-emerald-500 text-emerald-600 bg-emerald-50" : "border-red-500 text-red-600 bg-red-50") : "border-gray-300 focus:border-[#20B2AA] shadow-sm"}`,
+                        ${w ? (G ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-gray-300 focus:border-[var(--theme-primary)] shadow-sm"}`,
                                 }),
                                 w &&
                                   !G &&
                                   f.jsxs("span", {
                                     className:
-                                      "text-emerald-600 font-bold text-sm mt-1",
+                                      "text-[var(--theme-success)] font-bold text-sm mt-1",
                                     children: ["(", p[N].answer, ")"],
                                   }),
                               ],

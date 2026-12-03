@@ -7,7 +7,7 @@ interface AnswerBadgeProps {
 
 export const AnswerBadge: React.FC<AnswerBadgeProps> = ({ answer, visible }) =>
   visible ? (
-    <span className="ml-2 inline-block px-2.5 py-0.5 rounded-md text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+    <span className="ml-2 inline-block px-2.5 py-0.5 rounded-md text-xs font-semibold bg-[var(--theme-success-soft)] text-[var(--theme-success)] border border-[var(--theme-success-border)]">
       ✓ {answer}
     </span>
   ) : null;

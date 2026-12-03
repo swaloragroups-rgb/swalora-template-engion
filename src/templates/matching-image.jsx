@@ -74,7 +74,7 @@ const lN = () => {
             bg-white
             w-full
             ${ae ? "cursor-move" : ""}
-            ${W ? (Z ? "border-green-500 bg-green-50" : "border-red-500 bg-red-50") : "border-gray-200 hover:border-[var(--theme-color)]"}
+            ${W ? (Z ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]") : "border-gray-200 hover:border-[var(--theme-color)]"}
           `,
                 children: [
                   Ae &&

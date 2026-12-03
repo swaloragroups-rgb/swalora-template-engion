@@ -89,14 +89,14 @@ export default function FibAlphabetTemplate() {
                     }
                     className={`w-10 h-10 sm:w-12 sm:h-12 rounded-xl border-2 text-center text-lg sm:text-xl font-bold outline-none transition-colors ${
                       isCorrect
-                        ? "border-emerald-500 bg-emerald-50 text-emerald-700"
+                        ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]"
                         : isWrong
-                          ? "border-rose-500 bg-rose-50 text-rose-700"
+                          ? "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]"
                           : "border-[var(--theme-color)]/60 bg-white text-slate-800 focus:border-[var(--theme-color)]"
                     }`}
                   />
                   {isWrong && (
-                    <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded">
+                    <span className="text-xs font-bold text-[var(--theme-success)] bg-[var(--theme-success-soft)] px-1.5 py-0.5 rounded">
                       {answers[idx]}
                     </span>
                   )}

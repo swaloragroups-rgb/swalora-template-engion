@@ -85,16 +85,16 @@ const CA = ({ data: g }) => {
                               T
                                 ? J
                                   ? (C +=
-                                      "border-emerald-500 bg-emerald-50 text-emerald-700 font-semibold")
+                                      "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)] font-semibold")
                                   : j
                                     ? (C +=
-                                        "border-red-500 bg-red-50 text-red-700")
+                                        "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]")
                                     : (C += "border-transparent text-gray-400")
                                 : j
                                   ? (C +=
-                                      "border-orange-400 bg-orange-50 text-[#333] font-semibold")
+                                      "border-[var(--theme-primary-border)] bg-[var(--theme-primary-soft)] text-[var(--theme-text)] font-semibold")
                                   : (C +=
-                                      "border-transparent text-[#333] hover:bg-gray-100"),
+                                      "border-transparent text-[var(--theme-text)] hover:bg-gray-100"),
                               f.jsx(
                                 "button",
                                 {

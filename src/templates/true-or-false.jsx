@@ -72,7 +72,7 @@ const zS = (g) => {
                       "div",
                       {
                         className: `flex items-center justify-between px-4 py-3 border-b border-gray-100 transition-all duration-200 gap-4
-                            ${w ? (Z ? "bg-green-500/5" : "bg-red-500/5") : ""}
+                            ${w ? (Z ? "bg-[var(--theme-success)]/5" : "bg-[var(--theme-error)]/5") : ""}
                                     `,
                         children: [
                           f.jsxs("div", {
@@ -101,13 +101,13 @@ const zS = (g) => {
                                 w
                                   ? re && Z && xe
                                     ? (de +=
-                                        " border-green-500 bg-green-500 text-white")
+                                        " border-[var(--theme-success-border)] bg-[var(--theme-success)] text-white")
                                     : re && !Z && !xe
                                       ? (de +=
-                                          " border-red-500 bg-red-500 text-white")
+                                          " border-[var(--theme-error-border)] bg-[var(--theme-error)] text-white")
                                       : !re && xe
                                         ? (de +=
-                                            " border-green-500 bg-green-500/10 text-green-600")
+                                            " border-[var(--theme-success-border)] bg-[var(--theme-success)]/10 text-[var(--theme-success)]")
                                         : (de +=
                                             " border-gray-200 text-gray-300")
                                   : re

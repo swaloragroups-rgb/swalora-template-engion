@@ -37,7 +37,7 @@ const IA = ({ data: g }) => {
               f.jsx("div", {
                 className: "mb-8 text-center",
                 children: f.jsx("h2", {
-                  className: "text-[#333333] font-bold text-[24px]",
+                  className: "text-[var(--theme-text)] font-bold text-[24px]",
                   children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
@@ -54,7 +54,7 @@ const IA = ({ data: g }) => {
                       children: [
                         f.jsxs("div", {
                           className:
-                            "flex-1 text-[22px] text-[#333] leading-relaxed",
+                            "flex-1 text-[22px] text-[var(--theme-text)] leading-relaxed",
                           children: [
                             H.before,
                             " ",
@@ -75,7 +75,7 @@ const IA = ({ data: g }) => {
                                   onChange: (J) => Y(M, J.target.value),
                                   disabled: T,
                                   className: `inline-block w-[140px] border-b-2 border-dotted text-center outline-none transition-all font-bold
-                        ${T ? (Q ? "text-emerald-600 border-emerald-500 bg-emerald-50/50" : "text-red-600 border-red-500 bg-red-50/50") : "border-blue-400 focus:border-[var(--theme-color)] text-[var(--theme-color)] bg-transparent"}
+                        ${T ? (Q ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error)]") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] bg-transparent"}
                       `,
                                   placeholder: "..........",
                                 }),
@@ -84,7 +84,7 @@ const IA = ({ data: g }) => {
                                   !Q &&
                                   f.jsxs("span", {
                                     className:
-                                      "text-emerald-600 font-bold text-sm",
+                                      "text-[var(--theme-success)] font-bold text-sm",
                                     children: ["(", p[M].answer, ")"],
                                   }),
                               ],

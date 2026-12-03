@@ -105,7 +105,7 @@ function BA() {
                                   f.jsx("input", {
                                     type: "text",
                                     className: `w-28 border-b-2 text-center py-1 focus:outline-none transition font-bold
-                          ${A ? (b[F.title]?.[K]?.toLowerCase() === F.answers[K].toLowerCase() ? "border-green-500 bg-green-50 text-green-700 font-bold" : "border-red-500 bg-red-50 text-red-700 font-bold") : "border-[var(--theme-color)]/60 focus:border-[var(--theme-color-active)]"}
+                          ${A ? (b[F.title]?.[K]?.toLowerCase() === F.answers[K].toLowerCase() ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)] font-bold") : "border-[var(--theme-color)]/60 focus:border-[var(--theme-color-active)]"}
                         `,
                                     value: b[F.title]?.[K] || "",
                                     onChange: (H) =>

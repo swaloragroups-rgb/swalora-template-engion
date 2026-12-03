@@ -91,10 +91,10 @@ const OA = () => {
                                         w
                                           ? (H
                                               ? (L +=
-                                                  "bg-green-500 text-white shadow-sm")
+                                                  "bg-[var(--theme-success)] text-white shadow-sm")
                                               : F && !H
                                                 ? (L +=
-                                                    "bg-red-500 text-white shadow-sm line-through")
+                                                    "bg-[var(--theme-error)] text-white shadow-sm line-through")
                                                 : (L +=
                                                     "text-[var(--theme-color)]/50 hover:bg-transparent"),
                                             (L += " cursor-default"))
@@ -102,7 +102,7 @@ const OA = () => {
                                             ? (L +=
                                                 "bg-[var(--theme-color)] text-white shadow-sm")
                                             : (L +=
-                                                "text-[var(--theme-color)] hover:bg-blue-50"),
+                                                "text-[var(--theme-color)] hover:bg-[var(--theme-primary-soft)]"),
                                         f.jsxs(
                                           xi.Fragment,
                                           {

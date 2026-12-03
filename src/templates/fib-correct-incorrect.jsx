@@ -108,8 +108,8 @@ const zN = () => {
         j = (C, Z) =>
           _
             ? C?.trim().toLowerCase() === Z?.trim().toLowerCase()
-              ? "border-green-500 text-green-600 font-bold"
-              : "border-red-500 text-red-600 font-bold"
+              ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold"
+              : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold"
             : "border-gray-500 focus:border-[var(--theme-color-active)]",
         J = (C, Z) =>
           !_ || C?.trim().toLowerCase() === Z?.trim().toLowerCase()

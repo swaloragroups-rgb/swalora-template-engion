@@ -70,7 +70,7 @@ const aN = () => {
             bg-white
             w-full
             ${re ? "cursor-move" : ""}
-            ${ae ? (W ? "border-green-500 bg-green-50" : "border-red-500 bg-red-50") : "border-gray-200 hover:border-[var(--theme-color-active)]"}
+            ${ae ? (W ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]") : "border-gray-200 hover:border-[var(--theme-color-active)]"}
           `,
                 children: [
                   C &&
@@ -129,7 +129,7 @@ const aN = () => {
               f.jsx("div", {
                 ref: W,
                 className: `h-[70px] w-full flex items-center justify-center rounded-xl border-2 font-bold
-          ${T ? (re ? "border-green-500 bg-green-50 text-green-600" : "border-red-400 bg-red-50 text-red-500") : Z ? "border-[var(--theme-color)] bg-blue-50" : "border-gray-200 bg-white"}`,
+          ${T ? (re ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]") : Z ? "border-[var(--theme-color)] bg-[var(--theme-primary-soft)]" : "border-gray-200 bg-white"}`,
                 children: ae || "",
               }),
               f.jsx(rn, { answer: C.correctConnector, visible: T && !re }),
@@ -196,7 +196,7 @@ const aN = () => {
         J = Object.keys(U).length === d.length;
       return f.jsxs("div", {
         className: "min-h-screen flex flex-col bg-[var(--theme-bgcolor)]",
-        style: { "--theme-color-active": "#2563eb" },
+        style: { "--theme-color-active": "var(--theme-primary)" },
         children: [
           f.jsx("div", {
             className: "flex-1 flex flex-col items-center px-6 py-10",

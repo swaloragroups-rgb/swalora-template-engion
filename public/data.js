@@ -117,6 +117,7 @@ window.QUIZ_DATA = {
 
     mcq_with_options: {
         titlePrefix: "A",
+        title: "Choose the correct answer.",
         image: "./images/2.png",
         questions: [
             {
@@ -475,6 +476,7 @@ window.QUIZ_DATA = {
 
     mcq: {
         titlePrefix: "A",
+        title: "Choose the correct option.",
         backgroundImage: "./images/background.png",
         questions: [
             {
@@ -514,6 +516,7 @@ window.QUIZ_DATA = {
 
     fib_with_img: {
         titlePrefix: "A",
+        title: "Complete the words.",
         backgroundImage: "",
 
         // Vowel pair word bank shown at top (ee | ai | us | ea | ie | ou | oi)
@@ -881,6 +884,7 @@ window.QUIZ_DATA = {
 
     img_fillin_blanks: {
         titlePrefix: "A",
+        title: "Fill in the blanks.",
         backgroundImage: "./images/image.png",
         question: [
             { id: 1, text: "I am Tarun. I ____ a football.", answer: "have" },
@@ -897,6 +901,7 @@ window.QUIZ_DATA = {
 
     circle_words: {
         titlePrefix: "A",
+        title: "Circle the correct word.",
         questions: [
             {
                 question: "Row 1",
@@ -1008,6 +1013,7 @@ window.QUIZ_DATA = {
 
     mcq_with_images: {
         titlePrefix: "A",
+        title: "Choose the correct image.",
         questions: [
             {
                 question: "Which image shows a 'rat'?",
@@ -1054,6 +1060,7 @@ window.QUIZ_DATA = {
 
     mcq_with_options: {
         titlePrefix: "A",
+        title: "Choose the correct answer.",
         image: "./images/2.png",
         questions: [
             {
@@ -1126,6 +1133,7 @@ window.QUIZ_DATA = {
 
     dnd_with_img: {
         titlePrefix: "A",
+        title: "Drag and drop the words.",
         questions: [
             { question: null, options: null, image: "./DNDdata/images/1.png", answer: "tiger" },
             { question: null, options: null, image: "./DNDdata/images/2.png", answer: "fish" },
@@ -1139,6 +1147,7 @@ window.QUIZ_DATA = {
 
     arrange_order: {
         titlePrefix: "A",
+        title: "Arrange the words in the correct order.",
         questions: [
             {
                 id: 1,
@@ -1203,6 +1212,7 @@ window.QUIZ_DATA = {
 
     matching_image_3col: {
         titlePrefix: "A",
+        title: "Match the sentences with the correct connector.",
         pairs: [
             {
                 id: 1,
@@ -1272,6 +1282,7 @@ window.QUIZ_DATA = {
 
     matching_image_number: {
         titlePrefix: "A",
+        title: "Match the pictures with the correct sentences.",
         pairs: [
             {
                 id: 1,
@@ -1354,6 +1365,7 @@ window.QUIZ_DATA = {
 
     underline_words: {
         titlePrefix: "A",
+        title: "Underline the word and rewrite it correctly.",
         questions: [
             {
                 sentence: "Shreya lives in mumbai.",
@@ -1433,6 +1445,7 @@ window.QUIZ_DATA = {
 
     color_box: {
         titlePrefix: "A",
+        title: "Choose the correct punctuation mark.",
         questions: [
             {
                 id: 1,
@@ -1511,6 +1524,7 @@ window.QUIZ_DATA = {
 
     alphabetical_sentence: {
         titlePrefix: "A",
+        title: "Arrange the words in alphabetical order.",
         questions: [
             {
                 words: ["tree", "tent", "tiger", "table", "tomato"],
@@ -1825,6 +1839,7 @@ window.QUIZ_DATA = {
 
     select_and_tick: {
         titlePrefix: "A",
+        title: "Select and tick the correct answer.",
         questions: [
             {
                 id: 1,
@@ -1871,6 +1886,7 @@ window.QUIZ_DATA = {
 
     group_sorting: {
         titlePrefix: "A",
+        title: "Sort the words into the correct groups.",
         wordBank: [
             { id: 1, text: "he", image: "" },
             { id: 2, text: "I", image: null },
@@ -1889,6 +1905,7 @@ window.QUIZ_DATA = {
 
     img_fillin_blanks: {
         titlePrefix: "A",
+        title: "Fill in the blanks.",
         backgroundImage: "./images/image.png",
         question: [
             { id: 1, text: "I am Tarun. I ____ a football.", answer: "have" },

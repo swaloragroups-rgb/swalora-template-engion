@@ -55,7 +55,7 @@ const qA = () => {
                     }),
                     f.jsx("h2", {
                       className:
-                        "text-[18px] sm:text-[22px] font-bold text-[#333] break-words",
+                        "text-[18px] sm:text-[22px] font-bold text-[var(--theme-text)] break-words",
                       children: p,
                     }),
                   ],
@@ -97,7 +97,7 @@ const qA = () => {
                             onChange: (J) => H(j.id, J.target.value),
                             disabled: U,
                             className: `mx-1 w-[100px] sm:w-[120px] text-center bg-transparent outline-none border-b-2 border-dotted
-                    ${U ? (w[j.id]?.toLowerCase() === j.answer.toLowerCase() ? "border-green-500 text-green-600 font-bold" : "border-red-500 text-red-600 font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
+                    ${U ? (w[j.id]?.toLowerCase() === j.answer.toLowerCase() ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
                           }),
                           f.jsx("span", {
                             className: "break-words",

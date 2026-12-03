@@ -30,7 +30,7 @@ const yN = () => {
           (w({}), U(!1), T(0));
         };
       return f.jsxs("div", {
-        className: "h-screen flex flex-col bg-[#eef2f7] overflow-hidden",
+        className: "h-screen flex flex-col bg-[var(--theme-surface)] overflow-hidden",
         children: [
           f.jsx("h1", {
             className: "text-[28px] md:text-[32px] font-bold ml-4 mt-4",
@@ -43,7 +43,7 @@ const yN = () => {
               children: [
                 f.jsx("h2", {
                   className:
-                    "text-center text-[28px] md:text-[32px] font-bold text-purple-700 mb-8",
+                    "text-center text-[28px] md:text-[32px] font-bold text-[var(--theme-primary)] mb-8",
                   children: d,
                 }),
                 f.jsx(
@@ -79,7 +79,7 @@ const yN = () => {
                                       f.jsx("span", {
                                         onClick: () => N(M, Q),
                                         className: `cursor-pointer px-1
-                              ${_ ? (C ? "font-bold text-green-600" : J ? "font-bold text-red-600" : "") : J ? "font-bold text-[var(--theme-color)]" : ""}`,
+                              ${_ ? (C ? "font-bold text-[var(--theme-success)]" : J ? "font-bold text-[var(--theme-error)]" : "") : J ? "font-bold text-[var(--theme-color)]" : ""}`,
                                         children: Q,
                                       }),
                                       j < H.options.length - 1 &&

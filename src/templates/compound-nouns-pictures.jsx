@@ -128,7 +128,7 @@ const MS = ({ part: g }) => {
                                   w((Z) => ({ ...Z, [Q]: C.target.value })),
                                 disabled: _,
                                 className: `flex-1 min-w-0 bg-transparent outline-none border-b-2 border-dotted text-[18px] py-1 text-center
-                        ${_ ? (J ? "border-green-500 text-green-600 font-bold" : "border-red-500 text-red-600 font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
+                        ${_ ? (J ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
                               }),
                               f.jsx(rn, { answer: H.answer, visible: _ && !J }),
                             ],

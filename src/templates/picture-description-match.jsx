@@ -59,14 +59,14 @@ const pN = () => {
                       children: d,
                     }),
                     f.jsx("h2", {
-                      className: "text-lg md:text-[22px] font-bold text-[#333]",
+                      className: "text-lg md:text-[22px] font-bold text-[var(--theme-text)]",
                       children: p,
                     }),
                   ],
                 }),
                 f.jsx("div", {
                   className:
-                    "border border-[#8cc63f] rounded-xl p-4 grid grid-cols-1 md:grid-cols-2 gap-2 mb-6 bg-white text-sm md:text-[18px]",
+                    "border border-[var(--theme-primary-border)] rounded-xl p-4 grid grid-cols-1 md:grid-cols-2 gap-2 mb-6 bg-white text-sm md:text-[18px]",
                   children: v.map((M) =>
                     f.jsxs(
                       "div",
@@ -113,7 +113,7 @@ const pN = () => {
                                   })),
                                 disabled: U,
                                 className: `flex-1 min-w-0 md:max-w-[160px] max-w-[120px] text-center bg-transparent outline-none border-b-2 border-dotted text-[16px] md:text-[18px]
-                      ${U ? (w[M.id] === M.correct ? "border-green-500 text-green-600 font-bold" : "border-red-500 text-red-600 font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
+                      ${U ? (w[M.id] === M.correct ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
                               }),
                               f.jsx(rn, {
                                 answer: M.correct,

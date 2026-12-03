@@ -33,9 +33,9 @@ const _A = () => {
               "w-[18px] h-[18px] rounded-full border-2 flex items-center justify-center shrink-0 transition-all duration-200";
           return b
             ? Z
-              ? `${W} border-green-500 bg-green-500`
+              ? `${W} border-[var(--theme-success-border)] bg-[var(--theme-success)]`
               : C && !Z
-                ? `${W} border-red-500 bg-red-500`
+                ? `${W} border-[var(--theme-error-border)] bg-[var(--theme-error)]`
                 : `${W} border-gray-300 bg-transparent`
             : C
               ? `${W} border-[var(--theme-color-active)] bg-[var(--theme-color-active)]`
@@ -49,7 +49,7 @@ const _A = () => {
             const Z = p[j] === d[j].correctIndex;
             return p[j] === -1
               ? `${C} cursor-default`
-              : `${C} cursor-default ${Z ? "bg-green-500/5" : "bg-red-500/5"}`;
+              : `${C} cursor-default ${Z ? "bg-[var(--theme-success)]/5" : "bg-[var(--theme-error)]/5"}`;
           }
           return J
             ? `${C} cursor-pointer outline-2 outline-[var(--theme-color)] -outline-offset-2 bg-[var(--theme-bgcolor)]`

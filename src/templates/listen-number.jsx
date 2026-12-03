@@ -68,7 +68,7 @@ const MN = () => {
                         }),
                         f.jsx("div", {
                           className:
-                            "absolute top-2 left-2 bg-yellow-400 text-black font-bold w-8 h-8 rounded-full flex items-center justify-center",
+                            "absolute top-2 left-2 bg-[var(--theme-primary)] text-black font-bold w-8 h-8 rounded-full flex items-center justify-center",
                           children: L.id,
                         }),
                       ],
@@ -83,7 +83,7 @@ const MN = () => {
                           disabled: b,
                           onChange: (J) => Y(Q, J.target.value),
                           className: `w-12 h-8 text-center border rounded-full outline-none font-bold text-lg shrink-0
-                  ${b ? (j ? "border-green-500 text-green-600" : "border-red-500 text-red-600") : "border-gray-400 focus:border-[var(--theme-color)]"}`,
+                  ${b ? (j ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-gray-400 focus:border-[var(--theme-color)]"}`,
                         }),
                         f.jsx(rn, { answer: L.correct, visible: b && !j }),
                       ],

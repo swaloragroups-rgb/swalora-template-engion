@@ -88,7 +88,7 @@ const ZA = () => {
                                   w((C) => ({ ...C, [Q]: J.target.value })),
                                 disabled: _,
                                 className: `flex-1 bg-transparent outline-none border-b-2 border-dotted text-[18px] py-1
-                                ${_ ? (j ? "border-green-500 text-green-600 font-bold" : "border-red-500 text-red-600 font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
+                                ${_ ? (j ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
                               }),
                               f.jsx(rn, { answer: H.answer, visible: _ && !j }),
                             ],

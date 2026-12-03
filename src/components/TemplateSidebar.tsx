@@ -29,7 +29,7 @@ export default function TemplateSidebar({
   return (
     <aside className="template-sidebar flex h-screen w-full flex-col border-r border-slate-200 bg-white lg:sticky lg:top-0 lg:w-72 lg:shrink-0">
       <div className="border-b border-slate-200 px-4 py-5">
-        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-indigo-600">
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--theme-primary)]">
           Template Engine
         </p>
         <h1 className="mt-1 text-lg font-bold text-slate-900">Choose Template</h1>
@@ -48,8 +48,8 @@ export default function TemplateSidebar({
               onClick={() => onSelect(type)}
               className={`flex w-full items-center rounded-xl px-3 py-2.5 text-left text-sm font-medium transition-colors ${
                 isActive
-                  ? "bg-indigo-600 text-white shadow-sm"
-                  : "text-slate-600 hover:bg-indigo-50 hover:text-indigo-700"
+                  ? "bg-[var(--theme-primary)] text-white shadow-sm"
+                  : "text-slate-600 hover:bg-[var(--theme-primary-soft)] hover:text-[var(--theme-primary)]"
               }`}
             >
               <span

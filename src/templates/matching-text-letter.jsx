@@ -68,7 +68,7 @@ const iN = ({ data: g }) => {
                   return f.jsxs(
                     "div",
                     {
-                      className: `grid grid-cols-[1fr_auto_1fr] gap-2 sm:gap-4 items-center px-3 sm:px-4 flex-1 border-b border-slate-100 last:border-b-0 transition-colors duration-200 ${X ? (j ? "bg-emerald-50/60" : "bg-red-50/40") : "hover:bg-blue-50/30"}`,
+                      className: `grid grid-cols-[1fr_auto_1fr] gap-2 sm:gap-4 items-center px-3 sm:px-4 flex-1 border-b border-slate-100 last:border-b-0 transition-colors duration-200 ${X ? (j ? "bg-[var(--theme-success-soft)]" : "bg-[var(--theme-error-soft)]/40") : "hover:bg-[var(--theme-primary-soft)]"}`,
                       children: [
                         f.jsxs("div", {
                           className:
@@ -97,7 +97,7 @@ const iN = ({ data: g }) => {
                               onChange: (C) => z(M.id, C.target.value),
                               disabled: X,
                               className: `w-[36px] sm:w-[44px] h-[30px] sm:h-[36px] border-b-2 border-dotted text-center text-[14px] sm:text-[18px] font-bold outline-none transition-all rounded-sm
-                      ${X ? (j ? "text-emerald-600 border-emerald-500 bg-emerald-50/50" : "text-red-600 border-red-500 bg-red-50/50") : "border-blue-400 focus:border-[var(--theme-color)] text-[var(--theme-color)] bg-transparent"}
+                      ${X ? (j ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error)]") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] bg-transparent"}
                     `,
                               placeholder: "...",
                             }),
@@ -105,7 +105,7 @@ const iN = ({ data: g }) => {
                               !j &&
                               f.jsxs("span", {
                                 className:
-                                  "text-emerald-600 font-bold text-xs mt-0.5",
+                                  "text-[var(--theme-success)] font-bold text-xs mt-0.5",
                                 children: ["(", M.answer, ")"],
                               }),
                           ],

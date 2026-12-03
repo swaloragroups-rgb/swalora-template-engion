@@ -126,7 +126,7 @@ const GA = () => {
                               f.jsx("input", {
                                 type: "text",
                                 className: `border-b-2 text-center focus:outline-none transition min-w-[120px]
-                      ${A ? (_[C.id]?.trim() === C.answer ? "border-green-500 bg-green-50 text-green-700 font-bold" : "border-red-500 bg-red-50 text-red-700 font-bold") : "border-[var(--theme-color)]/60 focus:border-[var(--theme-color-active)]"}`,
+                      ${A ? (_[C.id]?.trim() === C.answer ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)] font-bold") : "border-[var(--theme-color)]/60 focus:border-[var(--theme-color-active)]"}`,
                                 value: _[C.id] || "",
                                 onChange: (Z) => Q(C.id, Z.target.value),
                                 disabled: A,

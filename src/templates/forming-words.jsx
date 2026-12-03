@@ -37,7 +37,7 @@ const bN = ({ data: g }) => {
               f.jsx("div", {
                 className: "mb-4 text-center",
                 children: f.jsx("h2", {
-                  className: "text-[#333333] font-bold text-[20px]",
+                  className: "text-[var(--theme-text)] font-bold text-[20px]",
                   children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
@@ -54,7 +54,7 @@ const bN = ({ data: g }) => {
                       children: [
                         f.jsx("div", {
                           className:
-                            "w-7 h-7 shrink-0 bg-[#f8c12a] text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm mt-1",
+                            "w-7 h-7 shrink-0 bg-[var(--theme-primary)] text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm mt-1",
                           children: H.id,
                         }),
                         f.jsxs("div", {
@@ -62,10 +62,10 @@ const bN = ({ data: g }) => {
                           children: [
                             f.jsx("div", {
                               className:
-                                "bg-orange-100/60 px-3 py-1 rounded-lg w-max",
+                                "bg-[var(--theme-primary-soft)] px-3 py-1 rounded-lg w-max",
                               children: f.jsx("span", {
                                 className:
-                                  "tracking-[0.3em] text-[#555] font-bold text-[16px]",
+                                  "tracking-[0.3em] text-[var(--theme-text)] font-bold text-[16px]",
                                 children: H.jumbled,
                               }),
                             }),
@@ -87,7 +87,7 @@ const bN = ({ data: g }) => {
                                           Y(M, J, C.target.value),
                                         disabled: T,
                                         className: `w-[34px] h-[34px] rounded-md border-2 text-center text-[16px] font-bold outline-none transition-all
-                            ${T ? (Q ? "border-emerald-500 text-emerald-600 bg-emerald-50" : "border-red-500 text-red-600 bg-red-50") : "border-[#4db8c8] text-[#2c3e50] focus:border-[#20B2AA] focus:shadow-md bg-white shadow-sm"}
+                            ${T ? (Q ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-[var(--theme-primary-border)] text-[var(--theme-text)] focus:border-[var(--theme-primary)] focus:shadow-md bg-white shadow-sm"}
                           `,
                                       },
                                       J,
@@ -98,7 +98,7 @@ const bN = ({ data: g }) => {
                                   !Q &&
                                   f.jsxs("span", {
                                     className:
-                                      "text-emerald-600 font-bold text-sm tracking-widest uppercase mt-1",
+                                      "text-[var(--theme-success)] font-bold text-sm tracking-widest uppercase mt-1",
                                     children: ["(", H.answer, ")"],
                                   }),
                               ],

@@ -73,17 +73,17 @@ const NA = () => {
                           b
                             ? M
                               ? (Q +=
-                                  " border-2 border-green-500 rounded-full text-green-700 bg-green-50")
+                                  " border-2 border-[var(--theme-success-border)] rounded-full text-[var(--theme-success)] bg-[var(--theme-success-soft)]")
                               : L && !M
                                 ? (Q +=
-                                    " border-2 border-red-500 rounded-full text-red-700 bg-red-50")
+                                    " border-2 border-[var(--theme-error-border)] rounded-full text-[var(--theme-error)] bg-[var(--theme-error-soft)]")
                                 : (Q +=
                                     " border-2 border-transparent text-gray-500")
                             : L
                               ? (Q +=
-                                  " border-2 border-[var(--theme-color)] rounded-full text-[var(--theme-color)] bg-blue-50")
+                                  " border-2 border-[var(--theme-color)] rounded-full text-[var(--theme-color)] bg-[var(--theme-primary-soft)]")
                               : (Q +=
-                                  " border-2 border-transparent hover:text-blue-500"),
+                                  " border-2 border-transparent hover:text-[var(--theme-primary)]"),
                           f.jsxs(
                             xi.Fragment,
                             {
@@ -115,7 +115,7 @@ const NA = () => {
           );
       return f.jsxs("div", {
         className:
-          "min-h-screen bg-[#f3f4f6] px-4 sm:px-8 lg:px-16 py-8 flex flex-col",
+          "min-h-screen bg-[var(--theme-surface)] px-4 sm:px-8 lg:px-16 py-8 flex flex-col",
         children: [
           f.jsx("div", {
             className: "mb-6 text-center sm:text-left",
@@ -125,7 +125,7 @@ const NA = () => {
               children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), 
                 f.jsx("span", {
                   className:
-                    "text-[var(--theme-color)] font-bold bg-blue-100 px-3 py-1 rounded-full mr-3 text-sm",
+                    "text-[var(--theme-color)] font-bold bg-[var(--theme-primary-soft)] px-3 py-1 rounded-full mr-3 text-sm",
                   children: "A.",
                 }),
                 g.title,

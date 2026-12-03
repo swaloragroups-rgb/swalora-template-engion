@@ -67,7 +67,7 @@ const HA = () => {
                           disabled: _ || G === 0,
                           onChange: (H) => A(H.target.value, G),
                           className: `w-44 text-center border-b-2 outline-none bg-transparent transition font-bold
-                    ${K ? "border-green-500 text-green-600" : F ? "border-red-500 text-red-600" : "border-gray-500"}
+                    ${K ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : F ? "border-[var(--theme-error-border)] text-[var(--theme-error)]" : "border-gray-500"}
                   `,
                           style: { fontSize: 22 },
                         }),

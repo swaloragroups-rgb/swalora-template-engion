@@ -73,7 +73,7 @@ const gN = () => {
                       py-1
                       outline-none
                       text-lg
-                      ${b ? (z ? "border-green-500 text-green-600" : "border-red-500 text-red-600") : "border-gray-400 focus:border-[var(--theme-color)]"}
+                      ${b ? (z ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-gray-400 focus:border-[var(--theme-color)]"}
                     `,
                             }),
                             f.jsx(rn, {

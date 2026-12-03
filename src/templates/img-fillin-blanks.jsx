@@ -126,7 +126,7 @@ function KA() {
                     {
                       className: `
                     p-4 rounded-xl border-2 transition-all duration-300 shrink-0
-                    ${b ? (xe ? "border-green-300 bg-green-50 shadow-sm" : "border-red-300 bg-red-50 shadow-sm") : "border-gray-100 bg-white hover:border-blue-200 hover:shadow-md"}
+                    ${b ? (xe ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] shadow-sm" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] shadow-sm") : "border-gray-100 bg-white hover:border-[var(--theme-primary-border)] hover:shadow-md"}
                   `,
                       style: { height: `${AS - 10}px` },
                       children: f.jsxs("div", {
@@ -148,7 +148,7 @@ function KA() {
                                 className: `
                           flex-1 border-b-2 px-1 py-1 text-sm sm:text-base outline-none transition-all
                           disabled:bg-transparent
-                          ${b ? (xe ? "border-green-500 text-green-700 font-bold" : "border-red-500 text-red-600 font-bold") : "border-gray-300 focus:border-[var(--theme-color)]"}
+                          ${b ? (xe ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-300 focus:border-[var(--theme-color)]"}
                         `,
                                 placeholder: "Type answer here...",
                               }),
@@ -156,7 +156,7 @@ function KA() {
                                 !xe &&
                                 f.jsxs("div", {
                                   className:
-                                    "shrink-0 flex items-center gap-1 bg-green-100 px-2 py-0.5 rounded text-[10px] sm:text-xs text-green-700 font-bold animate-pulse",
+                                    "shrink-0 flex items-center gap-1 bg-[var(--theme-success-soft)] px-2 py-0.5 rounded text-[10px] sm:text-xs text-[var(--theme-success)] font-bold animate-pulse",
                                   children: [
                                     f.jsx("span", { children: "✓" }),
                                     f.jsx("span", { children: Z.answer }),

@@ -103,7 +103,7 @@ const rN = () => {
                       onDragOver: G,
                       className: `flex items-center gap-4 rounded-xl shadow-md p-[10px] bg-gray-100 transition
 
-                ${A && L ? (M ? "ring-2 ring-green-400 bg-green-50" : "ring-2 ring-red-400 bg-red-50") : ""}`,
+                ${A && L ? (M ? "ring-2 ring-green-400 bg-[var(--theme-success-soft)]" : "ring-2 ring-red-400 bg-[var(--theme-error-soft)]") : ""}`,
                       children: [
                         f.jsxs("div", {
                           className:
@@ -111,7 +111,7 @@ const rN = () => {
                           children: [
                             f.jsx("div", {
                               className: `w-[34px] h-[34px] flex items-center justify-center rounded-md border-2 text-[18px] font-bold
-                    ${A ? (M ? "border-green-500 text-green-600 bg-white shadow-sm" : "border-red-500 text-red-600 bg-white shadow-sm") : "border-[var(--theme-color)] text-[var(--theme-color)] bg-white shadow-inner"}`,
+                    ${A ? (M ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-white shadow-sm" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-white shadow-sm") : "border-[var(--theme-color)] text-[var(--theme-color)] bg-white shadow-inner"}`,
                               children: L || "",
                             }),
                             f.jsx(rn, {

@@ -155,7 +155,7 @@ const ex = (g) => g.trim().toLowerCase(),
                                 className: `
                                         px-4 py-1.5 text-sm font-bold text-[var(--theme-color)] bg-white 
                                         rounded-full border-2 border-[var(--theme-color)] shadow-sm
-                                        hover:bg-blue-50 transition-all duration-200
+                                        hover:bg-[var(--theme-primary-soft)] transition-all duration-200
                                         whitespace-nowrap
                                     `,
                                 children: V,
@@ -181,14 +181,14 @@ const ex = (g) => g.trim().toLowerCase(),
                               children: [
                                 f.jsx("th", {
                                   className:
-                                    "bg-[var(--theme-color-active)] p-4 border-r border-orange-400 w-12 first:rounded-tl-xl last:rounded-tr-xl",
+                                    "bg-[var(--theme-color-active)] p-4 border-r border-[var(--theme-primary-border)] w-12 first:rounded-tl-xl last:rounded-tr-xl",
                                 }),
                                 p.map((V, E) =>
                                   f.jsx(
                                     "th",
                                     {
                                       className:
-                                        "bg-[var(--theme-color-active)] p-4 text-sm md:text-base font-black text-white uppercase tracking-wider border-r border-orange-400 last:border-r-0 last:rounded-tr-xl",
+                                        "bg-[var(--theme-color-active)] p-4 text-sm md:text-base font-black text-white uppercase tracking-wider border-r border-[var(--theme-primary-border)] last:border-r-0 last:rounded-tr-xl",
                                       children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), V.title] }),
                                     },
                                     E,
@@ -204,14 +204,14 @@ const ex = (g) => g.trim().toLowerCase(),
                                 {
                                   className: `
                                             group transition-colors duration-200 
-                                            ${V % 2 === 0 ? "bg-white" : "bg-orange-50/30"}
+                                            ${V % 2 === 0 ? "bg-white" : "bg-[var(--theme-primary-soft)]/30"}
                                             hover:bg-[var(--theme-bgcolor)]
                                         `,
                                   style: { height: `${GS}px` },
                                   children: [
                                     f.jsx("td", {
                                       className:
-                                        "p-3 border border-slate-100 text-sm font-black text-orange-400/60 text-center select-none",
+                                        "p-3 border border-slate-100 text-sm font-black text-[var(--theme-primary)]/60 text-center select-none",
                                       children: V + 1,
                                     }),
                                     p.map((E, B) => {
@@ -225,18 +225,18 @@ const ex = (g) => g.trim().toLowerCase(),
                                         ce &&
                                         (Me +=
                                           Se === "correct"
-                                            ? " bg-green-50/50"
-                                            : " bg-red-50/50");
+                                            ? " bg-[var(--theme-success)]"
+                                            : " bg-[var(--theme-error)]");
                                       let Ue =
                                         "w-full text-center bg-transparent outline-none py-2 text-sm md:text-base font-bold transition-all border-b-2 border-dotted";
                                       return (
                                         ae && ce
                                           ? (Ue +=
                                               Se === "correct"
-                                                ? " text-green-700 border-green-500/50"
-                                                : " text-red-600 border-red-500/50")
+                                                ? " text-[var(--theme-success)] border-[var(--theme-success-border)]/50"
+                                                : " text-[var(--theme-error)] border-[var(--theme-error-border)]/50")
                                           : (Ue +=
-                                              " text-slate-700 border-slate-200 focus:border-blue-400 focus:text-[var(--theme-color)]"),
+                                              " text-slate-700 border-slate-200 focus:border-[var(--theme-primary-border)] focus:text-[var(--theme-color)]"),
                                         f.jsx(
                                           "td",
                                           {
@@ -311,12 +311,12 @@ const ex = (g) => g.trim().toLowerCase(),
                 }
                 .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
                 .custom-scrollbar::-webkit-scrollbar-thumb {
-                    background: #e2e8f0;
+                    background: var(--theme-border);
                     border-radius: 10px;
                     border: 3px solid transparent;
                     background-clip: padding-box;
                 }
-                .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #cbd5e1; background-clip: padding-box; }
+                .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: var(--theme-border); background-clip: padding-box; }
             `,
               }),
             ],

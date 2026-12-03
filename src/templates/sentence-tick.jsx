@@ -48,7 +48,7 @@ const jA = ({ data: g }) => {
                       "div",
                       {
                         className: `px-5 py-4 border-b last:border-none transition-all
-                  ${_ ? (G ? "bg-emerald-50" : "bg-red-50") : "hover:bg-blue-50/30"}`,
+                  ${_ ? (G ? "bg-[var(--theme-success-soft)]" : "bg-[var(--theme-error-soft)]") : "hover:bg-[var(--theme-primary-soft)]"}`,
                         children: [
                           v === "single" &&
                             f.jsxs("div", {
@@ -62,7 +62,7 @@ const jA = ({ data: g }) => {
                                   onClick: () => A(N, !0),
                                   className: `w-7 h-7 rounded border-2 flex items-center justify-center text-lg font-bold transition-all
                         ${b[N] ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-white" : "border-slate-400 text-transparent"}
-                        ${_ ? (G ? "bg-emerald-500 border-emerald-500" : b[N] ? "bg-red-500 border-red-500" : "") : ""}`,
+                        ${_ ? (G ? "bg-[var(--theme-success)] border-[var(--theme-success-border)]" : b[N] ? "bg-[var(--theme-error)] border-[var(--theme-error-border)]" : "") : ""}`,
                                   children: "✓",
                                 }),
                               ],
@@ -83,7 +83,7 @@ const jA = ({ data: g }) => {
                                       onClick: () => A(N, "a"),
                                       className: `w-7 h-7 rounded border-2 flex items-center justify-center text-lg font-bold transition-all
                           ${b[N] === "a" ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-white" : "border-slate-400 text-transparent"}
-                          ${_ ? (z.correct === "a" ? "bg-emerald-500 border-emerald-500 text-white" : b[N] === "a" ? "bg-red-500 border-red-500 text-white" : "") : ""}`,
+                          ${_ ? (z.correct === "a" ? "bg-[var(--theme-success)] border-[var(--theme-success-border)] text-white" : b[N] === "a" ? "bg-[var(--theme-error)] border-[var(--theme-error-border)] text-white" : "") : ""}`,
                                       children: "✓",
                                     }),
                                   ],
@@ -100,7 +100,7 @@ const jA = ({ data: g }) => {
                                       onClick: () => A(N, "b"),
                                       className: `w-7 h-7 rounded border-2 flex items-center justify-center text-lg font-bold transition-all
                           ${b[N] === "b" ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-white" : "border-slate-400 text-transparent"}
-                          ${_ ? (z.correct === "b" ? "bg-emerald-500 border-emerald-500 text-white" : b[N] === "b" ? "bg-red-500 border-red-500 text-white" : "") : ""}`,
+                          ${_ ? (z.correct === "b" ? "bg-[var(--theme-success)] border-[var(--theme-success-border)] text-white" : b[N] === "b" ? "bg-[var(--theme-error)] border-[var(--theme-error-border)] text-white" : "") : ""}`,
                                       children: "✓",
                                     }),
                                   ],

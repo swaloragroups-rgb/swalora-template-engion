@@ -100,9 +100,9 @@ export default function FibWithInlineTemplate() {
                     placeholder="..."
                     className={`w-28 sm:w-36 px-2.5 sm:px-3 py-1 rounded-lg border-2 text-center font-semibold outline-none transition-colors ${
                       isCorrect
-                        ? "border-emerald-500 bg-emerald-50 text-emerald-700"
+                        ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]"
                         : isWrong
-                          ? "border-rose-500 bg-rose-50 text-rose-700"
+                          ? "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]"
                           : "border-slate-300 bg-white focus:border-[var(--theme-color)]"
                     }`}
                   />

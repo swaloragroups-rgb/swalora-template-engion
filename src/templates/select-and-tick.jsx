@@ -75,7 +75,7 @@ const RN = () => {
                   children: [
                     f.jsxs("div", {
                       className:
-                        "absolute -top-3 -left-3 bg-green-600 text-white text-sm px-3 py-1 rounded-full shadow flex items-center gap-1 z-10",
+                        "absolute -top-3 -left-3 bg-[var(--theme-success)] text-white text-sm px-3 py-1 rounded-full shadow flex items-center gap-1 z-10",
                       children: [C, f.jsx("span", { children: "▷" })],
                     }),
                     j.image &&
@@ -106,11 +106,11 @@ const RN = () => {
                               _
                                 ? re
                                   ? (xe += ae
-                                      ? "bg-green-500 text-white font-bold shadow-sm"
-                                      : "border-dashed border-green-500 text-green-700 bg-green-50")
+                                      ? "bg-[var(--theme-success)] text-white font-bold shadow-sm"
+                                      : "border-dashed border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]")
                                   : ae
                                     ? (xe +=
-                                        "bg-red-500 text-white line-through opacity-80")
+                                        "bg-[var(--theme-error)] text-white line-through opacity-80")
                                     : (xe +=
                                         "bg-[var(--theme-bgcolor)] text-gray-400 opacity-50")
                                 : (xe += ae
@@ -160,15 +160,15 @@ const RN = () => {
                             _
                               ? ae
                                 ? (re += W
-                                    ? "bg-green-500 text-white"
-                                    : "border-2 border-dashed border-green-500 bg-white text-green-600")
+                                    ? "bg-[var(--theme-success)] text-white"
+                                    : "border-2 border-dashed border-[var(--theme-success-border)] bg-white text-[var(--theme-success)]")
                                 : W
-                                  ? (re += "bg-red-500 text-white")
+                                  ? (re += "bg-[var(--theme-error)] text-white")
                                   : (re +=
                                       "bg-gray-200 text-gray-400 opacity-50")
                               : (re += W
                                   ? "bg-[var(--theme-color)] text-white"
-                                  : "bg-yellow-400 hover:bg-yellow-500"),
+                                  : "bg-[var(--theme-primary)] hover:bg-[var(--theme-primary)]"),
                             f.jsxs(
                               "div",
                               {
@@ -178,7 +178,7 @@ const RN = () => {
                                   f.jsx("img", {
                                     src: Z.src,
                                     alt: "",
-                                    className: `w-20 h-20 md:w-24 md:h-24 object-contain rounded-md border-2 ${_ && ae ? "border-green-400" : "border-gray-200"}`,
+                                    className: `w-20 h-20 md:w-24 md:h-24 object-contain rounded-md border-2 ${_ && ae ? "border-[var(--theme-success-border)]" : "border-gray-200"}`,
                                   }),
                                   f.jsx("button", {
                                     onClick: () =>

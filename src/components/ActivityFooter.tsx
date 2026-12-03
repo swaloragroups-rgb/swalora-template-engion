@@ -68,7 +68,7 @@ const it = ({
                     disabled: w,
                     className: `px-3 sm:px-4 py-1.5 text-[13px] font-semibold rounded border
                                 bg-transparent transition-all duration-200
-                        ${w ? "text-gray-300 border-gray-200 cursor-not-allowed" : "text-[var(--theme-color-active)] border-[var(--theme-color-active)] cursor-pointer hover:bg-orange-50"}`,
+                        ${w ? "text-gray-300 border-gray-200 cursor-not-allowed" : "text-[var(--theme-color-active)] border-[var(--theme-color-active)] cursor-pointer hover:bg-[var(--theme-primary-soft)]"}`,
                     children: "← Prev",
                   }),
                   f.jsxs("span", {
@@ -82,7 +82,7 @@ const it = ({
                     disabled: _,
                     className: `px-3 sm:px-4 py-1.5 text-[13px] font-semibold rounded border
                                 bg-transparent transition-all duration-200
-                        ${_ ? "text-gray-300 border-gray-200 cursor-not-allowed" : "text-[var(--theme-color-active)] border-[var(--theme-color-active)] cursor-pointer hover:bg-orange-50"}`,
+                        ${_ ? "text-gray-300 border-gray-200 cursor-not-allowed" : "text-[var(--theme-color-active)] border-[var(--theme-color-active)] cursor-pointer hover:bg-[var(--theme-primary-soft)]"}`,
                     children: "Next →",
                   }),
                 ],

@@ -69,7 +69,7 @@ const _S = "WORD",
           return f.jsx("div", {
             ref: xe,
             className: `px-5 py-2 rounded-full font-semibold text-[15px] transition-all duration-200
-          ${T || de ? "bg-[var(--theme-bgcolor)] text-[#aaa] border-2 border-[#c8c8a0] cursor-not-allowed" : "bg-white text-[#3b4a1a] border-2 border-[#6b7c3a] hover:bg-[var(--theme-bgcolor)] cursor-move hover:scale-105"}
+          ${T || de ? "bg-[var(--theme-bgcolor)] text-[var(--theme-muted)] border-2 border-[var(--theme-primary-border)] cursor-not-allowed" : "bg-white text-[var(--theme-text)] border-2 border-[var(--theme-primary)] hover:bg-[var(--theme-bgcolor)] cursor-move hover:scale-105"}
           ${re ? "opacity-40" : "opacity-100"}`,
             children: ae.text,
           });
@@ -89,7 +89,7 @@ const _S = "WORD",
               f.jsx("div", {
                 ref: de,
                 className: `border rounded-md p-2 min-h-[40px] md:min-h-[48px] text-lg font-bold flex-1 flex items-center justify-center w-full
-          ${T ? (Ae ? "border-green-500 bg-green-50 text-green-700" : "border-red-500 bg-red-50 text-red-700") : xe ? "bg-[var(--theme-bgcolor)] border-[#6b7c3a]" : "bg-[var(--theme-bgcolor)] border-gray-300 shadow-inner"}`,
+          ${T ? (Ae ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]") : xe ? "bg-[var(--theme-bgcolor)] border-[var(--theme-primary)]" : "bg-[var(--theme-bgcolor)] border-gray-300 shadow-inner"}`,
                 children:
                   U[ae]?.text ||
                   f.jsx("span", {
@@ -113,7 +113,7 @@ const _S = "WORD",
             d &&
               f.jsx("h1", {
                 className:
-                  "text-lg md:text-xl text-center font-semibold mb-4 md:mb-6 text-[#3b4a1a]",
+                  "text-lg md:text-xl text-center font-semibold mb-4 md:mb-6 text-[var(--theme-text)]",
                 children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.dnd_with_img?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.dnd_with_img?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
               }),
             f.jsx("div", {
@@ -134,7 +134,7 @@ const _S = "WORD",
                     children: [
                       f.jsxs("div", {
                         className:
-                          "absolute -top-3 -left-3 bg-[#e85d04] text-white text-sm px-3 py-1 rounded-full shadow flex items-center gap-1",
+                          "absolute -top-3 -left-3 bg-[var(--theme-primary)] text-white text-sm px-3 py-1 rounded-full shadow flex items-center gap-1",
                         children: [xe + 1, f.jsx("span", { children: "▷" })],
                       }),
                       ae.image &&

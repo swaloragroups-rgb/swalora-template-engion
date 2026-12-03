@@ -231,7 +231,7 @@ const XA = () => {
                                             autoComplete: "off",
                                             className: `
                                 min-w-[120px] max-w-full text-center bg-transparent outline-none border-b-2 border-dotted text-[18px] h-[34px] px-2 leading-none
-                                ${A ? (W ? "border-green-500 text-green-600 font-bold" : "border-red-500 text-red-600 font-bold") : "border-[var(--theme-color)]/60 focus:border-[var(--theme-color-active)]"}
+                                ${A ? (W ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-[var(--theme-color)]/60 focus:border-[var(--theme-color-active)]"}
                               `,
                                           }),
                                           f.jsx(rn, {

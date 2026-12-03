@@ -103,7 +103,7 @@ const VA = () => {
                                                     bg-transparent
                                                     outline-none font-bold
                                                     transition-colors
-                                                    ${A ? (H ? "border-green-600 text-green-700" : "border-red-600 text-red-700") : "border-gray-500 focus:border-[var(--theme-color)]"}
+                                                    ${A ? (H ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-gray-500 focus:border-[var(--theme-color)]"}
                                                 `,
                                   }),
                                   f.jsx(rn, {

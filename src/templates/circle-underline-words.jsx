@@ -141,11 +141,11 @@ const hN = () => {
                                     Ae = C.underline.includes(Z);
                                   (ae
                                     ? (xe += de
-                                        ? " border-green-500 border-2 shadow-sm"
-                                        : " border-red-500 border-2 shadow-sm")
+                                        ? " border-[var(--theme-success-border)] border-2 shadow-sm"
+                                        : " border-[var(--theme-error-border)] border-2 shadow-sm")
                                     : de &&
                                       (xe +=
-                                        " border-2 border-dashed border-green-400 opacity-80 px-2 rounded-full"),
+                                        " border-2 border-dashed border-[var(--theme-success-border)] opacity-80 px-2 rounded-full"),
                                     re
                                       ? (xe += Ae
                                           ? " decoration-green-600 decoration-3"

@@ -92,14 +92,14 @@ function eN() {
                   placeholder: xe,
                   className: `
             w-full border-b-2 text-center py-1 text-sm md:text-base outline-none transition-all font-semibold
-            ${w ? (oe ? "border-green-500 text-green-700 bg-green-50" : "border-red-500 text-red-600 bg-red-50") : "border-gray-300 focus:border-[var(--theme-color)]"}
+            ${w ? (oe ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-gray-300 focus:border-[var(--theme-color)]"}
           `,
                 }),
                 w &&
                   !oe &&
                   f.jsx("span", {
                     className:
-                      "text-[10px] md:text-xs text-green-700 font-bold animate-pulse whitespace-nowrap",
+                      "text-[10px] md:text-xs text-[var(--theme-success)] font-bold animate-pulse whitespace-nowrap",
                     children: de.answer,
                   }),
               ],
@@ -162,7 +162,7 @@ function eN() {
                     {
                       className: `
                     p-6 rounded-2xl border-2 transition-all duration-300 shrink-0 bg-white
-                    ${w ? (de ? "border-green-300 shadow-green-50 shadow-lg" : "border-red-300 shadow-red-50 shadow-lg") : "border-slate-100 shadow-sm hover:border-blue-200 hover:shadow-md"}
+                    ${w ? (de ? "border-[var(--theme-success-border)] shadow-[var(--theme-success-soft)] shadow-lg" : "border-[var(--theme-error-border)] shadow-[var(--theme-error-soft)] shadow-lg") : "border-slate-100 shadow-sm hover:border-[var(--theme-primary-border)] hover:shadow-md"}
                   `,
                       style: { height: `${NS - 20}px` },
                       children: f.jsxs("div", {
@@ -170,7 +170,7 @@ function eN() {
                         children: [
                           f.jsx("div", {
                             className:
-                              "w-8 h-8 rounded-full bg-blue-100 text-[var(--theme-color)] flex items-center justify-center font-bold text-sm shrink-0 shadow-inner",
+                              "w-8 h-8 rounded-full bg-[var(--theme-primary-soft)] text-[var(--theme-color)] flex items-center justify-center font-bold text-sm shrink-0 shadow-inner",
                             children: xe,
                           }),
                           f.jsxs("div", {
