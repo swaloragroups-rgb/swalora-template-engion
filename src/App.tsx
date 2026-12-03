@@ -1,0 +1,63 @@
+import React from "react";
+import { TEMPLATE_RENDERERS } from "./templates/index.tsx";
+
+declare global {
+  interface Window {
+    QUIZ_DATA?: {
+      type?: string;
+      title?: string;
+      description?: string;
+      [key: string]: any;
+    };
+  }
+}
+
+function normalizeType(value: string): string {
+  return value.toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+function findTemplateRenderer(typeValue: string) {
+  if (!typeValue) return undefined;
+  if (TEMPLATE_RENDERERS[typeValue]) {
+    return TEMPLATE_RENDERERS[typeValue];
+  }
+  const target = normalizeType(typeValue);
+  const matchedKey = Object.keys(TEMPLATE_RENDERERS).find(
+    (key) => normalizeType(key) === target,
+  );
+  return matchedKey ? TEMPLATE_RENDERERS[matchedKey] : undefined;
+}
+
+export default function App() {
+  const quizData = typeof window !== "undefined" ? window.QUIZ_DATA : undefined;
+
+  if (!quizData) {
+    return (
+      <div className="w-full h-screen flex items-center justify-center bg-[#f5f5f5] font-['Poppins',sans-serif]">
+        <p className="text-slate-500 text-lg">
+          No quiz data found. Make sure{" "}
+          <code className="bg-slate-100 px-2 py-0.5 rounded text-sm">data.js</code>{" "}
+          is loaded.
+        </p>
+      </div>
+    );
+  }
+
+  const activeType = quizData.type || "";
+  const renderTemplate = findTemplateRenderer(activeType);
+
+  if (!renderTemplate) {
+    return (
+      <div className="w-full h-screen flex items-center justify-center bg-[#f5f5f5] font-['Poppins',sans-serif]">
+        <p className="text-slate-500 text-lg">
+          Unknown quiz type:{" "}
+          <code className="bg-slate-100 px-2 py-0.5 rounded text-sm">
+            {activeType}
+          </code>
+        </p>
+      </div>
+    );
+  }
+
+  return <React.Fragment key={activeType}>{renderTemplate(quizData)}</React.Fragment>;
+}
