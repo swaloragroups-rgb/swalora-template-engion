@@ -29,6 +29,30 @@ function findTemplateRenderer(typeValue: string) {
   return matchedKey ? TEMPLATE_RENDERERS[matchedKey] : undefined;
 }
 
+function findTemplateData(
+  quizData: NonNullable<Window["QUIZ_DATA"]>,
+  typeValue: string,
+) {
+  const normalizedType = normalizeType(typeValue);
+  const dataKey = Object.keys(quizData).find(
+    (key) => key !== "type" && normalizeType(key) === normalizedType,
+  );
+  const templateData = dataKey ? quizData[dataKey] : undefined;
+  return templateData && typeof templateData === "object" ? templateData : undefined;
+}
+
+function syncTemplateMetadata(
+  quizData: NonNullable<Window["QUIZ_DATA"]>,
+  typeValue: string,
+) {
+  const templateData = findTemplateData(quizData, typeValue);
+  if (!templateData) return;
+
+  // Several legacy templates read metadata from the root object.
+  if (templateData.title) quizData.title = templateData.title;
+  if (templateData.titlePrefix) quizData.titlePrefix = templateData.titlePrefix;
+}
+
 function QuizWorkspace({
   quizData,
 }: {
@@ -40,6 +64,7 @@ function QuizWorkspace({
     // Keep legacy templates that read window.QUIZ_DATA in sync with React.
     if (window.QUIZ_DATA) {
       window.QUIZ_DATA.type = nextType;
+      syncTemplateMetadata(window.QUIZ_DATA, nextType);
     }
     setActiveType(nextType);
   };
@@ -86,5 +111,6 @@ export default function App() {
     );
   }
 
+  syncTemplateMetadata(quizData, quizData.type || "");
   return <QuizWorkspace quizData={quizData} />;
 }
