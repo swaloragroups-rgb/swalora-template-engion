@@ -3,10 +3,13 @@ import { jsx, jsxs, Fragment } from "react/jsx-runtime";
 import EA from "canvas-confetti";
 import { useDrag as Fm, useDrop as Wm } from "react-dnd";
 import it from "../components/ActivityFooter.tsx";
+import TemplateHeader from "../components/TemplateHeader.tsx";
 
 const k = React;
 const f = { jsx, jsxs, Fragment };
 const NS = 165;
+const FA = 1;
+const WA = 3;
 
 function eN() {
     const d = window.QUIZ_DATA?.word_formation || { questions: [] },
@@ -116,16 +119,18 @@ function eN() {
       children: [
         f.jsxs("div", {
           className:
-            "shrink-0 text-center py-4 px-6 border-b border-[var(--theme-on-primary)] bg-[var(--theme-bgcolor)]/50 backdrop-blur-md",
+            "shrink-0 px-6 py-4 border-b border-[var(--theme-border-subtle)] bg-[var(--theme-bgcolor)]/50 backdrop-blur-md",
           children: [
-            f.jsx("h1", {
-              className:
-                "text-xl sm:text-2xl font-bold text-[var(--theme-color)] tracking-tight",
-              children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title || "Word Formation"] }),
+            f.jsx(TemplateHeader, {
+              titlePrefix:
+                window.QUIZ_DATA?.word_formation?.titlePrefix ||
+                window.QUIZ_DATA?.titlePrefix,
+              title: d.title || "Word Formation",
+              className: "justify-center mb-2",
             }),
             d.description &&
               f.jsx("p", {
-                className: "text-sm text-[var(--theme-muted)] mt-1 font-medium italic",
+                className: "text-sm text-[var(--theme-muted)] text-center font-medium italic",
                 children: d.description,
               }),
           ],

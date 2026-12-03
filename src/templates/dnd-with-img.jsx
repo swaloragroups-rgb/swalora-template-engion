@@ -5,6 +5,7 @@ import { useDrag as Fm, useDrop as Wm, DndProvider as Ed } from "react-dnd";
 import { HTML5Backend as Td } from "react-dnd-html5-backend";
 import it from "../components/ActivityFooter.tsx";
 import rn from "../components/AnswerBadge.tsx";
+import TemplateHeader from "../components/TemplateHeader.tsx";
 
 const k = React;
 const f = { jsx, jsxs, Fragment };
@@ -111,10 +112,12 @@ const _S = "WORD",
           className: "max-w-7xl mx-auto p-4 md:p-6",
           children: [
             d &&
-              f.jsx("h1", {
-                className:
-                  "text-lg md:text-xl text-center font-semibold mb-4 md:mb-6 text-[var(--theme-text)]",
-                children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.dnd_with_img?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.dnd_with_img?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
+              f.jsx(TemplateHeader, {
+                titlePrefix:
+                  window.QUIZ_DATA?.dnd_with_img?.titlePrefix ||
+                  window.QUIZ_DATA?.titlePrefix,
+                title: d,
+                className: "justify-center mb-4 md:mb-6",
               }),
             f.jsx("div", {
               className:

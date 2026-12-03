@@ -5,11 +5,13 @@ import { useDrag as Fm, useDrop as Wm } from "react-dnd";
 import it from "../components/ActivityFooter.tsx";
 import rn from "../components/AnswerBadge.tsx";
 import WordBank from "../components/WordBank.tsx";
+import TemplateHeader from "../components/TemplateHeader.tsx";
 
 const k = React;
 const f = { jsx, jsxs, Fragment };
 const GS = 90;
 const UN = 64;
+const HN = 1;
 
 const ex = (g) => g.trim().toLowerCase(),
     LN = ({
@@ -124,14 +126,13 @@ const ex = (g) => g.trim().toLowerCase(),
               "w-full h-screen flex flex-col bg-[var(--theme-bgcolor)] font-['Poppins',sans-serif] overflow-hidden",
             children: [
               g &&
-                f.jsx("div", {
+                f.jsx(TemplateHeader, {
+                  titlePrefix:
+                    window.QUIZ_DATA?.chart_table?.titlePrefix ||
+                    window.QUIZ_DATA?.titlePrefix,
+                  title: g,
                   className:
-                    "shrink-0 bg-[var(--theme-bgcolor)] border-b border-[var(--theme-border-subtle)] py-4 px-6 text-center shadow-sm",
-                  children: f.jsx("h1", {
-                    className:
-                      "text-xl md:text-2xl font-bold text-[var(--theme-text)] tracking-tight",
-                    children: g,
-                  }),
+                    "shrink-0 justify-center border-b border-[var(--theme-border-subtle)] py-4 px-6 mb-0 shadow-sm",
                 }),
               f.jsxs("div", {
                 className:
@@ -165,7 +166,7 @@ const ex = (g) => g.trim().toLowerCase(),
                                     {
                                       className:
                                         "bg-[var(--theme-color-active)] p-4 text-sm md:text-base font-black text-[var(--theme-on-primary)] uppercase tracking-wider border-r border-[var(--theme-primary-border)] last:border-r-0 last:rounded-tr-xl",
-                                      children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), V.title] }),
+                                      children: V.title,
                                     },
                                     E,
                                   ),

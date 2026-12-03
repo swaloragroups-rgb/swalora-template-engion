@@ -3,6 +3,7 @@ import { jsx, jsxs, Fragment } from "react/jsx-runtime";
 import EA from "canvas-confetti";
 import { useDrag as Fm, useDrop as Wm } from "react-dnd";
 import it from "../components/ActivityFooter.tsx";
+import TemplateHeader from "../components/TemplateHeader.tsx";
 
 const k = React;
 const f = { jsx, jsxs, Fragment };
@@ -28,10 +29,12 @@ const jN = () => {
         className:
           "max-w-7xl mx-auto p-4 md:p-6 flex flex-col min-h-[calc(100vh-4rem)]",
         children: [
-          f.jsx("h2", {
-            className:
-              "text-lg md:text-xl font-semibold mb-2 text-center text-[var(--theme-color)]",
-            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
+          f.jsx(TemplateHeader, {
+            titlePrefix:
+              window.QUIZ_DATA?.group_sorting?.titlePrefix ||
+              window.QUIZ_DATA?.titlePrefix,
+            title: g.title,
+            className: "justify-center mb-2",
           }),
           f.jsx("p", {
             className: "text-[var(--theme-text-secondary)] text-center mb-6",
@@ -58,7 +61,7 @@ const jN = () => {
                           className: "w-12 h-12 object-contain mb-2",
                         }),
                       f.jsx("span", {
-                        className: "font-medium text-[var(--theme-on-primary)]",
+                        className: "font-medium text-[var(--theme-wordbank-chip-text)]",
                         children: Y.text,
                       }),
                     ],
