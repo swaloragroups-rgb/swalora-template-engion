@@ -43,7 +43,7 @@ const sN = () => {
         }, 0),
         Q = _;
       return f.jsx("div", {
-        className: "h-screen flex flex-col bg-white overflow-hidden",
+        className: "h-screen flex flex-col bg-[var(--theme-bgcolor)] overflow-hidden",
         children: f.jsxs("div", {
           className:
             "flex-1 flex flex-col min-h-0 px-4 md:px-6 pt-4 md:pt-6 max-w-7xl mx-auto w-full",
@@ -54,7 +54,7 @@ const sN = () => {
               children: [
                 f.jsx("div", {
                   className:
-                    "w-10 h-10 md:w-12 md:h-12 rounded-full bg-[var(--color-theme-active)] text-white flex items-center justify-center font-bold text-base md:text-lg shrink-0 shadow-md",
+                    "w-10 h-10 md:w-12 md:h-12 rounded-full bg-[var(--color-theme-active)] text-[var(--theme-on-primary)] flex items-center justify-center font-bold text-base md:text-lg shrink-0 shadow-md",
                   children: window.QUIZ_DATA?.match_activity?.titlePrefix || window.QUIZ_DATA?.titlePrefix || "A1",
                 }),
                 f.jsx("h1", {
@@ -74,7 +74,7 @@ const sN = () => {
                     src: d,
                     alt: "match scene",
                     className:
-                      "w-full h-full max-h-full object-contain rounded-xl shadow-sm border border-gray-100",
+                      "w-full h-full max-h-full object-contain rounded-xl shadow-sm border border-[var(--theme-border-subtle)]",
                   }),
                 }),
                 f.jsxs("div", {
@@ -84,7 +84,7 @@ const sN = () => {
                       f.jsx("div", {
                         className: "flex justify-center mb-3 shrink-0",
                         children: f.jsxs("span", {
-                          className: "text-sm font-medium text-gray-600",
+                          className: "text-sm font-medium text-[var(--theme-text-secondary)]",
                           children: ["Page ", A + 1, " of ", X],
                         }),
                       }),
@@ -101,13 +101,13 @@ const sN = () => {
                           "div",
                           {
                             className:
-                              "flex items-center gap-2 md:gap-3 bg-[var(--theme-bgcolor)] px-3 py-2 rounded-xl border border-gray-200 shadow-sm h-12 md:h-14 w-full",
+                              "flex items-center gap-2 md:gap-3 bg-[var(--theme-bgcolor)] px-3 py-2 rounded-xl border border-[var(--theme-border)] shadow-sm h-12 md:h-14 w-full",
                             children: [
                               f.jsxs("div", {
                                 className: "flex flex-row items-center gap-1",
                                 children: [
                                   f.jsx("div", {
-                                    className: `w-12 md:w-14 h-10 md:h-12 flex items-center justify-center rounded-lg border-2 text-base md:text-xl font-bold bg-white shrink-0
+                                    className: `w-12 md:w-14 h-10 md:h-12 flex items-center justify-center rounded-lg border-2 text-base md:text-xl font-bold bg-[var(--theme-bgcolor)] shrink-0
                                                 ${_ ? (C ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-[var(--color-theme)]"}`,
                                     children: _
                                       ? J
@@ -130,7 +130,7 @@ const sN = () => {
                               }),
                               f.jsxs("span", {
                                 className:
-                                  "flex-1 min-w-0 text-sm md:text-base font-medium text-gray-800 truncate",
+                                  "flex-1 min-w-0 text-sm md:text-base font-medium text-[var(--theme-text)] truncate",
                                 children: [
                                   f.jsxs("span", {
                                     className:
@@ -152,7 +152,7 @@ const sN = () => {
               ],
             }),
             f.jsx("div", {
-              className: "mt-3 pt-3 border-t border-gray-300 shrink-0",
+              className: "mt-3 pt-3 border-t border-[var(--theme-border-strong)] shrink-0",
               children: f.jsx(it, {
                 score: M,
                 totalQuestions: v,

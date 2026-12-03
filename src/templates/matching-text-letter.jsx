@@ -39,7 +39,7 @@ const iN = ({ data: g }) => {
                 children: f.jsx("h2", {
                   className:
                     "text-[var(--theme-color)] font-semibold text-[16px] sm:text-[20px] leading-tight tracking-wide",
-                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
+                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
               f.jsxs("div", {
@@ -48,27 +48,27 @@ const iN = ({ data: g }) => {
                 children: [
                   f.jsx("div", {
                     className:
-                      "bg-[var(--theme-color)] text-white text-center py-1 rounded-t-lg font-bold text-[14px] sm:text-[16px]",
+                      "bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-center py-1 rounded-t-lg font-bold text-[14px] sm:text-[16px]",
                     children: "A",
                   }),
                   f.jsx("div", { className: "w-[40px] sm:w-[50px]" }),
                   f.jsx("div", {
                     className:
-                      "bg-[var(--theme-color)] text-white text-center py-1 rounded-t-lg font-bold text-[14px] sm:text-[16px]",
+                      "bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-center py-1 rounded-t-lg font-bold text-[14px] sm:text-[16px]",
                     children: "B",
                   }),
                 ],
               }),
               f.jsx("div", {
                 className:
-                  "flex-1 min-h-0 bg-white rounded-b-lg shadow-sm border border-slate-100 border-t-0 flex flex-col",
+                  "flex-1 min-h-0 bg-[var(--theme-bgcolor)] rounded-b-lg shadow-sm border border-[var(--theme-border-subtle)] border-t-0 flex flex-col",
                 children: H.map((M, Q) => {
                   const j = N(M),
                     J = L[Q];
                   return f.jsxs(
                     "div",
                     {
-                      className: `grid grid-cols-[1fr_auto_1fr] gap-2 sm:gap-4 items-center px-3 sm:px-4 flex-1 border-b border-slate-100 last:border-b-0 transition-colors duration-200 ${X ? (j ? "bg-[var(--theme-success-soft)]" : "bg-[var(--theme-error-soft)]/40") : "hover:bg-[var(--theme-primary-soft)]"}`,
+                      className: `grid grid-cols-[1fr_auto_1fr] gap-2 sm:gap-4 items-center px-3 sm:px-4 flex-1 border-b border-[var(--theme-border-subtle)] last:border-b-0 transition-colors duration-200 ${X ? (j ? "bg-[var(--theme-success-soft)]" : "bg-[var(--theme-error-soft)]/40") : "hover:bg-[var(--theme-primary-soft)]"}`,
                       children: [
                         f.jsxs("div", {
                           className:
@@ -76,12 +76,12 @@ const iN = ({ data: g }) => {
                           children: [
                             f.jsxs("span", {
                               className:
-                                "text-[13px] sm:text-[16px] font-semibold text-slate-400 shrink-0 w-5",
+                                "text-[13px] sm:text-[16px] font-semibold text-[var(--theme-muted-light)] shrink-0 w-5",
                               children: [M.id, "."],
                             }),
                             f.jsx("span", {
                               className:
-                                "text-[14px] sm:text-[17px] text-slate-700 leading-tight",
+                                "text-[14px] sm:text-[17px] text-[var(--theme-text)] leading-tight",
                               children: M.leftText,
                             }),
                           ],
@@ -122,7 +122,7 @@ const iN = ({ data: g }) => {
                               }),
                               f.jsx("span", {
                                 className:
-                                  "text-[14px] sm:text-[17px] text-slate-700 leading-tight",
+                                  "text-[14px] sm:text-[17px] text-[var(--theme-text)] leading-tight",
                                 children: J.text,
                               }),
                             ],

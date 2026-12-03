@@ -50,11 +50,11 @@ const it = ({
           }),
           f.jsxs("div", {
             className: `fixed bottom-0 left-0 z-[100] flex flex-wrap items-center justify-between gap-3 w-full\r
-                            px-4 py-3 bg-white border-t border-gray-200 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]\r
+                            px-4 py-3 bg-[var(--theme-bgcolor)] border-t border-[var(--theme-border)] shadow-[var(--theme-footer-shadow)]\r
                             sm:flex-nowrap`,
             children: [
               f.jsxs("div", {
-                className: `px-3 py-1 rounded text-white text-sm font-bold order-1
+                className: `px-3 py-1 rounded text-[var(--theme-on-primary)] text-sm font-bold order-1
                     ${p ? "bg-[var(--theme-color-active)]" : "bg-[var(--theme-color-active)]"}`,
                 children: [p ? g : 0, " / ", d],
               }),
@@ -68,12 +68,12 @@ const it = ({
                     disabled: w,
                     className: `px-3 sm:px-4 py-1.5 text-[13px] font-semibold rounded border
                                 bg-transparent transition-all duration-200
-                        ${w ? "text-gray-300 border-gray-200 cursor-not-allowed" : "text-[var(--theme-color-active)] border-[var(--theme-color-active)] cursor-pointer hover:bg-[var(--theme-primary-soft)]"}`,
+                        ${w ? "text-[var(--theme-muted-light)] border-[var(--theme-border)] cursor-not-allowed" : "text-[var(--theme-color-active)] border-[var(--theme-color-active)] cursor-pointer hover:bg-[var(--theme-primary-soft)]"}`,
                     children: "← Prev",
                   }),
                   f.jsxs("span", {
                     className:
-                      "text-[13px] font-semibold text-slate-500 whitespace-nowrap",
+                      "text-[13px] font-semibold text-[var(--theme-muted)] whitespace-nowrap",
                     children: [v + 1, " / ", b],
                   }),
                   f.jsx("button", {
@@ -82,7 +82,7 @@ const it = ({
                     disabled: _,
                     className: `px-3 sm:px-4 py-1.5 text-[13px] font-semibold rounded border
                                 bg-transparent transition-all duration-200
-                        ${_ ? "text-gray-300 border-gray-200 cursor-not-allowed" : "text-[var(--theme-color-active)] border-[var(--theme-color-active)] cursor-pointer hover:bg-[var(--theme-primary-soft)]"}`,
+                        ${_ ? "text-[var(--theme-muted-light)] border-[var(--theme-border)] cursor-not-allowed" : "text-[var(--theme-color-active)] border-[var(--theme-color-active)] cursor-pointer hover:bg-[var(--theme-primary-soft)]"}`,
                     children: "Next →",
                   }),
                 ],
@@ -95,15 +95,15 @@ const it = ({
                     id: `${N}-check-btn`,
                     onClick: T,
                     disabled: X,
-                    className: `px-4 sm:px-6 py-2 text-[13px] font-semibold text-white rounded
+                    className: `px-4 sm:px-6 py-2 text-[13px] font-semibold text-[var(--theme-on-primary)] rounded
                                 border-none transition-all duration-200
-                        ${X ? "bg-gray-300 cursor-not-allowed opacity-60" : "bg-[var(--theme-color-active)] cursor-pointer hover:brightness-90 active:scale-95"}`,
+                        ${X ? "bg-[var(--theme-surface-strong)] cursor-not-allowed opacity-60" : "bg-[var(--theme-color-active)] cursor-pointer hover:brightness-90 active:scale-95"}`,
                     children: Y,
                   }),
                   f.jsx("button", {
                     id: `${N}-reset-btn`,
                     onClick: z,
-                    className: `px-4 sm:px-6 py-2 text-[13px] font-semibold text-white\r
+                    className: `px-4 sm:px-6 py-2 text-[13px] font-semibold text-[var(--theme-on-primary)]\r
                                bg-[var(--theme-color-active)] rounded border-none cursor-pointer\r
                                hover:brightness-90 active:scale-95 transition-all duration-200`,
                     children: "Reset",

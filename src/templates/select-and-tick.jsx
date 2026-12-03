@@ -59,7 +59,7 @@ const RN = () => {
           f.jsx("h2", {
             className:
               "text-lg md:text-xl text-center font-semibold mb-6 md:mb-10",
-            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
+            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
           }),
           f.jsx("div", {
             className:
@@ -71,11 +71,11 @@ const RN = () => {
                 "div",
                 {
                   className:
-                    "w-full max-w-[340px] sm:w-[320px] md:w-[350px] bg-white rounded-xl shadow-md p-5 md:p-6 flex flex-col relative",
+                    "w-full max-w-[340px] sm:w-[320px] md:w-[350px] bg-[var(--theme-bgcolor)] rounded-xl shadow-md p-5 md:p-6 flex flex-col relative",
                   children: [
                     f.jsxs("div", {
                       className:
-                        "absolute -top-3 -left-3 bg-[var(--theme-success)] text-white text-sm px-3 py-1 rounded-full shadow flex items-center gap-1 z-10",
+                        "absolute -top-3 -left-3 bg-[var(--theme-success)] text-[var(--theme-on-primary)] text-sm px-3 py-1 rounded-full shadow flex items-center gap-1 z-10",
                       children: [C, f.jsx("span", { children: "▷" })],
                     }),
                     j.image &&
@@ -106,16 +106,16 @@ const RN = () => {
                               _
                                 ? re
                                   ? (xe += ae
-                                      ? "bg-[var(--theme-success)] text-white font-bold shadow-sm"
+                                      ? "bg-[var(--theme-success)] text-[var(--theme-on-primary)] font-bold shadow-sm"
                                       : "border-dashed border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]")
                                   : ae
                                     ? (xe +=
-                                        "bg-[var(--theme-error)] text-white line-through opacity-80")
+                                        "bg-[var(--theme-error)] text-[var(--theme-on-primary)] line-through opacity-80")
                                     : (xe +=
-                                        "bg-[var(--theme-bgcolor)] text-gray-400 opacity-50")
+                                        "bg-[var(--theme-bgcolor)] text-[var(--theme-muted-light)] opacity-50")
                                 : (xe += ae
-                                    ? "bg-[var(--theme-color)] text-white shadow-md scale-105"
-                                    : "bg-gray-100 hover:bg-gray-200 shadow-sm"),
+                                    ? "bg-[var(--theme-color)] text-[var(--theme-on-primary)] shadow-md scale-105"
+                                    : "bg-[var(--theme-surface)] hover:bg-[var(--theme-surface-muted)] shadow-sm"),
                               f.jsxs(
                                 xi.Fragment,
                                 {
@@ -130,7 +130,7 @@ const RN = () => {
                                       j.image &&
                                       f.jsx("span", {
                                         className:
-                                          "font-bold text-gray-400 mx-1",
+                                          "font-bold text-[var(--theme-muted-light)] mx-1",
                                         children: "/",
                                       }),
                                   ],
@@ -160,14 +160,14 @@ const RN = () => {
                             _
                               ? ae
                                 ? (re += W
-                                    ? "bg-[var(--theme-success)] text-white"
-                                    : "border-2 border-dashed border-[var(--theme-success-border)] bg-white text-[var(--theme-success)]")
+                                    ? "bg-[var(--theme-success)] text-[var(--theme-on-primary)]"
+                                    : "border-2 border-dashed border-[var(--theme-success-border)] bg-[var(--theme-bgcolor)] text-[var(--theme-success)]")
                                 : W
-                                  ? (re += "bg-[var(--theme-error)] text-white")
+                                  ? (re += "bg-[var(--theme-error)] text-[var(--theme-on-primary)]")
                                   : (re +=
-                                      "bg-gray-200 text-gray-400 opacity-50")
+                                      "bg-[var(--theme-surface-muted)] text-[var(--theme-muted-light)] opacity-50")
                               : (re += W
-                                  ? "bg-[var(--theme-color)] text-white"
+                                  ? "bg-[var(--theme-color)] text-[var(--theme-on-primary)]"
                                   : "bg-[var(--theme-primary)] hover:bg-[var(--theme-primary)]"),
                             f.jsxs(
                               "div",
@@ -178,7 +178,7 @@ const RN = () => {
                                   f.jsx("img", {
                                     src: Z.src,
                                     alt: "",
-                                    className: `w-20 h-20 md:w-24 md:h-24 object-contain rounded-md border-2 ${_ && ae ? "border-[var(--theme-success-border)]" : "border-gray-200"}`,
+                                    className: `w-20 h-20 md:w-24 md:h-24 object-contain rounded-md border-2 ${_ && ae ? "border-[var(--theme-success-border)]" : "border-[var(--theme-border)]"}`,
                                   }),
                                   f.jsx("button", {
                                     onClick: () =>
@@ -202,7 +202,7 @@ const RN = () => {
           }),
           f.jsx("div", {
             className:
-              "mt-8 pt-6 border-t border-gray-300 w-full mt-auto shrink-0",
+              "mt-8 pt-6 border-t border-[var(--theme-border-strong)] w-full mt-auto shrink-0",
             children: f.jsx(it, {
               score: Q,
               totalQuestions: d.length,

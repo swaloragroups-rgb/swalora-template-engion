@@ -71,10 +71,10 @@ const lN = () => {
             text-center
             transition-all
             duration-200
-            bg-white
+            bg-[var(--theme-bgcolor)]
             w-full
             ${ae ? "cursor-move" : ""}
-            ${W ? (Z ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]") : "border-gray-200 hover:border-[var(--theme-color)]"}
+            ${W ? (Z ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]") : "border-[var(--theme-border)] hover:border-[var(--theme-color)]"}
           `,
                 children: [
                   Ae &&
@@ -142,23 +142,23 @@ const lN = () => {
         },
         j = T ? U.reduce((J, C, Z) => (C.id === w[Z].id ? J + 1 : J), 0) : 0;
       return f.jsxs("div", {
-        className: "min-h-screen flex flex-col bg-white",
+        className: "min-h-screen flex flex-col bg-[var(--theme-bgcolor)]",
         children: [
           f.jsxs("div", {
             className: "flex-1 px-3 md:px-6 pt-4",
             children: [
               f.jsxs("div", {
                 className:
-                  "flex items-center w-[80%] gap-3 mb-4 pb-3 border-b-2 border-gray-300 mx-auto",
+                  "flex items-center w-[80%] gap-3 mb-4 pb-3 border-b-2 border-[var(--theme-border-strong)] mx-auto",
                 children: [
                   v &&
                     f.jsx("div", {
                       className:
-                        "w-9 h-9 md:w-10 md:h-10 rounded-full bg-[var(--theme-color)] text-white flex items-center justify-center font-bold text-sm md:text-base shrink-0 shadow-md",
+                        "w-9 h-9 md:w-10 md:h-10 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] flex items-center justify-center font-bold text-sm md:text-base shrink-0 shadow-md",
                       children: v,
                     }),
                   f.jsx("h2", {
-                    className: "font-bold text-base md:text-lg text-gray-800",
+                    className: "font-bold text-base md:text-lg text-[var(--theme-text)]",
                     children: p,
                   }),
                 ],
@@ -182,7 +182,7 @@ const lN = () => {
             ],
           }),
           f.jsx("div", {
-            className: "border-t border-gray-200 p-3",
+            className: "border-t border-[var(--theme-border)] p-3",
             children: f.jsx(it, {
               score: j,
               totalQuestions: w.length,

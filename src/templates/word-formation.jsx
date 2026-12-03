@@ -92,7 +92,7 @@ function eN() {
                   placeholder: xe,
                   className: `
             w-full border-b-2 text-center py-1 text-sm md:text-base outline-none transition-all font-semibold
-            ${w ? (oe ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-gray-300 focus:border-[var(--theme-color)]"}
+            ${w ? (oe ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-[var(--theme-border-strong)] focus:border-[var(--theme-color)]"}
           `,
                 }),
                 w &&
@@ -106,7 +106,7 @@ function eN() {
             })
           : f.jsx("span", {
               className:
-                "text-sm sm:text-base md:text-lg font-bold text-gray-700 px-2 py-1",
+                "text-sm sm:text-base md:text-lg font-bold text-[var(--theme-text)] px-2 py-1",
               children: de.text,
             });
       };
@@ -116,16 +116,16 @@ function eN() {
       children: [
         f.jsxs("div", {
           className:
-            "shrink-0 text-center py-4 px-6 border-b border-white bg-white/50 backdrop-blur-md",
+            "shrink-0 text-center py-4 px-6 border-b border-[var(--theme-on-primary)] bg-[var(--theme-bgcolor)]/50 backdrop-blur-md",
           children: [
             f.jsx("h1", {
               className:
                 "text-xl sm:text-2xl font-bold text-[var(--theme-color)] tracking-tight",
-              children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title || "Word Formation"] }),
+              children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title || "Word Formation"] }),
             }),
             d.description &&
               f.jsx("p", {
-                className: "text-sm text-gray-500 mt-1 font-medium italic",
+                className: "text-sm text-[var(--theme-muted)] mt-1 font-medium italic",
                 children: d.description,
               }),
           ],
@@ -137,10 +137,10 @@ function eN() {
             d.image &&
               f.jsx("div", {
                 className:
-                  "w-full md:w-1/2 h-1/4 md:h-full p-6 flex items-center justify-center bg-white border-r border-slate-100 overflow-hidden",
+                  "w-full md:w-1/2 h-1/4 md:h-full p-6 flex items-center justify-center bg-[var(--theme-bgcolor)] border-r border-[var(--theme-border-subtle)] overflow-hidden",
                 children: f.jsx("div", {
                   className:
-                    "w-full h-full rounded-3xl overflow-hidden shadow-sm border-4 border-white flex items-center justify-center bg-[var(--theme-bgcolor)] transition-all hover:shadow-xl group",
+                    "w-full h-full rounded-3xl overflow-hidden shadow-sm border-4 border-[var(--theme-on-primary)] flex items-center justify-center bg-[var(--theme-bgcolor)] transition-all hover:shadow-xl group",
                   children: f.jsx("img", {
                     src: d.image,
                     alt: "Word formation illustration",
@@ -161,8 +161,8 @@ function eN() {
                     "div",
                     {
                       className: `
-                    p-6 rounded-2xl border-2 transition-all duration-300 shrink-0 bg-white
-                    ${w ? (de ? "border-[var(--theme-success-border)] shadow-[var(--theme-success-soft)] shadow-lg" : "border-[var(--theme-error-border)] shadow-[var(--theme-error-soft)] shadow-lg") : "border-slate-100 shadow-sm hover:border-[var(--theme-primary-border)] hover:shadow-md"}
+                    p-6 rounded-2xl border-2 transition-all duration-300 shrink-0 bg-[var(--theme-bgcolor)]
+                    ${w ? (de ? "border-[var(--theme-success-border)] shadow-[var(--theme-success-soft)] shadow-lg" : "border-[var(--theme-error-border)] shadow-[var(--theme-error-soft)] shadow-lg") : "border-[var(--theme-border-subtle)] shadow-sm hover:border-[var(--theme-primary-border)] hover:shadow-md"}
                   `,
                       style: { height: `${NS - 20}px` },
                       children: f.jsxs("div", {
@@ -180,13 +180,13 @@ function eN() {
                               W(ae, "part1", "Prefix..."),
                               f.jsx("span", {
                                 className:
-                                  "text-xl font-black text-slate-300 select-none",
+                                  "text-xl font-black text-[var(--theme-muted-light)] select-none",
                                 children: "+",
                               }),
                               W(ae, "part2", "Suffix..."),
                               f.jsx("span", {
                                 className:
-                                  "text-xl font-black text-slate-300 select-none",
+                                  "text-xl font-black text-[var(--theme-muted-light)] select-none",
                                 children: "=",
                               }),
                               W(ae, "result", "Result..."),

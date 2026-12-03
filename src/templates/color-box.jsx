@@ -15,7 +15,7 @@ const OA = () => {
           className:
             "w-full h-screen flex items-center justify-center bg-[var(--theme-bgcolor)] font-['Poppins',sans-serif]",
           children: f.jsx("p", {
-            className: "text-slate-500 text-lg",
+            className: "text-[var(--theme-muted)] text-lg",
             children: "Loading Color Box data...",
           }),
         });
@@ -45,13 +45,13 @@ const OA = () => {
                 f.jsx("h1", {
                   className:
                     "text-[var(--theme-color)] font-semibold text-[22px] md:text-[24px] mb-6 px-2",
-                  children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.color_box?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.color_box?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), p] }),
+                  children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.color_box?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.color_box?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), p] }),
                 }),
                 f.jsx("div", {
                   className:
-                    "bg-white rounded-2xl shadow-sm border border-slate-100/50 overflow-hidden",
+                    "bg-[var(--theme-bgcolor)] rounded-2xl shadow-sm border border-[var(--theme-border-subtle)]/50 overflow-hidden",
                   children: f.jsx("div", {
-                    className: "flex flex-col divide-y divide-slate-100",
+                    className: "flex flex-col divide-y divide-[var(--theme-border-subtle)]",
                     children: d.map((Y, z) => {
                       const N = v[z];
                       return (
@@ -67,7 +67,7 @@ const OA = () => {
                                   "flex items-center justify-center h-[32px]",
                                 children: f.jsx("div", {
                                   className:
-                                    "w-2 h-2 rounded-full bg-slate-300 shrink-0",
+                                    "w-2 h-2 rounded-full bg-[var(--theme-surface-strong)] shrink-0",
                                 }),
                               }),
                               f.jsxs("div", {
@@ -76,7 +76,7 @@ const OA = () => {
                                 children: [
                                   f.jsxs("span", {
                                     className:
-                                      "text-[20px] md:text-[22px] text-slate-700 tracking-wide",
+                                      "text-[20px] md:text-[22px] text-[var(--theme-text)] tracking-wide",
                                     children: [z + 1, ". ", Y.sentence],
                                   }),
                                   f.jsx("div", {
@@ -91,16 +91,16 @@ const OA = () => {
                                         w
                                           ? (H
                                               ? (L +=
-                                                  "bg-[var(--theme-success)] text-white shadow-sm")
+                                                  "bg-[var(--theme-success)] text-[var(--theme-on-primary)] shadow-sm")
                                               : F && !H
                                                 ? (L +=
-                                                    "bg-[var(--theme-error)] text-white shadow-sm line-through")
+                                                    "bg-[var(--theme-error)] text-[var(--theme-on-primary)] shadow-sm line-through")
                                                 : (L +=
                                                     "text-[var(--theme-color)]/50 hover:bg-transparent"),
                                             (L += " cursor-default"))
                                           : F
                                             ? (L +=
-                                                "bg-[var(--theme-color)] text-white shadow-sm")
+                                                "bg-[var(--theme-color)] text-[var(--theme-on-primary)] shadow-sm")
                                             : (L +=
                                                 "text-[var(--theme-color)] hover:bg-[var(--theme-primary-soft)]"),
                                         f.jsxs(
@@ -110,7 +110,7 @@ const OA = () => {
                                               K > 0 &&
                                                 f.jsx("span", {
                                                   className:
-                                                    "text-slate-300 font-light mx-1 scale-y-110",
+                                                    "text-[var(--theme-muted-light)] font-light mx-1 scale-y-110",
                                                   children: "/",
                                                 }),
                                               f.jsx("span", {

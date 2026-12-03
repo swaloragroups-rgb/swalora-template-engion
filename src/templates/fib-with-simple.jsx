@@ -87,7 +87,7 @@ const Vb = 8,
                             ? L.toLowerCase() === H.answer.toLowerCase()
                               ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold"
                               : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold"
-                            : "border-gray-500"
+                            : "border-[var(--theme-muted)]"
                           : "border-[var(--theme-color)]/60 focus:border-[var(--theme-color-active)]";
                     return f.jsxs(
                       "div",

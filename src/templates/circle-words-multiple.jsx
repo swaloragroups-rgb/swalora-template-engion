@@ -49,29 +49,29 @@ const CA = ({ data: g }) => {
                 children: f.jsx("h2", {
                   className:
                     "text-[var(--theme-color)] font-semibold text-[16px] sm:text-[20px] leading-tight",
-                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
+                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
               f.jsx("div", {
                 className:
-                  "bg-white rounded-lg shadow-sm overflow-hidden flex flex-col flex-1 min-h-0",
+                  "bg-[var(--theme-bgcolor)] rounded-lg shadow-sm overflow-hidden flex flex-col flex-1 min-h-0",
                 children: F.map((L) =>
                   f.jsxs(
                     "div",
                     {
                       className:
-                        "flex items-center gap-3 sm:gap-6 px-3 sm:px-5 flex-1 border-b border-gray-100 last:border-b-0",
+                        "flex items-center gap-3 sm:gap-6 px-3 sm:px-5 flex-1 border-b border-[var(--theme-border-subtle)] last:border-b-0",
                       children: [
                         f.jsxs("span", {
                           className:
-                            "text-slate-400 text-[14px] sm:text-[16px] font-semibold w-5 sm:w-6 shrink-0",
+                            "text-[var(--theme-muted-light)] text-[14px] sm:text-[16px] font-semibold w-5 sm:w-6 shrink-0",
                           children: [L.id, "."],
                         }),
                         H &&
                           L.word &&
                           f.jsx("span", {
                             className:
-                              "text-[15px] sm:text-[19px] font-bold text-slate-800 w-[70px] sm:w-[90px] shrink-0",
+                              "text-[15px] sm:text-[19px] font-bold text-[var(--theme-text)] w-[70px] sm:w-[90px] shrink-0",
                             children: L.word,
                           }),
                         f.jsx("div", {
@@ -89,12 +89,12 @@ const CA = ({ data: g }) => {
                                   : j
                                     ? (C +=
                                         "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]")
-                                    : (C += "border-transparent text-gray-400")
+                                    : (C += "border-transparent text-[var(--theme-muted-light)]")
                                 : j
                                   ? (C +=
                                       "border-[var(--theme-primary-border)] bg-[var(--theme-primary-soft)] text-[var(--theme-text)] font-semibold")
                                   : (C +=
-                                      "border-transparent text-[var(--theme-text)] hover:bg-gray-100"),
+                                      "border-transparent text-[var(--theme-text)] hover:bg-[var(--theme-surface)]"),
                               f.jsx(
                                 "button",
                                 {

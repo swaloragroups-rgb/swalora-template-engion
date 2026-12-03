@@ -14,7 +14,7 @@ const MS = ({ part: g }) => {
         b = !v && g.text;
       return f.jsx("div", {
         className:
-          "w-24 h-24 sm:w-28 sm:h-28 border border-gray-200 rounded-lg bg-[var(--theme-bgcolor)] flex items-center justify-center overflow-hidden shrink-0",
+          "w-24 h-24 sm:w-28 sm:h-28 border border-[var(--theme-border)] rounded-lg bg-[var(--theme-bgcolor)] flex items-center justify-center overflow-hidden shrink-0",
         children: v
           ? f.jsx("img", {
               src: g.image,
@@ -25,11 +25,11 @@ const MS = ({ part: g }) => {
           : b
             ? f.jsx("span", {
                 className:
-                  "text-base sm:text-lg font-bold text-gray-700 text-center px-2 break-words",
+                  "text-base sm:text-lg font-bold text-[var(--theme-text)] text-center px-2 break-words",
                 children: g.text,
               })
             : f.jsx("span", {
-                className: "text-xs text-gray-400 text-center px-2",
+                className: "text-xs text-[var(--theme-muted-light)] text-center px-2",
                 children: "No content",
               }),
       });
@@ -73,7 +73,7 @@ const MS = ({ part: g }) => {
                     d &&
                       f.jsx("div", {
                         className:
-                          "bg-[var(--theme-color)] text-white font-bold w-7 h-7 flex items-center justify-center text-sm shrink-0",
+                          "bg-[var(--theme-color)] text-[var(--theme-on-primary)] font-bold w-7 h-7 flex items-center justify-center text-sm shrink-0",
                         children: d,
                       }),
                     f.jsx("h2", {
@@ -94,10 +94,10 @@ const MS = ({ part: g }) => {
                       "div",
                       {
                         className:
-                          "bg-white rounded-xl border border-gray-200 p-4 flex flex-col gap-4 shadow-sm",
+                          "bg-[var(--theme-bgcolor)] rounded-xl border border-[var(--theme-border)] p-4 flex flex-col gap-4 shadow-sm",
                         children: [
                           f.jsxs("span", {
-                            className: "text-[18px] font-bold text-gray-700",
+                            className: "text-[18px] font-bold text-[var(--theme-text)]",
                             children: [M + 1, "."],
                           }),
                           f.jsxs("div", {
@@ -107,12 +107,12 @@ const MS = ({ part: g }) => {
                               f.jsx(MS, { part: H.part1 }),
                               f.jsx("span", {
                                 className:
-                                  "text-2xl font-bold text-gray-400 select-none",
+                                  "text-2xl font-bold text-[var(--theme-muted-light)] select-none",
                                 children: "+",
                               }),
                               f.jsx(MS, { part: H.part2 }),
                               f.jsx("span", {
-                                className: "text-xl text-gray-400 select-none",
+                                className: "text-xl text-[var(--theme-muted-light)] select-none",
                                 children: "→",
                               }),
                             ],
@@ -128,7 +128,7 @@ const MS = ({ part: g }) => {
                                   w((Z) => ({ ...Z, [Q]: C.target.value })),
                                 disabled: _,
                                 className: `flex-1 min-w-0 bg-transparent outline-none border-b-2 border-dotted text-[18px] py-1 text-center
-                        ${_ ? (J ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
+                        ${_ ? (J ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-[var(--theme-muted)] focus:border-[var(--theme-color-active)]"}`,
                               }),
                               f.jsx(rn, { answer: H.answer, visible: _ && !J }),
                             ],

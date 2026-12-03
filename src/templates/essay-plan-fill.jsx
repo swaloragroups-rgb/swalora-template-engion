@@ -104,7 +104,7 @@ const kA = () => {
                         bg-transparent outline-none
                         text-center font-bold
                         text-[14px] sm:text-[16px] lg:text-[18px]
-                        ${A ? (_[Q.id]?.trim().toLowerCase() === Q.answer.toLowerCase() ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-gray-400 focus:border-[var(--theme-primary-border)]"}
+                        ${A ? (_[Q.id]?.trim().toLowerCase() === Q.answer.toLowerCase() ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-[var(--theme-border-strong)] focus:border-[var(--theme-primary-border)]"}
                         `,
                                   }),
                                   f.jsx(rn, {

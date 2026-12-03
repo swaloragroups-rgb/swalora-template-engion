@@ -37,7 +37,7 @@ const HA = () => {
         ),
         z = _;
       return f.jsxs("div", {
-        className: "w-full h-screen bg-gray-100 flex flex-col overflow-hidden",
+        className: "w-full h-screen bg-[var(--theme-surface)] flex flex-col overflow-hidden",
         children: [
           f.jsxs("div", {
             className: "flex-1 p-12 flex flex-col",
@@ -45,7 +45,7 @@ const HA = () => {
               f.jsx("h1", {
                 className: "font-bold mb-12",
                 style: { fontSize: 22 },
-                children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title] }),
+                children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title] }),
               }),
               f.jsx("div", {
                 className: "grid grid-cols-5 gap-14 max-w-6xl mx-auto",
@@ -67,7 +67,7 @@ const HA = () => {
                           disabled: _ || G === 0,
                           onChange: (H) => A(H.target.value, G),
                           className: `w-44 text-center border-b-2 outline-none bg-transparent transition font-bold
-                    ${K ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : F ? "border-[var(--theme-error-border)] text-[var(--theme-error)]" : "border-gray-500"}
+                    ${K ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : F ? "border-[var(--theme-error-border)] text-[var(--theme-error)]" : "border-[var(--theme-muted)]"}
                   `,
                           style: { fontSize: 22 },
                         }),

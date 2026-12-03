@@ -50,7 +50,7 @@ const qA = () => {
                   children: [
                     f.jsx("div", {
                       className:
-                        "bg-[var(--theme-color)] text-white font-bold w-8 h-8 flex items-center justify-center rounded-full shrink-0",
+                        "bg-[var(--theme-color)] text-[var(--theme-on-primary)] font-bold w-8 h-8 flex items-center justify-center rounded-full shrink-0",
                       children: d,
                     }),
                     f.jsx("h2", {
@@ -97,7 +97,7 @@ const qA = () => {
                             onChange: (J) => H(j.id, J.target.value),
                             disabled: U,
                             className: `mx-1 w-[100px] sm:w-[120px] text-center bg-transparent outline-none border-b-2 border-dotted
-                    ${U ? (w[j.id]?.toLowerCase() === j.answer.toLowerCase() ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
+                    ${U ? (w[j.id]?.toLowerCase() === j.answer.toLowerCase() ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-[var(--theme-muted)] focus:border-[var(--theme-color-active)]"}`,
                           }),
                           f.jsx("span", {
                             className: "break-words",

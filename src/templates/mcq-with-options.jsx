@@ -33,10 +33,10 @@ const DA = () => {
               ? "border-[var(--theme-success-border)] bg-[var(--theme-success)]"
               : j && !J
                 ? "border-[var(--theme-error-border)] bg-[var(--theme-error)]"
-                : "border-gray-300 bg-transparent"
+                : "border-[var(--theme-border-strong)] bg-transparent"
             : j
               ? "border-[var(--theme-color-active)] bg-[var(--theme-color-active)]"
-              : "border-gray-400 bg-transparent";
+              : "border-[var(--theme-border-strong)] bg-transparent";
         },
         L = (M) =>
           !b || p[M] === -1
@@ -57,7 +57,7 @@ const DA = () => {
                 f.jsx("p", {
                   className:
                     "text-[var(--theme-color)] font-semibold text-[18px]",
-                  children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
+                  children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
                 }),
                 Y.map((M, Q) => {
                   const j = X + Q;
@@ -65,7 +65,7 @@ const DA = () => {
                     "div",
                     {
                       className: `
-                  bg-white rounded-sm border-l-4 shadow-sm px-4 py-4
+                  bg-[var(--theme-bgcolor)] rounded-sm border-l-4 shadow-sm px-4 py-4
                   ${L(j)}
                 `,
                       children: [
@@ -103,7 +103,7 @@ const DA = () => {
                                       p[j] === C &&
                                       f.jsx("span", {
                                         className:
-                                          "w-[7px] h-[7px] rounded-full bg-white",
+                                          "w-[7px] h-[7px] rounded-full bg-[var(--theme-bgcolor)]",
                                       }),
                                   }),
                                   f.jsx("span", {

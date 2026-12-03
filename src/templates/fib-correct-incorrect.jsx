@@ -110,7 +110,7 @@ const zN = () => {
             ? C?.trim().toLowerCase() === Z?.trim().toLowerCase()
               ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold"
               : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold"
-            : "border-gray-500 focus:border-[var(--theme-color-active)]",
+            : "border-[var(--theme-muted)] focus:border-[var(--theme-color-active)]",
         J = (C, Z) =>
           !_ || C?.trim().toLowerCase() === Z?.trim().toLowerCase()
             ? null
@@ -339,7 +339,7 @@ const zN = () => {
                                     C.number !== null &&
                                     f.jsx("span", {
                                       className:
-                                        "text-gray-400 font-light text-xl",
+                                        "text-[var(--theme-muted-light)] font-light text-xl",
                                       children: "|",
                                     }),
                                   C.number !== void 0 &&
@@ -376,7 +376,7 @@ const zN = () => {
                                     C.gender !== null &&
                                     f.jsx("span", {
                                       className:
-                                        "text-gray-400 font-light text-xl",
+                                        "text-[var(--theme-muted-light)] font-light text-xl",
                                       children: "|",
                                     }),
                                   C.gender !== void 0 &&

@@ -27,7 +27,7 @@ const bN = ({ data: g }) => {
         K = U.every((H) => H.every((L) => L !== "")),
         F = p.slice(b * v, (b + 1) * v);
       return f.jsxs("div", {
-        className: "min-h-screen flex flex-col bg-white",
+        className: "min-h-screen flex flex-col bg-[var(--theme-bgcolor)]",
         style: { fontFamily: "'Poppins', sans-serif" },
         children: [
           f.jsxs("div", {
@@ -38,7 +38,7 @@ const bN = ({ data: g }) => {
                 className: "mb-4 text-center",
                 children: f.jsx("h2", {
                   className: "text-[var(--theme-text)] font-bold text-[20px]",
-                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
+                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
               f.jsx("div", {
@@ -50,11 +50,11 @@ const bN = ({ data: g }) => {
                     "div",
                     {
                       className:
-                        "flex items-start gap-3 p-3 rounded-xl border border-gray-100 bg-[var(--theme-bgcolor)]/40 shadow-sm",
+                        "flex items-start gap-3 p-3 rounded-xl border border-[var(--theme-border-subtle)] bg-[var(--theme-bgcolor)]/40 shadow-sm",
                       children: [
                         f.jsx("div", {
                           className:
-                            "w-7 h-7 shrink-0 bg-[var(--theme-primary)] text-white rounded-full flex items-center justify-center font-bold text-sm shadow-sm mt-1",
+                            "w-7 h-7 shrink-0 bg-[var(--theme-primary)] text-[var(--theme-on-primary)] rounded-full flex items-center justify-center font-bold text-sm shadow-sm mt-1",
                           children: H.id,
                         }),
                         f.jsxs("div", {
@@ -87,7 +87,7 @@ const bN = ({ data: g }) => {
                                           Y(M, J, C.target.value),
                                         disabled: T,
                                         className: `w-[34px] h-[34px] rounded-md border-2 text-center text-[16px] font-bold outline-none transition-all
-                            ${T ? (Q ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-[var(--theme-primary-border)] text-[var(--theme-text)] focus:border-[var(--theme-primary)] focus:shadow-md bg-white shadow-sm"}
+                            ${T ? (Q ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-[var(--theme-primary-border)] text-[var(--theme-text)] focus:border-[var(--theme-primary)] focus:shadow-md bg-[var(--theme-bgcolor)] shadow-sm"}
                           `,
                                       },
                                       J,

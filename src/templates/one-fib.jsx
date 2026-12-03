@@ -88,7 +88,7 @@ const GA = () => {
                   className: `\r
             flex-shrink-0\r
             w-full md:w-[45%]\r
-            bg-white rounded-2xl shadow-lg\r
+            bg-[var(--theme-bgcolor)] rounded-2xl shadow-lg\r
             flex items-center justify-center\r
             overflow-hidden p-3\r
             min-h-[200px]\r
@@ -103,7 +103,7 @@ const GA = () => {
                 }),
               f.jsx("div", {
                 ref: w,
-                className: `flex-1 bg-white rounded-2xl shadow-lg p-6 overflow-hidden ${b ? "" : "w-full"}`,
+                className: `flex-1 bg-[var(--theme-bgcolor)] rounded-2xl shadow-lg p-6 overflow-hidden ${b ? "" : "w-full"}`,
                 children: f.jsx("div", {
                   className: "flex flex-col justify-start gap-6",
                   children: L.map((C) =>
@@ -113,11 +113,11 @@ const GA = () => {
                         className: "flex items-center gap-4 text-lg flex-wrap",
                         children: [
                           f.jsxs("span", {
-                            className: "font-medium text-gray-700 w-6",
+                            className: "font-medium text-[var(--theme-text)] w-6",
                             children: [C.id, "."],
                           }),
                           f.jsx("span", {
-                            className: "text-gray-600 w-40",
+                            className: "text-[var(--theme-text-secondary)] w-40",
                             children: C.word,
                           }),
                           f.jsxs("div", {

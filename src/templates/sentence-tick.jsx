@@ -41,7 +41,7 @@ const jA = ({ data: g }) => {
                 }),
                 f.jsx("div", {
                   className:
-                    "bg-white rounded-2xl shadow-md border border-slate-100 overflow-hidden",
+                    "bg-[var(--theme-bgcolor)] rounded-2xl shadow-md border border-[var(--theme-border-subtle)] overflow-hidden",
                   children: p.map((z, N) => {
                     const G = T(z, N);
                     return f.jsxs(
@@ -55,13 +55,13 @@ const jA = ({ data: g }) => {
                               className: "flex items-center justify-between",
                               children: [
                                 f.jsxs("span", {
-                                  className: "text-[20px] text-slate-700",
+                                  className: "text-[20px] text-[var(--theme-text)]",
                                   children: [z.id, ". ", z.text],
                                 }),
                                 f.jsx("button", {
                                   onClick: () => A(N, !0),
                                   className: `w-7 h-7 rounded border-2 flex items-center justify-center text-lg font-bold transition-all
-                        ${b[N] ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-white" : "border-slate-400 text-transparent"}
+                        ${b[N] ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-[var(--theme-on-primary)]" : "border-[var(--theme-border-strong)] text-transparent"}
                         ${_ ? (G ? "bg-[var(--theme-success)] border-[var(--theme-success-border)]" : b[N] ? "bg-[var(--theme-error)] border-[var(--theme-error-border)]" : "") : ""}`,
                                   children: "✓",
                                 }),
@@ -76,14 +76,14 @@ const jA = ({ data: g }) => {
                                     "flex items-center justify-between",
                                   children: [
                                     f.jsxs("span", {
-                                      className: "text-[18px] text-slate-700",
+                                      className: "text-[18px] text-[var(--theme-text)]",
                                       children: [z.id, ". a. ", z.options.a],
                                     }),
                                     f.jsx("button", {
                                       onClick: () => A(N, "a"),
                                       className: `w-7 h-7 rounded border-2 flex items-center justify-center text-lg font-bold transition-all
-                          ${b[N] === "a" ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-white" : "border-slate-400 text-transparent"}
-                          ${_ ? (z.correct === "a" ? "bg-[var(--theme-success)] border-[var(--theme-success-border)] text-white" : b[N] === "a" ? "bg-[var(--theme-error)] border-[var(--theme-error-border)] text-white" : "") : ""}`,
+                          ${b[N] === "a" ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-[var(--theme-on-primary)]" : "border-[var(--theme-border-strong)] text-transparent"}
+                          ${_ ? (z.correct === "a" ? "bg-[var(--theme-success)] border-[var(--theme-success-border)] text-[var(--theme-on-primary)]" : b[N] === "a" ? "bg-[var(--theme-error)] border-[var(--theme-error-border)] text-[var(--theme-on-primary)]" : "") : ""}`,
                                       children: "✓",
                                     }),
                                   ],
@@ -93,14 +93,14 @@ const jA = ({ data: g }) => {
                                     "flex items-center justify-between",
                                   children: [
                                     f.jsxs("span", {
-                                      className: "text-[18px] text-slate-700",
+                                      className: "text-[18px] text-[var(--theme-text)]",
                                       children: ["b. ", z.options.b],
                                     }),
                                     f.jsx("button", {
                                       onClick: () => A(N, "b"),
                                       className: `w-7 h-7 rounded border-2 flex items-center justify-center text-lg font-bold transition-all
-                          ${b[N] === "b" ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-white" : "border-slate-400 text-transparent"}
-                          ${_ ? (z.correct === "b" ? "bg-[var(--theme-success)] border-[var(--theme-success-border)] text-white" : b[N] === "b" ? "bg-[var(--theme-error)] border-[var(--theme-error-border)] text-white" : "") : ""}`,
+                          ${b[N] === "b" ? "bg-[var(--theme-color)] border-[var(--theme-color)] text-[var(--theme-on-primary)]" : "border-[var(--theme-border-strong)] text-transparent"}
+                          ${_ ? (z.correct === "b" ? "bg-[var(--theme-success)] border-[var(--theme-success-border)] text-[var(--theme-on-primary)]" : b[N] === "b" ? "bg-[var(--theme-error)] border-[var(--theme-error-border)] text-[var(--theme-on-primary)]" : "") : ""}`,
                                       children: "✓",
                                     }),
                                   ],

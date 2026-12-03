@@ -40,11 +40,11 @@ const MN = () => {
         };
       return f.jsxs("div", {
         className:
-          "w-full min-h-screen bg-white flex flex-col p-4 md:p-8 font-sans",
+          "w-full min-h-screen bg-[var(--theme-bgcolor)] flex flex-col p-4 md:p-8 font-sans",
         children: [
           f.jsx("h1", {
-            className: "text-2xl font-bold text-gray-800 mb-6",
-            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title] }),
+            className: "text-2xl font-bold text-[var(--theme-text)] mb-6",
+            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title] }),
           }),
           f.jsx("div", {
             className:
@@ -68,7 +68,7 @@ const MN = () => {
                         }),
                         f.jsx("div", {
                           className:
-                            "absolute top-2 left-2 bg-[var(--theme-primary)] text-black font-bold w-8 h-8 rounded-full flex items-center justify-center",
+                            "absolute top-2 left-2 bg-[var(--theme-primary)] text-[var(--theme-text-strong)] font-bold w-8 h-8 rounded-full flex items-center justify-center",
                           children: L.id,
                         }),
                       ],
@@ -83,7 +83,7 @@ const MN = () => {
                           disabled: b,
                           onChange: (J) => Y(Q, J.target.value),
                           className: `w-12 h-8 text-center border rounded-full outline-none font-bold text-lg shrink-0
-                  ${b ? (j ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-gray-400 focus:border-[var(--theme-color)]"}`,
+                  ${b ? (j ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-[var(--theme-border-strong)] focus:border-[var(--theme-color)]"}`,
                         }),
                         f.jsx(rn, { answer: L.correct, visible: b && !j }),
                       ],

@@ -25,7 +25,7 @@ const vN = ({ data: g }) => {
       return (
         d.match(/^([A-Z])\./) && d.match(/^([A-Z])\./)[1],
         f.jsxs("div", {
-          className: "min-h-screen flex flex-col bg-white",
+          className: "min-h-screen flex flex-col bg-[var(--theme-bgcolor)]",
           style: { fontFamily: "'Poppins', sans-serif" },
           children: [
             f.jsx("div", {
@@ -37,7 +37,7 @@ const vN = ({ data: g }) => {
                     className: "mb-10",
                     children: f.jsx("h2", {
                       className: "text-[var(--theme-text)] font-bold text-[22px]",
-                      children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), Y] }),
+                      children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), Y] }),
                     }),
                   }),
                   f.jsx("div", {
@@ -51,7 +51,7 @@ const vN = ({ data: g }) => {
                           children: [
                             f.jsxs("div", {
                               className:
-                                "text-[20px] text-slate-800 leading-relaxed",
+                                "text-[20px] text-[var(--theme-text)] leading-relaxed",
                               children: [z.id, ". ", z.text],
                             }),
                             f.jsxs("div", {
@@ -64,8 +64,8 @@ const vN = ({ data: g }) => {
                                   value: v[N],
                                   onChange: (K) => U(N, K.target.value),
                                   disabled: w,
-                                  className: `w-[48px] h-[48px] rounded-[8px] bg-white text-center text-[22px] font-bold outline-none border-2 transition-all
-                        ${w ? (G ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-gray-300 focus:border-[var(--theme-primary)] shadow-sm"}`,
+                                  className: `w-[48px] h-[48px] rounded-[8px] bg-[var(--theme-bgcolor)] text-center text-[22px] font-bold outline-none border-2 transition-all
+                        ${w ? (G ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-error-soft)]") : "border-[var(--theme-border-strong)] focus:border-[var(--theme-primary)] shadow-sm"}`,
                                 }),
                                 w &&
                                   !G &&

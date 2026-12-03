@@ -55,7 +55,7 @@ export default function FibWithInlineTemplate() {
   return (
     <div className="min-h-screen bg-[var(--theme-bgcolor)] flex flex-col font-['Poppins',sans-serif]">
       <div className="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-8">
-        <div className="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-8">
+        <div className="bg-[var(--theme-bgcolor)] rounded-2xl shadow-sm border border-[var(--theme-border)] p-4 sm:p-8">
           <TemplateHeader
             titlePrefix={data.titlePrefix}
             title={data.title}
@@ -86,7 +86,7 @@ export default function FibWithInlineTemplate() {
               return (
                 <div
                   key={q.id}
-                  className="p-3 sm:p-4 rounded-xl bg-[var(--theme-bgcolor)] border border-slate-200 text-sm sm:text-base text-slate-800 leading-relaxed flex flex-wrap items-center gap-2"
+                  className="p-3 sm:p-4 rounded-xl bg-[var(--theme-bgcolor)] border border-[var(--theme-border)] text-sm sm:text-base text-[var(--theme-text)] leading-relaxed flex flex-wrap items-center gap-2"
                 >
                   <span className="font-bold text-[var(--theme-color)] mr-1">{idx + 1}.</span>
                   <span>{q.before}</span>
@@ -103,7 +103,7 @@ export default function FibWithInlineTemplate() {
                         ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]"
                         : isWrong
                           ? "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]"
-                          : "border-slate-300 bg-white focus:border-[var(--theme-color)]"
+                          : "border-[var(--theme-border-strong)] bg-[var(--theme-bgcolor)] focus:border-[var(--theme-color)]"
                     }`}
                   />
                   <span>{q.after}</span>

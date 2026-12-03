@@ -142,7 +142,7 @@ const RA = ({ active: g }) =>
             children: [
               f.jsxs("div", {
                 className:
-                  "flex items-center gap-1.5 mb-3 bg-white py-1.5 px-2.5 rounded-[10px] shadow-sm w-fit",
+                  "flex items-center gap-1.5 mb-3 bg-[var(--theme-bgcolor)] py-1.5 px-2.5 rounded-[10px] shadow-sm w-fit",
                 children: [
                   f.jsx("button", {
                     id: "hl-tool-highlighter",
@@ -151,7 +151,7 @@ const RA = ({ active: g }) =>
                     title: "Highlighter — click or drag across words",
                     children: f.jsx(RA, { active: U === "highlighter" }),
                   }),
-                  f.jsx("div", { className: "w-px h-6 bg-gray-200" }),
+                  f.jsx("div", { className: "w-px h-6 bg-[var(--theme-surface-muted)]" }),
                   f.jsx("button", {
                     id: "hl-tool-eraser",
                     className: `hl-tool-btn ${U === "eraser" ? "active" : ""}`,
@@ -164,7 +164,7 @@ const RA = ({ active: g }) =>
               f.jsx("p", {
                 className:
                   "text-[var(--theme-color)] font-semibold text-[15px] mb-3",
-                children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title ?? g.title] }),
+                children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d.title ?? g.title] }),
               }),
               f.jsxs("div", {
                 className: "flex flex-col md:flex-row gap-4 flex-1 min-h-0",
@@ -174,7 +174,7 @@ const RA = ({ active: g }) =>
                       className: `\r
                             flex-shrink-0\r
                             w-full md:w-[55%]\r
-                            bg-white rounded-[12px] shadow-sm\r
+                            bg-[var(--theme-bgcolor)] rounded-[12px] shadow-sm\r
                             flex items-center justify-center\r
                             overflow-hidden\r
                             p-3\r
@@ -192,20 +192,20 @@ const RA = ({ active: g }) =>
                     className: `flex-1 flex flex-col min-h-0 ${v ? "" : "w-full"}`,
                     children: f.jsx("div", {
                       className:
-                        "bg-white rounded-[10px] shadow-sm overflow-auto flex-1",
+                        "bg-[var(--theme-bgcolor)] rounded-[10px] shadow-sm overflow-auto flex-1",
                       children: L.map((de, Ae) => {
                         const Le = H + Ae;
                         return f.jsxs(
                           "div",
                           {
                             className: `flex items-baseline gap-2 px-5 py-3.5 transition-colors duration-200
-                                            hover:bg-stone-50
-                                            ${Ae < L.length - 1 ? "border-b border-gray-200" : ""}
+                                            hover:bg-[var(--theme-surface)]
+                                            ${Ae < L.length - 1 ? "border-b border-[var(--theme-border)]" : ""}
                                         `,
                             children: [
                               f.jsxs("span", {
                                 className:
-                                  "text-slate-400 text-sm font-bold shrink-0 min-w-[26px]",
+                                  "text-[var(--theme-muted-light)] text-sm font-bold shrink-0 min-w-[26px]",
                                 children: [Le + 1, "."],
                               }),
                               f.jsx("div", {

@@ -50,7 +50,7 @@ const cN = () => {
                     v &&
                       f.jsx("span", {
                         className:
-                          "bg-[var(--theme-color)] text-white italic font-bold text-xl px-3 py-1 rounded-sm shadow-sm",
+                          "bg-[var(--theme-color)] text-[var(--theme-on-primary)] italic font-bold text-xl px-3 py-1 rounded-sm shadow-sm",
                         children: v,
                       }),
                     f.jsx("h2", {
@@ -77,7 +77,7 @@ const cN = () => {
                         children: [
                           f.jsx("div", {
                             className:
-                              "bg-[var(--theme-primary)] text-black w-8 h-8 rounded-full flex items-center justify-center font-bold text-lg shrink-0",
+                              "bg-[var(--theme-primary)] text-[var(--theme-text-strong)] w-8 h-8 rounded-full flex items-center justify-center font-bold text-lg shrink-0",
                             children: C + 1,
                           }),
                           f.jsx("div", {
@@ -86,12 +86,12 @@ const cN = () => {
                             children: Z.map((xe, de) => {
                               const Le =
                                 xe.replace(/[.,!?]/g, "") === j.underlinedWord;
-                              let oe = "text-slate-700 text-[18px]";
+                              let oe = "text-[var(--theme-text)] text-[18px]";
                               return (
                                 Le &&
                                   (T
                                     ? (oe =
-                                        "underline decoration-red-500 decoration-[3px] underline-offset-4 text-[var(--theme-error)] font-bold text-[18px]")
+                                        "underline decoration-[var(--theme-error)] decoration-[3px] underline-offset-4 text-[var(--theme-error)] font-bold text-[18px]")
                                     : (oe =
                                         "underline decoration-[var(--theme-error)] decoration-[3px] underline-offset-4 font-bold text-[18px]")),
                                 f.jsx(
@@ -112,7 +112,7 @@ const cN = () => {
                                 disabled: T,
                                 placeholder: "Rewrite...",
                                 className: `border-2 rounded-lg px-3 py-1.5 text-[16px] w-[160px] outline-none transition-all
-                                                ${T ? (ae ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)] font-semibold" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]") : "border-slate-300 focus:border-[var(--theme-primary)] bg-white"}`,
+                                                ${T ? (ae ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)] font-semibold" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]") : "border-[var(--theme-border-strong)] focus:border-[var(--theme-primary)] bg-[var(--theme-bgcolor)]"}`,
                               }),
                               f.jsx(rn, {
                                 answer: j.correctAnswer,

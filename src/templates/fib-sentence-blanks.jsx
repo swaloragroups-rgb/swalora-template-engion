@@ -256,7 +256,7 @@ const XA = () => {
                         className: "w-full lg:w-[360px] xl:w-[420px] shrink-0",
                         children: f.jsx("div", {
                           className:
-                            "w-full rounded-2xl bg-white border border-gray-200 shadow-sm p-3 flex items-center justify-center",
+                            "w-full rounded-2xl bg-[var(--theme-bgcolor)] border border-[var(--theme-border)] shadow-sm p-3 flex items-center justify-center",
                           children: f.jsx("img", {
                             src: w,
                             alt: "Quiz visual",

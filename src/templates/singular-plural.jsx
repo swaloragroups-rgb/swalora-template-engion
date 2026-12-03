@@ -32,7 +32,7 @@ const PA = ({ data: g }) => {
         H = v.slice(A * X, (A + 1) * X);
       return f.jsxs("div", {
         className:
-          "min-h-screen flex flex-col bg-white font-['Poppins',sans-serif]",
+          "min-h-screen flex flex-col bg-[var(--theme-bgcolor)] font-['Poppins',sans-serif]",
         children: [
           f.jsxs("div", {
             className:
@@ -43,14 +43,14 @@ const PA = ({ data: g }) => {
                 children: f.jsx("h2", {
                   className:
                     "text-[var(--theme-text)] font-bold text-[28px] uppercase tracking-tight",
-                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
+                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
               f.jsx("div", {
                 className:
                   "border-[3px] border-[var(--theme-border)] rounded-[24px] overflow-hidden shadow-xl bg-[var(--theme-surface)]",
                 children: f.jsxs("table", {
-                  className: "w-full border-collapse bg-white",
+                  className: "w-full border-collapse bg-[var(--theme-bgcolor)]",
                   children: [
                     f.jsx("thead", {
                       children: f.jsxs("tr", {
@@ -110,7 +110,7 @@ const PA = ({ data: g }) => {
                                             placeholder:
                                               "................................",
                                             className: `w-full text-center outline-none border-b-2 border-dotted transition-all duration-300 font-bold
-                              ${_ ? (j ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]/30" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]/30") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] placeholder:text-gray-300"}
+                              ${_ ? (j ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]/30" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]/30") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] placeholder:text-[var(--theme-muted-light)]"}
                             `,
                                           }),
                                           _ &&
@@ -146,7 +146,7 @@ const PA = ({ data: g }) => {
                                             placeholder:
                                               "................................",
                                             className: `w-full text-center outline-none border-b-2 border-dotted transition-all duration-300 font-bold
-                              ${_ ? (j ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]/30" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]/30") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] placeholder:text-gray-300"}
+                              ${_ ? (j ? "text-[var(--theme-success)] border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]/30" : "text-[var(--theme-error)] border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]/30") : "border-[var(--theme-primary-border)] focus:border-[var(--theme-color)] text-[var(--theme-color)] placeholder:text-[var(--theme-muted-light)]"}
                             `,
                                           }),
                                           _ &&

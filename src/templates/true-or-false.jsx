@@ -58,10 +58,10 @@ const zS = (g) => {
                 f.jsx("p", {
                   className:
                     "text-[var(--theme-color)] font-semibold text-[15px] mb-3",
-                  children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.true_or_false?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.true_or_false?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
+                  children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.true_or_false?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.true_or_false?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
                 f.jsx("div", {
-                  className: "bg-white rounded-lg shadow-sm overflow-hidden",
+                  className: "bg-[var(--theme-bgcolor)] rounded-lg shadow-sm overflow-hidden",
                   children: z.map((M, Q) => {
                     const j = Y + Q,
                       J = v[j],
@@ -71,7 +71,7 @@ const zS = (g) => {
                     return f.jsxs(
                       "div",
                       {
-                        className: `flex items-center justify-between px-4 py-3 border-b border-gray-100 transition-all duration-200 gap-4
+                        className: `flex items-center justify-between px-4 py-3 border-b border-[var(--theme-border-subtle)] transition-all duration-200 gap-4
                             ${w ? (Z ? "bg-[var(--theme-success)]/5" : "bg-[var(--theme-error)]/5") : ""}
                                     `,
                         children: [
@@ -80,7 +80,7 @@ const zS = (g) => {
                             children: [
                               f.jsxs("span", {
                                 className:
-                                  "text-slate-400 text-sm font-semibold w-6 shrink-0",
+                                  "text-[var(--theme-muted-light)] text-sm font-semibold w-6 shrink-0",
                                 children: [j + 1, "."],
                               }),
                               f.jsx("span", {
@@ -101,20 +101,20 @@ const zS = (g) => {
                                 w
                                   ? re && Z && xe
                                     ? (de +=
-                                        " border-[var(--theme-success-border)] bg-[var(--theme-success)] text-white")
+                                        " border-[var(--theme-success-border)] bg-[var(--theme-success)] text-[var(--theme-on-primary)]")
                                     : re && !Z && !xe
                                       ? (de +=
-                                          " border-[var(--theme-error-border)] bg-[var(--theme-error)] text-white")
+                                          " border-[var(--theme-error-border)] bg-[var(--theme-error)] text-[var(--theme-on-primary)]")
                                       : !re && xe
                                         ? (de +=
                                             " border-[var(--theme-success-border)] bg-[var(--theme-success)]/10 text-[var(--theme-success)]")
                                         : (de +=
-                                            " border-gray-200 text-gray-300")
+                                            " border-[var(--theme-border)] text-[var(--theme-muted-light)]")
                                   : re
                                     ? (de +=
-                                        " border-[var(--theme-color)] bg-[var(--theme-color)] text-white")
+                                        " border-[var(--theme-color)] bg-[var(--theme-color)] text-[var(--theme-on-primary)]")
                                     : (de +=
-                                        " border-gray-200 text-gray-400 hover:border-[var(--theme-color)] hover:text-[var(--theme-color)]"),
+                                        " border-[var(--theme-border)] text-[var(--theme-muted-light)] hover:border-[var(--theme-color)] hover:text-[var(--theme-color)]"),
                                 f.jsx(
                                   "button",
                                   {

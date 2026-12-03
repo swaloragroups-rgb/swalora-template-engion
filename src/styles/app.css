@@ -3,6 +3,7 @@
 /* Unified Theme Variables */
 :root {
   --theme-bgcolor: #ffffff;
+  --theme-on-primary: #ffffff;
   --theme-color: #3369a9;
   --theme-color-active: #3369a9;
   --color-theme: var(--theme-color);
@@ -21,9 +22,17 @@
   --theme-warning: #c58a16;
   --theme-warning-soft: #fff7df;
   --theme-text: #26384a;
+  --theme-text-strong: #1f2937;
+  --theme-text-secondary: #475569;
   --theme-muted: #718096;
+  --theme-muted-light: #94a3b8;
   --theme-border: #d8e1ea;
+  --theme-border-subtle: #eef2f7;
+  --theme-border-strong: #cbd5e1;
   --theme-surface: #f6f9fc;
+  --theme-surface-muted: #f1f5f9;
+  --theme-surface-strong: #e5e7eb;
+  --theme-footer-shadow: 0 -4px 10px rgba(0, 0, 0, 0.05);
   --theme-wordbank-bg: #e8dfc8;
   --theme-wordbank-border: #d5c9aa;
   --theme-wordbank-chip-bg: #ffffff;

@@ -34,7 +34,7 @@ const yN = () => {
         children: [
           f.jsx("h1", {
             className: "text-[28px] md:text-[32px] font-bold ml-4 mt-4",
-            children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.sleep_debate_phrasal_verbs?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.sleep_debate_phrasal_verbs?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), v] }),
+            children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.sleep_debate_phrasal_verbs?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.sleep_debate_phrasal_verbs?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), v] }),
           }),
           f.jsx("div", {
             className: "flex-1 flex items-center justify-center px-4",
@@ -56,7 +56,7 @@ const yN = () => {
                       return f.jsxs(
                         "div",
                         {
-                          className: "text-gray-800",
+                          className: "text-[var(--theme-text)]",
                           children: [
                             H.speaker &&
                               f.jsxs("span", {
@@ -67,7 +67,7 @@ const yN = () => {
                               f.jsxs("span", { children: [H.textBefore, " "] }),
                             f.jsx("span", {
                               className:
-                                "inline-flex items-center mx-2 bg-white px-3 py-1 rounded shadow-sm",
+                                "inline-flex items-center mx-2 bg-[var(--theme-bgcolor)] px-3 py-1 rounded shadow-sm",
                               children: H.options.map((Q, j) => {
                                 const J = b[M] === Q,
                                   C = Q === H.correct;

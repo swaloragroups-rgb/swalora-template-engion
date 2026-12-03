@@ -47,7 +47,7 @@ const ZA = () => {
                   children: [
                     f.jsx("div", {
                       className:
-                        "bg-[var(--theme-color)] text-white font-bold w-7 h-7 flex items-center justify-center text-sm shrink-0",
+                        "bg-[var(--theme-color)] text-[var(--theme-on-primary)] font-bold w-7 h-7 flex items-center justify-center text-sm shrink-0",
                       children: d,
                     }),
                     f.jsx("h2", {
@@ -88,7 +88,7 @@ const ZA = () => {
                                   w((C) => ({ ...C, [Q]: J.target.value })),
                                 disabled: _,
                                 className: `flex-1 bg-transparent outline-none border-b-2 border-dotted text-[18px] py-1
-                                ${_ ? (j ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
+                                ${_ ? (j ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-[var(--theme-muted)] focus:border-[var(--theme-color-active)]"}`,
                               }),
                               f.jsx(rn, { answer: H.answer, visible: _ && !j }),
                             ],

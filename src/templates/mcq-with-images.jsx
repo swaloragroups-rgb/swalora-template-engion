@@ -29,15 +29,15 @@ const AA = () => {
         }, 0),
         G = w[v] !== -1;
       return f.jsxs("div", {
-        className: "w-full h-screen flex flex-col bg-gray-200",
+        className: "w-full h-screen flex flex-col bg-[var(--theme-surface-muted)]",
         children: [
           f.jsxs("div", {
             className: "flex-1 flex flex-col items-center justify-center p-6",
             children: [
-              f.jsx("h1", { className: "font-bold text-lg mb-6", children: f.jsxs(f.Fragment, { children: [((g?.mcq_with_images?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.mcq_with_images?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d ] })}),
+              f.jsx("h1", { className: "font-bold text-lg mb-6", children: f.jsxs(f.Fragment, { children: [((g?.mcq_with_images?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.mcq_with_images?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d ] })}),
               f.jsxs("div", {
                 className:
-                  "bg-white rounded-xl shadow p-6 w-full max-w-3xl flex flex-col items-center",
+                  "bg-[var(--theme-bgcolor)] rounded-xl shadow p-6 w-full max-w-3xl flex flex-col items-center",
                 children: [
                   f.jsx("div", {
                     className: "self-start mb-4",
@@ -51,7 +51,7 @@ const AA = () => {
                     children: T.options.map((K, F) => {
                       const H = w[v] === F,
                         L = T.correctIndex === F;
-                      let M = "bg-gray-100 border-gray-300";
+                      let M = "bg-[var(--theme-surface)] border-[var(--theme-border-strong)]";
                       U
                         ? L
                           ? (M = "bg-[var(--theme-success-soft)] border-[var(--theme-success-border)] text-[var(--theme-success)]")

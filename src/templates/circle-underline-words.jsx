@@ -3,6 +3,7 @@ import { jsx, jsxs, Fragment } from "react/jsx-runtime";
 import EA from "canvas-confetti";
 import { useDrag as Fm, useDrop as Wm } from "react-dnd";
 import it from "../components/ActivityFooter.tsx";
+import WordBank from "../components/WordBank.tsx";
 
 const k = React;
 const f = { jsx, jsxs, Fragment };
@@ -70,7 +71,7 @@ const hN = () => {
                   children: [
                     f.jsx("div", {
                       className:
-                        "bg-[var(--theme-color)] text-white font-bold w-8 h-8 flex items-center justify-center rounded-sm",
+                        "bg-[var(--theme-color)] text-[var(--theme-on-primary)] font-bold w-8 h-8 flex items-center justify-center rounded-sm",
                       children: d,
                     }),
                     f.jsx("h2", {
@@ -80,34 +81,21 @@ const hN = () => {
                   ],
                 }),
                 v &&
-                  f.jsx("p", { className: "text-gray-600 mb-4", children: v }),
-                w.length > 0 &&
-                  f.jsx("div", {
-                    className: "flex flex-wrap gap-3 mb-6",
-                    children: w.map((C) =>
-                      f.jsx(
-                        "span",
-                        {
-                          className: "px-3 py-1 border rounded-full bg-white",
-                          children: C,
-                        },
-                        C,
-                      ),
-                    ),
-                  }),
+                  f.jsx("p", { className: "text-[var(--theme-text-secondary)] mb-4", children: v }),
+                w.length > 0 && f.jsx(WordBank, { words: w, className: "mb-6" }),
                 f.jsxs("div", {
                   className: "flex gap-4 mb-6",
                   children: [
                     f.jsx("button", {
                       onClick: () => A("circle"),
                       className: `px-4 py-2 rounded font-semibold
-              ${U === "circle" ? "bg-[var(--theme-color-active)] text-white" : "bg-gray-200"}`,
+              ${U === "circle" ? "bg-[var(--theme-color-active)] text-[var(--theme-on-primary)]" : "bg-[var(--theme-surface-muted)]"}`,
                       children: "Circle",
                     }),
                     f.jsx("button", {
                       onClick: () => A("underline"),
                       className: `px-4 py-2 rounded font-semibold
-              ${U === "underline" ? "bg-[var(--theme-color)] text-white" : "bg-gray-200"}`,
+              ${U === "underline" ? "bg-[var(--theme-color)] text-[var(--theme-on-primary)]" : "bg-[var(--theme-surface-muted)]"}`,
                       children: "Underline",
                     }),
                   ],
@@ -148,11 +136,11 @@ const hN = () => {
                                         " border-2 border-dashed border-[var(--theme-success-border)] opacity-80 px-2 rounded-full"),
                                     re
                                       ? (xe += Ae
-                                          ? " decoration-green-600 decoration-3"
-                                          : " decoration-red-600 decoration-3")
+                                          ? " decoration-[var(--theme-success)] decoration-3"
+                                          : " decoration-[var(--theme-error)] decoration-3")
                                       : Ae &&
                                         (xe +=
-                                          " underline decoration-dashed decoration-green-400 decoration-2 opacity-80"));
+                                          " underline decoration-dashed decoration-[var(--theme-success)] decoration-2 opacity-80"));
                                 }
                                 return f.jsx(
                                   "span",

@@ -12,7 +12,7 @@ const NA = () => {
       const g = window.QUIZ_DATA?.mcq_sentence_slash;
       if (!g || !g.questions)
         return f.jsx("div", {
-          className: "p-10 text-gray-500 font-medium text-center",
+          className: "p-10 text-[var(--theme-muted)] font-medium text-center",
           children: "Quiz data not found.",
         });
       const d = g.questions,
@@ -46,7 +46,7 @@ const NA = () => {
             "div",
             {
               className:
-                "flex flex-col sm:flex-row items-center sm:items-start bg-white p-4 rounded-xl shadow-sm border border-gray-100 w-full",
+                "flex flex-col sm:flex-row items-center sm:items-start bg-[var(--theme-bgcolor)] p-4 rounded-xl shadow-sm border border-[var(--theme-border-subtle)] w-full",
               children: [
                 G.image &&
                   f.jsx("img", {
@@ -57,13 +57,13 @@ const NA = () => {
                   }),
                 f.jsxs("div", {
                   className:
-                    "flex flex-wrap items-center gap-y-2 text-[15px] sm:text-[16px] md:text-[18px] font-medium text-gray-800 w-full leading-relaxed",
+                    "flex flex-wrap items-center gap-y-2 text-[15px] sm:text-[16px] md:text-[18px] font-medium text-[var(--theme-text)] w-full leading-relaxed",
                   children: [
                     G.prefix &&
                       f.jsx("span", { className: "mr-2", children: G.prefix }),
                     f.jsx("div", {
                       className:
-                        "bg-gray-100 rounded-full px-3 py-1 flex flex-wrap items-center shadow-inner",
+                        "bg-[var(--theme-surface)] rounded-full px-3 py-1 flex flex-wrap items-center shadow-inner",
                       children: G.options.map((F, H) => {
                         const L = p[K] === H,
                           M = H === G.correctIndex;
@@ -78,7 +78,7 @@ const NA = () => {
                                 ? (Q +=
                                     " border-2 border-[var(--theme-error-border)] rounded-full text-[var(--theme-error)] bg-[var(--theme-error-soft)]")
                                 : (Q +=
-                                    " border-2 border-transparent text-gray-500")
+                                    " border-2 border-transparent text-[var(--theme-muted)]")
                             : L
                               ? (Q +=
                                   " border-2 border-[var(--theme-color)] rounded-full text-[var(--theme-color)] bg-[var(--theme-primary-soft)]")
@@ -95,7 +95,7 @@ const NA = () => {
                                 }),
                                 H < G.options.length - 1 &&
                                   f.jsx("span", {
-                                    className: "mx-1 text-gray-400 font-light",
+                                    className: "mx-1 text-[var(--theme-muted-light)] font-light",
                                     children: "/",
                                   }),
                               ],
@@ -121,8 +121,8 @@ const NA = () => {
             className: "mb-6 text-center sm:text-left",
             children: f.jsxs("h2", {
               className:
-                "text-[20px] sm:text-[22px] md:text-[26px] font-semibold text-gray-800",
-              children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), 
+                "text-[20px] sm:text-[22px] md:text-[26px] font-semibold text-[var(--theme-text)]",
+              children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })),
                 g.title,
               ],
             }),

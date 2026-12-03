@@ -47,7 +47,7 @@ const nN = () => {
           }));
           return f.jsx("span", {
             ref: L,
-            className: `px-4 py-2 bg-[var(--theme-success)] text-white rounded-md cursor-move shadow
+            className: `px-4 py-2 bg-[var(--theme-success)] text-[var(--theme-on-primary)] rounded-md cursor-move shadow
         hover:bg-[var(--theme-primary-hover)] transition
         ${H ? "opacity-50" : ""}`,
             children: F,
@@ -76,7 +76,7 @@ const nN = () => {
               f.jsx("div", {
                 ref: L,
                 className: `min-w-[80px] h-10 flex items-center justify-center border rounded-md text-sm px-2 font-bold
-          ${_ ? (j ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]" : J ? "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]" : "border-gray-300 shadow-inner") : H ? "bg-[var(--theme-primary-soft)] border-[var(--theme-primary-border)]" : "bg-[var(--theme-bgcolor)] border-gray-300"}`,
+          ${_ ? (j ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]" : J ? "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]" : "border-[var(--theme-border-strong)] shadow-inner") : H ? "bg-[var(--theme-primary-soft)] border-[var(--theme-primary-border)]" : "bg-[var(--theme-bgcolor)] border-[var(--theme-border-strong)]"}`,
                 children: M[F] || "",
               }),
               f.jsx(rn, { answer: Q[F], visible: !!J }),
@@ -91,7 +91,7 @@ const nN = () => {
         children: [
           f.jsx("h1", {
             className: "text-xl text-center font-semibold mb-8",
-            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
+            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
           }),
           f.jsxs("div", {
             className: "text-center mb-6 font-medium",
@@ -103,7 +103,7 @@ const nN = () => {
           }),
           f.jsxs("div", {
             className:
-              "bg-white p-6 rounded-xl shadow-md flex flex-wrap gap-2 justify-center",
+              "bg-[var(--theme-bgcolor)] p-6 rounded-xl shadow-md flex flex-wrap gap-2 justify-center",
             children: [
               A.words.map((F, H) => f.jsx(G, { position: H }, H)),
               f.jsx("span", { children: "." }),

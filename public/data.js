@@ -632,7 +632,7 @@ window.QUIZ_DATA = {
     fib_with_table: {
         titlePrefix: "D",
         backgroundImage: "./images/image.png",
-        title: "D. Write the naming words in the correct columns.",
+        title: "Write the naming words in the correct columns.",
         wordBank: [
             "parrot", "lion", "monkey", "child", "mall",
             "jeep", "teacher", "giraffe", "hat",
@@ -1337,7 +1337,7 @@ window.QUIZ_DATA = {
     match_rhyming_words: {
         titlePrefix: "A",
         type: "matching-text-letter",
-        title: "A. Match the words in column A with the words in column B to make sentences.",
+        title: "Match the words in column A with the words in column B to make sentences.",
         questions: [
             { id: 1, leftText: "Bunny Rabbit finds a", answer: "e" },
             { id: 2, leftText: "It wants to eat", answer: "f" },
@@ -1415,7 +1415,7 @@ window.QUIZ_DATA = {
 
     true_or_false: {
         titlePrefix: "A",
-        title: "A. Select Yes or No.",
+        title: "Select Yes or No.",
         questions: [
             {
                 statement: "The family is in Africa. ",
@@ -1698,7 +1698,7 @@ window.QUIZ_DATA = {
     categorize_sentence: {
         titlePrefix: "B",
         type: "categorize-sentence",
-        title: "B. Write 'S' for statement and 'Q' for question.",
+        title: "Write 'S' for statement and 'Q' for question.",
         questions: [
             { id: 1, text: "Ashu has black hair.", answer: "S" },
             { id: 2, text: "What is this animal?", answer: "Q" },
@@ -1732,7 +1732,7 @@ window.QUIZ_DATA = {
     rhyming_words: {
         titlePrefix: "C",
         type: "rhyming-words",
-        title: "C. Fill in the rhyming words. Use the picture clues.",
+        title: "Fill in the rhyming words. Use the picture clues.",
         questions: [
             {
                 id: 1,

@@ -51,14 +51,14 @@ const TS = ["A", "B", "C", "D", "E", "F"],
             "min-h-screen bg-[var(--theme-bgcolor)] flex items-center justify-center p-4",
           children: f.jsxs("div", {
             className:
-              "bg-white rounded-3xl shadow-2xl max-w-lg w-full p-10 text-center space-y-6",
+              "bg-[var(--theme-bgcolor)] rounded-3xl shadow-2xl max-w-lg w-full p-10 text-center space-y-6",
             children: [
               f.jsxs("div", {
-                className: `mx-auto w-28 h-28 rounded-full flex items-center justify-center text-5xl font-bold text-white shadow-lg ${Q >= 0.8 ? "bg-gradient-to-br from-emerald-400 to-green-600" : Q >= 0.5 ? "bg-gradient-to-br from-amber-400 to-yellow-600" : "bg-gradient-to-br from-rose-400 to-red-600"}`,
+                className: `mx-auto w-28 h-28 rounded-full flex items-center justify-center text-5xl font-bold text-[var(--theme-on-primary)] shadow-lg ${Q >= 0.8 ? "bg-gradient-to-br from-[var(--theme-success)] to-[var(--theme-success)]" : Q >= 0.5 ? "bg-gradient-to-br from-[var(--theme-warning)] to-[var(--theme-warning)]" : "bg-gradient-to-br from-[var(--theme-error)] to-[var(--theme-error)]"}`,
                 children: [X, "/", g.length],
               }),
               f.jsx("h2", {
-                className: "text-2xl font-bold text-gray-800",
+                className: "text-2xl font-bold text-[var(--theme-text)]",
                 children:
                   Q >= 0.8
                     ? "🎉 Excellent!"
@@ -67,7 +67,7 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                       : "📚 Keep Practicing!",
               }),
               f.jsxs("p", {
-                className: "text-gray-500",
+                className: "text-[var(--theme-muted)]",
                 children: [
                   "You answered ",
                   X,
@@ -78,7 +78,7 @@ const TS = ["A", "B", "C", "D", "E", "F"],
               }),
               f.jsx("div", {
                 className:
-                  "w-full bg-gray-100 rounded-full h-3 overflow-hidden",
+                  "w-full bg-[var(--theme-surface)] rounded-full h-3 overflow-hidden",
                 children: f.jsx("div", {
                   className: `h-full rounded-full transition-all duration-700 ${Q >= 0.8 ? "bg-[var(--theme-success)]" : Q >= 0.5 ? "bg-[var(--theme-warning)]" : "bg-[var(--theme-error)]"}`,
                   style: { width: `${Q * 100}%` },
@@ -110,7 +110,7 @@ const TS = ["A", "B", "C", "D", "E", "F"],
               f.jsx("button", {
                 onClick: H,
                 className:
-                  "mt-4 w-full py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-semibold text-lg shadow-lg hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 cursor-pointer",
+                  "mt-4 w-full py-3 rounded-xl bg-gradient-to-r from-[var(--theme-primary)] to-[var(--theme-primary-hover)] text-[var(--theme-on-primary)] font-semibold text-lg shadow-lg hover:shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 cursor-pointer",
                 children: "Try Again",
               }),
             ],
@@ -127,8 +127,8 @@ const TS = ["A", "B", "C", "D", "E", "F"],
             children: [
               f.jsx("h1", {
                 className:
-                  "text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600 text-center",
-                children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d?.title || "Quiz"] }),
+                  "text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[var(--theme-primary)] to-[var(--theme-primary-hover)] text-center",
+                children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), d?.title || "Quiz"] }),
               }),
               f.jsxs("div", {
                 className: "mt-4 flex items-center gap-3",
@@ -139,10 +139,10 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                   }),
                   f.jsx("div", {
                     className:
-                      "flex-1 bg-gray-200 rounded-full h-2 overflow-hidden",
+                      "flex-1 bg-[var(--theme-surface-muted)] rounded-full h-2 overflow-hidden",
                     children: f.jsx("div", {
                       className:
-                        "h-full rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 transition-all duration-500 ease-out",
+                        "h-full rounded-full bg-gradient-to-r from-[var(--theme-primary)] to-[var(--theme-primary-hover)] transition-all duration-500 ease-out",
                       style: { width: `${z}%` },
                     }),
                   }),
@@ -156,7 +156,7 @@ const TS = ["A", "B", "C", "D", "E", "F"],
               M &&
                 f.jsx("div", {
                   className:
-                    "w-full md:w-1/2 flex items-center justify-center bg-white/40 p-4 rounded-3xl border border-white/60 shadow-sm h-full max-h-[70vh]",
+                    "w-full md:w-1/2 flex items-center justify-center bg-[var(--theme-bgcolor)]/40 p-4 rounded-3xl border border-[var(--theme-on-primary)]/60 shadow-sm h-full max-h-[70vh]",
                   children: f.jsx("img", {
                     src: M,
                     alt: "quiz topic",
@@ -167,19 +167,19 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                 className: `w-full ${M ? "md:w-1/2" : "max-w-3xl"}`,
                 children: [
                   f.jsxs("div", {
-                    className: "bg-white rounded-3xl shadow-xl p-8 space-y-6",
+                    className: "bg-[var(--theme-bgcolor)] rounded-3xl shadow-xl p-8 space-y-6",
                     children: [
                       f.jsxs("div", {
                         className: "flex items-start gap-4",
                         children: [
                           f.jsx("span", {
                             className:
-                              "shrink-0 w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 text-white font-bold flex items-center justify-center text-sm shadow",
+                              "shrink-0 w-10 h-10 rounded-xl bg-gradient-to-br from-[var(--theme-primary)] to-[var(--theme-primary-hover)] text-[var(--theme-on-primary)] font-bold flex items-center justify-center text-sm shadow",
                             children: p + 1,
                           }),
                           f.jsx("p", {
                             className:
-                              "text-lg font-semibold text-gray-800 leading-relaxed pt-1",
+                              "text-lg font-semibold text-[var(--theme-text)] leading-relaxed pt-1",
                             children: Y.question,
                           }),
                         ],
@@ -191,7 +191,7 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                             src: Y.image,
                             alt: "question illustration",
                             className:
-                              "max-h-48 object-contain rounded-xl border border-gray-100 shadow-sm",
+                              "max-h-48 object-contain rounded-xl border border-[var(--theme-border-subtle)] shadow-sm",
                           }),
                         }),
                       f.jsx("div", {
@@ -210,17 +210,17 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                             C
                               ? Z
                                 ? (ae +=
-                                    "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] shadow-md shadow-emerald-100")
+                                    "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] shadow-md shadow-[var(--theme-success-soft)]")
                                 : J
                                   ? (ae +=
-                                      "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] shadow-md shadow-rose-100")
+                                      "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] shadow-md shadow-[var(--theme-error-soft)]")
                                   : (ae +=
-                                      "border-gray-100 bg-[var(--theme-bgcolor)] opacity-60")
+                                      "border-[var(--theme-border-subtle)] bg-[var(--theme-bgcolor)] opacity-60")
                               : J
                                 ? (ae +=
-                                    "border-[var(--theme-primary-border)] bg-[var(--theme-primary-soft)] shadow-md shadow-indigo-100 scale-[1.02]")
+                                    "border-[var(--theme-primary-border)] bg-[var(--theme-primary-soft)] shadow-md shadow-[var(--theme-primary-soft)] scale-[1.02]")
                                 : (ae +=
-                                    "border-gray-200 bg-white hover:border-[var(--theme-primary-border)] hover:bg-[var(--theme-primary-soft)] hover:shadow-md hover:scale-[1.01]"),
+                                    "border-[var(--theme-border)] bg-[var(--theme-bgcolor)] hover:border-[var(--theme-primary-border)] hover:bg-[var(--theme-primary-soft)] hover:shadow-md hover:scale-[1.01]"),
                             f.jsxs(
                               "button",
                               {
@@ -235,18 +235,18 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                                         src: W,
                                         alt: `option ${TS[j]}`,
                                         className:
-                                          "h-24 w-full object-cover rounded-xl border border-gray-100",
+                                          "h-24 w-full object-cover rounded-xl border border-[var(--theme-border-subtle)]",
                                       }),
                                     }),
                                   f.jsxs("div", {
                                     className: `flex items-center gap-2 ${W ? "w-full" : "flex-1 min-w-0"}`,
                                     children: [
                                       f.jsx("span", {
-                                        className: `shrink-0 w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm ${C && Z ? "bg-[var(--theme-success)] text-white" : C && J ? "bg-[var(--theme-error)] text-white" : J ? "bg-[var(--theme-primary)] text-white" : "bg-gray-100 text-gray-600"}`,
+                                        className: `shrink-0 w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm ${C && Z ? "bg-[var(--theme-success)] text-[var(--theme-on-primary)]" : C && J ? "bg-[var(--theme-error)] text-[var(--theme-on-primary)]" : J ? "bg-[var(--theme-primary)] text-[var(--theme-on-primary)]" : "bg-[var(--theme-surface)] text-[var(--theme-text-secondary)]"}`,
                                         children: TS[j],
                                       }),
                                       f.jsx("span", {
-                                        className: `text-left font-medium text-sm ${C && Z ? "text-[var(--theme-success)]" : C && J ? "text-[var(--theme-error)]" : "text-gray-700"}`,
+                                        className: `text-left font-medium text-sm ${C && Z ? "text-[var(--theme-success)]" : C && J ? "text-[var(--theme-error)]" : "text-[var(--theme-text)]"}`,
                                         children: Q,
                                       }),
                                       C &&
@@ -290,7 +290,7 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                         onClick: K,
                         disabled: p === 0,
                         className:
-                          "px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed bg-white border border-gray-200 text-gray-600 hover:bg-[var(--theme-bgcolor)] hover:shadow-md active:scale-95 cursor-pointer",
+                          "px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed bg-[var(--theme-bgcolor)] border border-[var(--theme-border)] text-[var(--theme-text-secondary)] hover:bg-[var(--theme-bgcolor)] hover:shadow-md active:scale-95 cursor-pointer",
                         children: "← Previous",
                       }),
                       f.jsx("div", {
@@ -300,7 +300,7 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                             "button",
                             {
                               onClick: () => v(j),
-                              className: `w-2.5 h-2.5 rounded-full transition-all duration-300 cursor-pointer ${j === p ? "bg-[var(--theme-primary)] scale-125" : _[j] ? (b[j] === g[j].correctIndex ? "bg-[var(--theme-success)]" : "bg-[var(--theme-error)]") : "bg-gray-300 hover:bg-gray-400"}`,
+                              className: `w-2.5 h-2.5 rounded-full transition-all duration-300 cursor-pointer ${j === p ? "bg-[var(--theme-primary)] scale-125" : _[j] ? (b[j] === g[j].correctIndex ? "bg-[var(--theme-success)]" : "bg-[var(--theme-error)]") : "bg-[var(--theme-surface-strong)] hover:bg-[var(--theme-border-strong)]"}`,
                             },
                             j,
                           ),
@@ -311,13 +311,13 @@ const TS = ["A", "B", "C", "D", "E", "F"],
                             onClick: F,
                             disabled: !L,
                             className:
-                              "px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed bg-gradient-to-r from-indigo-500 to-purple-600 text-white hover:shadow-lg hover:scale-[1.02] active:scale-95 cursor-pointer",
+                              "px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 disabled:opacity-30 disabled:cursor-not-allowed bg-gradient-to-r from-[var(--theme-primary)] to-[var(--theme-primary-hover)] text-[var(--theme-on-primary)] hover:shadow-lg hover:scale-[1.02] active:scale-95 cursor-pointer",
                             children: "Finish ✨",
                           })
                         : f.jsx("button", {
                             onClick: G,
                             className:
-                              "px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 bg-gradient-to-r from-indigo-500 to-purple-600 text-white hover:shadow-lg hover:scale-[1.02] active:scale-95 cursor-pointer",
+                            "px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 bg-gradient-to-r from-[var(--theme-primary)] to-[var(--theme-primary-hover)] text-[var(--theme-on-primary)] hover:shadow-lg hover:scale-[1.02] active:scale-95 cursor-pointer",
                             children: "Next →",
                           }),
                     ],

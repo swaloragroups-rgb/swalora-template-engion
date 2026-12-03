@@ -67,10 +67,10 @@ const aN = () => {
             text-center
             transition-all
             duration-200
-            bg-white
+            bg-[var(--theme-bgcolor)]
             w-full
             ${re ? "cursor-move" : ""}
-            ${ae ? (W ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]") : "border-gray-200 hover:border-[var(--theme-color-active)]"}
+            ${ae ? (W ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)]") : "border-[var(--theme-border)] hover:border-[var(--theme-color-active)]"}
           `,
                 children: [
                   C &&
@@ -107,7 +107,7 @@ const aN = () => {
           return f.jsx("div", {
             ref: W,
             className: `px-4 py-1.5 rounded-full border text-sm font-semibold
-        ${T || ae ? "bg-slate-100 text-slate-400 border-slate-200" : "bg-white border-[var(--theme-color)] text-[var(--theme-color)] cursor-move"}
+        ${T || ae ? "bg-[var(--theme-surface)] text-[var(--theme-muted-light)] border-[var(--theme-border)]" : "bg-[var(--theme-bgcolor)] border-[var(--theme-color)] text-[var(--theme-color)] cursor-move"}
         ${Z ? "opacity-40" : ""}
         `,
             children: C,
@@ -129,7 +129,7 @@ const aN = () => {
               f.jsx("div", {
                 ref: W,
                 className: `h-[70px] w-full flex items-center justify-center rounded-xl border-2 font-bold
-          ${T ? (re ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]") : Z ? "border-[var(--theme-color)] bg-[var(--theme-primary-soft)]" : "border-gray-200 bg-white"}`,
+          ${T ? (re ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]") : Z ? "border-[var(--theme-color)] bg-[var(--theme-primary-soft)]" : "border-[var(--theme-border)] bg-[var(--theme-bgcolor)]"}`,
                 children: ae || "",
               }),
               f.jsx(rn, { answer: C.correctConnector, visible: T && !re }),
@@ -206,7 +206,7 @@ const aN = () => {
                 f.jsx("p", {
                   className:
                     "text-[var(--theme-color)] font-semibold text-[18px] mb-8 text-center",
-                  children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title || "Arrange the Correct Matches"] }),
+                  children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title || "Arrange the Correct Matches"] }),
                 }),
                 f.jsx("div", {
                   className: "flex justify-center gap-3 mb-8 flex-wrap",

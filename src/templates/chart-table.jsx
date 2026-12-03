@@ -4,6 +4,7 @@ import EA from "canvas-confetti";
 import { useDrag as Fm, useDrop as Wm } from "react-dnd";
 import it from "../components/ActivityFooter.tsx";
 import rn from "../components/AnswerBadge.tsx";
+import WordBank from "../components/WordBank.tsx";
 
 const k = React;
 const f = { jsx, jsxs, Fragment };
@@ -125,10 +126,10 @@ const ex = (g) => g.trim().toLowerCase(),
               g &&
                 f.jsx("div", {
                   className:
-                    "shrink-0 bg-white border-b border-slate-100 py-4 px-6 text-center shadow-sm",
+                    "shrink-0 bg-[var(--theme-bgcolor)] border-b border-[var(--theme-border-subtle)] py-4 px-6 text-center shadow-sm",
                   children: f.jsx("h1", {
                     className:
-                      "text-xl md:text-2xl font-bold text-gray-800 tracking-tight",
+                      "text-xl md:text-2xl font-bold text-[var(--theme-text)] tracking-tight",
                     children: g,
                   }),
                 }),
@@ -137,39 +138,14 @@ const ex = (g) => g.trim().toLowerCase(),
                   "flex-1 flex flex-col md:flex-row min-h-0 w-full overflow-hidden p-6 gap-8",
                 children: [
                   Q.length > 0 &&
-                    f.jsxs("div", {
-                      className:
-                        "w-full md:w-80 shrink-0 h-max max-h-full overflow-y-auto bg-white rounded-2xl border border-slate-200 p-5 shadow-sm",
-                      children: [
-                        f.jsx("h3", {
-                          className:
-                            "text-xs font-black text-slate-400 uppercase tracking-[0.2em] mb-4 text-center",
-                          children: "Word Bank",
-                        }),
-                        f.jsx("div", {
-                          className: "flex flex-wrap justify-center gap-2",
-                          children: Q.map((V, E) =>
-                            f.jsx(
-                              "div",
-                              {
-                                className: `
-                                        px-4 py-1.5 text-sm font-bold text-[var(--theme-color)] bg-white 
-                                        rounded-full border-2 border-[var(--theme-color)] shadow-sm
-                                        hover:bg-[var(--theme-primary-soft)] transition-all duration-200
-                                        whitespace-nowrap
-                                    `,
-                                children: V,
-                              },
-                              E,
-                            ),
-                          ),
-                        }),
-                      ],
+                    f.jsx(WordBank, {
+                      words: Q,
+                      className: "md:w-80 shrink-0 h-max max-h-full overflow-y-auto",
                     }),
                   f.jsx("div", {
                     ref: A,
                     className:
-                      "flex-1 min-w-0 overflow-hidden bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col",
+                      "flex-1 min-w-0 overflow-hidden bg-[var(--theme-bgcolor)] rounded-2xl border border-[var(--theme-border)] shadow-sm flex flex-col",
                     children: f.jsx("div", {
                       className: "flex-1 overflow-auto custom-scrollbar",
                       children: f.jsxs("table", {
@@ -188,8 +164,8 @@ const ex = (g) => g.trim().toLowerCase(),
                                     "th",
                                     {
                                       className:
-                                        "bg-[var(--theme-color-active)] p-4 text-sm md:text-base font-black text-white uppercase tracking-wider border-r border-[var(--theme-primary-border)] last:border-r-0 last:rounded-tr-xl",
-                                      children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), V.title] }),
+                                        "bg-[var(--theme-color-active)] p-4 text-sm md:text-base font-black text-[var(--theme-on-primary)] uppercase tracking-wider border-r border-[var(--theme-primary-border)] last:border-r-0 last:rounded-tr-xl",
+                                      children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), V.title] }),
                                     },
                                     E,
                                   ),
@@ -204,14 +180,14 @@ const ex = (g) => g.trim().toLowerCase(),
                                 {
                                   className: `
                                             group transition-colors duration-200 
-                                            ${V % 2 === 0 ? "bg-white" : "bg-[var(--theme-primary-soft)]/30"}
+                                            ${V % 2 === 0 ? "bg-[var(--theme-bgcolor)]" : "bg-[var(--theme-primary-soft)]/30"}
                                             hover:bg-[var(--theme-bgcolor)]
                                         `,
                                   style: { height: `${GS}px` },
                                   children: [
                                     f.jsx("td", {
                                       className:
-                                        "p-3 border border-slate-100 text-sm font-black text-[var(--theme-primary)]/60 text-center select-none",
+                                        "p-3 border border-[var(--theme-border-subtle)] text-sm font-black text-[var(--theme-primary)]/60 text-center select-none",
                                       children: V + 1,
                                     }),
                                     p.map((E, B) => {
@@ -220,7 +196,7 @@ const ex = (g) => g.trim().toLowerCase(),
                                         Se = Ae?.[B]?.[V],
                                         je = v?.[p[B].title]?.[V] ?? "";
                                       let Me =
-                                        "border border-slate-100 p-2 text-center";
+                                        "border border-[var(--theme-border-subtle)] p-2 text-center";
                                       ae &&
                                         ce &&
                                         (Me +=
@@ -236,7 +212,7 @@ const ex = (g) => g.trim().toLowerCase(),
                                                 ? " text-[var(--theme-success)] border-[var(--theme-success-border)]/50"
                                                 : " text-[var(--theme-error)] border-[var(--theme-error-border)]/50")
                                           : (Ue +=
-                                              " text-slate-700 border-slate-200 focus:border-[var(--theme-primary-border)] focus:text-[var(--theme-color)]"),
+                                              " text-[var(--theme-text)] border-[var(--theme-border)] focus:border-[var(--theme-primary-border)] focus:text-[var(--theme-color)]"),
                                         f.jsx(
                                           "td",
                                           {
@@ -268,7 +244,7 @@ const ex = (g) => g.trim().toLowerCase(),
                                                 })
                                               : f.jsx("span", {
                                                   className:
-                                                    "block py-2 text-sm md:text-base font-black text-slate-500 tracking-wide select-none",
+                                                    "block py-2 text-sm md:text-base font-black text-[var(--theme-muted)] tracking-wide select-none",
                                                   children: ye,
                                                 }),
                                           },
@@ -323,7 +299,7 @@ const ex = (g) => g.trim().toLowerCase(),
           })
         : f.jsx("div", {
             className:
-              "w-full h-screen flex items-center justify-center text-gray-500",
+              "w-full h-screen flex items-center justify-center text-[var(--theme-muted)]",
             children: "No Chart Table data available",
           });
     };

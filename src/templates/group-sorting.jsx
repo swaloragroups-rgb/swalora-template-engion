@@ -31,14 +31,14 @@ const jN = () => {
           f.jsx("h2", {
             className:
               "text-lg md:text-xl font-semibold mb-2 text-center text-[var(--theme-color)]",
-            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
+            children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
           }),
           f.jsx("p", {
-            className: "text-gray-600 text-center mb-6",
+            className: "text-[var(--theme-text-secondary)] text-center mb-6",
             children: g.description,
           }),
           f.jsx("div", {
-            className: "flex flex-wrap gap-4 justify-center mb-10",
+            className: "w-full flex items-center justify-center sm:justify-start gap-3 flex-wrap px-5 py-3 rounded-lg bg-[var(--theme-wordbank-bg)] border border-[var(--theme-wordbank-border)] mb-10",
             children: d
               .filter((Y) => !v[Y.id])
               .map((Y) =>
@@ -49,7 +49,7 @@ const jN = () => {
                     onDragStart: (z) =>
                       z.dataTransfer.setData("wordId", String(Y.id)),
                     className:
-                      "bg-[var(--theme-color-active)] shadow-md border-2 border-white rounded-full px-4 py-2 cursor-grab active:cursor-grabbing flex items-center justify-center text-white font-medium hover:shadow-lg transition text-sm whitespace-nowrap",
+                      "text-sm font-semibold text-[var(--theme-wordbank-chip-text)] bg-[var(--theme-wordbank-chip-bg)] px-4 py-1 rounded-full border-[1.5px] border-[var(--theme-wordbank-chip-border)] shadow-xs inline-flex cursor-grab active:cursor-grabbing hover:border-[var(--theme-color)] transition whitespace-nowrap",
                     children: [
                       Y.image &&
                         f.jsx("img", {
@@ -58,7 +58,7 @@ const jN = () => {
                           className: "w-12 h-12 object-contain mb-2",
                         }),
                       f.jsx("span", {
-                        className: "font-medium text-white",
+                        className: "font-medium text-[var(--theme-on-primary)]",
                         children: Y.text,
                       }),
                     ],
@@ -79,7 +79,7 @@ const jN = () => {
                     U(Y.id, N);
                   },
                   className:
-                    "border-2 border-solid border-gray-300 rounded-2xl p-6 min-h-[220px] bg-[var(--theme-bgcolor)] text-center",
+                    "border-2 border-solid border-[var(--theme-border-strong)] rounded-2xl p-6 min-h-[220px] bg-[var(--theme-bgcolor)] text-center",
                   children: [
                     f.jsx("h3", {
                       className:
@@ -102,7 +102,7 @@ const jN = () => {
                           return f.jsxs(
                             "div",
                             {
-                              className: `mt-2 p-2 rounded-lg border-2 border-solid flex flex-col items-center ${w ? (H ? "bg-[var(--theme-success-soft)] border-[var(--theme-success-border)]" : "bg-[var(--theme-error-soft)] border-[var(--theme-error-border)]") : "bg-white border-gray-300"}`,
+                              className: `mt-2 p-2 rounded-lg border-2 border-solid flex flex-col items-center ${w ? (H ? "bg-[var(--theme-success-soft)] border-[var(--theme-success-border)]" : "bg-[var(--theme-error-soft)] border-[var(--theme-error-border)]") : "bg-[var(--theme-bgcolor)] border-[var(--theme-border-strong)]"}`,
                               children: [
                                 F.image &&
                                   f.jsx("img", {
@@ -124,9 +124,9 @@ const jN = () => {
                           "div",
                           {
                             className:
-                              "mt-2 p-2 rounded-lg border-2 border-dotted border-gray-300 flex items-center justify-center min-h-[40px] bg-white",
+                              "mt-2 p-2 rounded-lg border-2 border-dotted border-[var(--theme-border-strong)] flex items-center justify-center min-h-[40px] bg-[var(--theme-bgcolor)]",
                             children: f.jsx("span", {
-                              className: "text-gray-300 text-sm",
+                              className: "text-[var(--theme-muted-light)] text-sm",
                               children: "Drop here",
                             }),
                           },

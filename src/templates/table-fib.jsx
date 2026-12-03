@@ -70,12 +70,12 @@ function BA() {
           }),
         f.jsx("div", {
           className:
-            "bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden max-w-5xl mx-auto",
+            "bg-[var(--theme-bgcolor)] rounded-2xl shadow-lg border border-[var(--theme-border)] overflow-hidden max-w-5xl mx-auto",
           children: f.jsxs("table", {
             className: "w-full text-center border-collapse",
             children: [
               f.jsx("thead", {
-                className: "bg-[var(--theme-color)] text-white",
+                className: "bg-[var(--theme-color)] text-[var(--theme-on-primary)]",
                 children: f.jsx("tr", {
                   children: d.map((G) =>
                     f.jsx(

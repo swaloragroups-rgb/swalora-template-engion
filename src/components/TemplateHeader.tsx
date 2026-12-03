@@ -19,12 +19,12 @@ export const TemplateHeader: React.FC<TemplateHeaderProps> = ({
   return (
     <div className="flex items-center gap-3 mb-5">
       {prefix && (
-        <span className="w-8 h-8 rounded-full bg-[var(--theme-color)] text-white font-bold text-sm flex items-center justify-center shrink-0 shadow-sm">
+        <span className="w-8 h-8 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] font-bold text-sm flex items-center justify-center shrink-0 shadow-sm">
           {prefix}
         </span>
       )}
       {text && (
-        <h1 className="text-lg sm:text-xl font-bold text-black leading-snug">
+        <h1 className="text-lg sm:text-xl font-bold text-[var(--theme-text-strong)] leading-snug">
           {text}
         </h1>
       )}

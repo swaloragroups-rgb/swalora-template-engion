@@ -27,13 +27,13 @@ export default function TemplateSidebar({
   const normalizedActiveType = normalize(activeType);
 
   return (
-    <aside className="template-sidebar flex h-screen w-full flex-col border-r border-slate-200 bg-white lg:sticky lg:top-0 lg:w-72 lg:shrink-0">
-      <div className="border-b border-slate-200 px-4 py-5">
+    <aside className="template-sidebar flex h-screen w-full flex-col border-r border-[var(--theme-border)] bg-[var(--theme-bgcolor)] lg:sticky lg:top-0 lg:w-72 lg:shrink-0">
+      <div className="border-b border-[var(--theme-border)] px-4 py-5">
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--theme-primary)]">
           Template Engine
         </p>
-        <h1 className="mt-1 text-lg font-bold text-slate-900">Choose Template</h1>
-        <p className="mt-1 text-xs leading-5 text-slate-500">
+        <h1 className="mt-1 text-lg font-bold text-[var(--theme-text-strong)]">Choose Template</h1>
+        <p className="mt-1 text-xs leading-5 text-[var(--theme-muted)]">
           Switch activities instantly from the list below.
         </p>
       </div>
@@ -48,13 +48,13 @@ export default function TemplateSidebar({
               onClick={() => onSelect(type)}
               className={`flex w-full items-center rounded-xl px-3 py-2.5 text-left text-sm font-medium transition-colors ${
                 isActive
-                  ? "bg-[var(--theme-primary)] text-white shadow-sm"
-                  : "text-slate-600 hover:bg-[var(--theme-primary-soft)] hover:text-[var(--theme-primary)]"
+                  ? "bg-[var(--theme-primary)] text-[var(--theme-on-primary)] shadow-sm"
+                  : "text-[var(--theme-text-secondary)] hover:bg-[var(--theme-primary-soft)] hover:text-[var(--theme-primary)]"
               }`}
             >
               <span
                 className={`mr-3 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-bold ${
-                  isActive ? "bg-white/20 text-white" : "bg-slate-100 text-slate-500"
+                  isActive ? "bg-[var(--theme-bgcolor)]/20 text-[var(--theme-on-primary)]" : "bg-[var(--theme-surface)] text-[var(--theme-muted)]"
                 }`}
               >
                 {index + 1}

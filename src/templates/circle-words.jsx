@@ -36,15 +36,15 @@ const _A = () => {
               ? `${W} border-[var(--theme-success-border)] bg-[var(--theme-success)]`
               : C && !Z
                 ? `${W} border-[var(--theme-error-border)] bg-[var(--theme-error)]`
-                : `${W} border-gray-300 bg-transparent`
+                : `${W} border-[var(--theme-border-strong)] bg-transparent`
             : C
               ? `${W} border-[var(--theme-color-active)] bg-[var(--theme-color-active)]`
-              : `${W} border-gray-400 bg-transparent`;
+              : `${W} border-[var(--theme-border-strong)] bg-transparent`;
         },
         Q = (j) => {
           const J = A === j,
             C =
-              "grid grid-cols-[40px_repeat(4,1fr)] items-center px-4 py-2.5 border-b border-gray-200 transition-all duration-200 rounded-sm";
+              "grid grid-cols-[40px_repeat(4,1fr)] items-center px-4 py-2.5 border-b border-[var(--theme-border)] transition-all duration-200 rounded-sm";
           if (b) {
             const Z = p[j] === d[j].correctIndex;
             return p[j] === -1
@@ -68,10 +68,10 @@ const _A = () => {
                 f.jsx("p", {
                   className:
                     "text-[var(--theme-color)] font-semibold text-2xl mb-3",
-                  children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
+                  children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
                 }),
                 f.jsx("div", {
-                  className: "bg-white rounded-lg shadow-sm overflow-hidden",
+                  className: "bg-[var(--theme-bgcolor)] rounded-lg shadow-sm overflow-hidden",
                   children: N.map((j, J) => {
                     const C = z + J;
                     return f.jsxs(
@@ -81,7 +81,7 @@ const _A = () => {
                         onClick: () => !b && T(C),
                         children: [
                           f.jsxs("span", {
-                            className: "text-slate-500 text-sm font-semibold",
+                            className: "text-[var(--theme-muted)] text-sm font-semibold",
                             children: [C + 1, "."],
                           }),
                           j.options.map((Z, W) =>
@@ -104,7 +104,7 @@ const _A = () => {
                                         (b && W === j.correctIndex)) &&
                                       f.jsx("span", {
                                         className:
-                                          "w-[7px] h-[7px] rounded-full bg-white",
+                                          "w-[7px] h-[7px] rounded-full bg-[var(--theme-bgcolor)]",
                                       }),
                                   }),
                                   f.jsx("span", {

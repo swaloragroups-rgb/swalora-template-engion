@@ -52,7 +52,7 @@ export default function FibAlphabetTemplate() {
   return (
     <div className="min-h-screen bg-[var(--theme-bgcolor)] flex flex-col font-['Poppins',sans-serif]">
       <div className="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-8">
-        <div className="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 sm:p-8">
+        <div className="bg-[var(--theme-bgcolor)] rounded-2xl shadow-sm border border-[var(--theme-border)] p-4 sm:p-8">
           <TemplateHeader
             titlePrefix={data.titlePrefix}
             title={data.title}
@@ -65,7 +65,7 @@ export default function FibAlphabetTemplate() {
                 return (
                   <div
                     key={idx}
-                    className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-lg sm:text-xl font-bold text-slate-700 select-none"
+                    className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-[var(--theme-surface)] border border-[var(--theme-border)] flex items-center justify-center text-lg sm:text-xl font-bold text-[var(--theme-text)] select-none"
                   >
                     {ch}
                   </div>
@@ -92,7 +92,7 @@ export default function FibAlphabetTemplate() {
                         ? "border-[var(--theme-success-border)] bg-[var(--theme-success-soft)] text-[var(--theme-success)]"
                         : isWrong
                           ? "border-[var(--theme-error-border)] bg-[var(--theme-error-soft)] text-[var(--theme-error)]"
-                          : "border-[var(--theme-color)]/60 bg-white text-slate-800 focus:border-[var(--theme-color)]"
+                          : "border-[var(--theme-color)]/60 bg-[var(--theme-bgcolor)] text-[var(--theme-text)] focus:border-[var(--theme-color)]"
                     }`}
                   />
                   {isWrong && (

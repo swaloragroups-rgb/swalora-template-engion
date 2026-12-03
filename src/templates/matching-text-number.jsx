@@ -52,12 +52,12 @@ const rN = () => {
         };
       return f.jsxs("div", {
         className:
-          "max-w-6xl mx-auto flex flex-col min-h-[calc(100vh-4rem)] bg-white p-6",
+          "max-w-6xl mx-auto flex flex-col min-h-[calc(100vh-4rem)] bg-[var(--theme-bgcolor)] p-6",
         children: [
           f.jsx("h2", {
             className:
               "text-[24px] font-semibold text-center mb-10 text-[var(--theme-color)]",
-            children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.matching_text_number?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.matching_text_number?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), window.QUIZ_DATA?.title || "Drag the numbers and drop them in the correct boxes."] }),
+            children: f.jsxs(f.Fragment, { children: [((window.QUIZ_DATA?.matching_text_number?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA?.matching_text_number?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), window.QUIZ_DATA?.title || "Drag the numbers and drop them in the correct boxes."] }),
           }),
           f.jsxs("div", {
             className: "grid md:grid-cols-2 gap-6 flex-1",
@@ -69,19 +69,19 @@ const rN = () => {
                     "div",
                     {
                       className:
-                        "flex items-center gap-4 bg-gray-100 rounded-xl shadow-md p-[10px]",
+                        "flex items-center gap-4 bg-[var(--theme-surface)] rounded-xl shadow-md p-[10px]",
                       children: [
                         f.jsx("div", {
                           draggable: !A,
                           onDragStart: (L) => z(L, H.id),
                           className:
-                            "w-[30px] h-[30px] flex items-center justify-center rounded-md bg-[var(--theme-color)] text-white text-[18px] font-semibold cursor-grab flex-shrink-0",
+                            "w-[30px] h-[30px] flex items-center justify-center rounded-md bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-[18px] font-semibold cursor-grab flex-shrink-0",
                           children: H.id,
                         }),
                         f.jsx("div", {
                           className: "flex-1 flex items-center",
                           children: f.jsx("p", {
-                            className: "text-[18px] text-gray-800 leading-snug",
+                            className: "text-[18px] text-[var(--theme-text)] leading-snug",
                             children: H.leftText,
                           }),
                         }),
@@ -101,9 +101,9 @@ const rN = () => {
                     {
                       onDrop: (Q) => N(Q, H.id),
                       onDragOver: G,
-                      className: `flex items-center gap-4 rounded-xl shadow-md p-[10px] bg-gray-100 transition
+                      className: `flex items-center gap-4 rounded-xl shadow-md p-[10px] bg-[var(--theme-surface)] transition
 
-                ${A && L ? (M ? "ring-2 ring-green-400 bg-[var(--theme-success-soft)]" : "ring-2 ring-red-400 bg-[var(--theme-error-soft)]") : ""}`,
+                ${A && L ? (M ? "ring-2 ring-[var(--theme-success-border)] bg-[var(--theme-success-soft)]" : "ring-2 ring-[var(--theme-error-border)] bg-[var(--theme-error-soft)]") : ""}`,
                       children: [
                         f.jsxs("div", {
                           className:
@@ -111,7 +111,7 @@ const rN = () => {
                           children: [
                             f.jsx("div", {
                               className: `w-[34px] h-[34px] flex items-center justify-center rounded-md border-2 text-[18px] font-bold
-                    ${A ? (M ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-white shadow-sm" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-white shadow-sm") : "border-[var(--theme-color)] text-[var(--theme-color)] bg-white shadow-inner"}`,
+                    ${A ? (M ? "border-[var(--theme-success-border)] text-[var(--theme-success)] bg-[var(--theme-bgcolor)] shadow-sm" : "border-[var(--theme-error-border)] text-[var(--theme-error)] bg-[var(--theme-bgcolor)] shadow-sm") : "border-[var(--theme-color)] text-[var(--theme-color)] bg-[var(--theme-bgcolor)] shadow-inner"}`,
                               children: L || "",
                             }),
                             f.jsx(rn, {
@@ -123,7 +123,7 @@ const rN = () => {
                         f.jsx("div", {
                           className: "flex-1 flex items-center",
                           children: f.jsx("p", {
-                            className: "text-[18px] text-gray-800 leading-snug",
+                            className: "text-[18px] text-[var(--theme-text)] leading-snug",
                             children: H.rightText,
                           }),
                         }),

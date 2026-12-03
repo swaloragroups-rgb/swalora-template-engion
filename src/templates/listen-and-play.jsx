@@ -238,17 +238,17 @@ var US = {
       children: [
         f.jsx("div", {
           className:
-            "h-10 bg-[var(--theme-color-active)] text-white flex items-center px-8 shrink-0",
+            "h-10 bg-[var(--theme-color-active)] text-[var(--theme-on-primary)] flex items-center px-8 shrink-0",
           children: f.jsx("h1", {
             className: "text-[15px] font-bold",
-            children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), g?.title || "Word List"] }),
+            children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), g?.title || "Word List"] }),
           }),
         }),
         f.jsx("div", {
           className: "flex-1 p-4 overflow-hidden",
           children: f.jsxs("div", {
             className:
-              "w-full h-full bg-white border border-[var(--theme-border)] rounded-sm shadow-sm flex flex-col overflow-hidden",
+              "w-full h-full bg-[var(--theme-bgcolor)] border border-[var(--theme-border)] rounded-sm shadow-sm flex flex-col overflow-hidden",
             children: [
               f.jsx("div", {
                 className: "flex-1 overflow-y-auto",
@@ -257,14 +257,14 @@ var US = {
                     "div",
                     {
                       className: `flex items-center gap-4 px-5 py-4 min-h-[56px] border-b border-[var(--theme-border)]
-                  ${X % 2 === 0 ? "bg-[var(--theme-primary-soft)]" : "bg-white"}
+                  ${X % 2 === 0 ? "bg-[var(--theme-primary-soft)]" : "bg-[var(--theme-bgcolor)]"}
                   ${v === T.id ? "bg-[var(--theme-primary-light)]" : ""}
                 `,
                       children: [
                         f.jsx("button", {
                           onClick: () => U(T),
                           className:
-                            "w-8 h-8 rounded-full bg-[var(--theme-color-active)] text-white flex items-center justify-center shadow hover:bg-[var(--theme-color-active)] transition shrink-0",
+                            "w-8 h-8 rounded-full bg-[var(--theme-color-active)] text-[var(--theme-on-primary)] flex items-center justify-center shadow hover:bg-[var(--theme-color-active)] transition shrink-0",
                           children:
                             v === T.id
                               ? f.jsx(_N, { size: 10 })
@@ -282,12 +282,12 @@ var US = {
               }),
               f.jsxs("div", {
                 className:
-                  "h-16 bg-white border-t border-[var(--theme-border)] flex items-center justify-between px-4 shrink-0",
+                  "h-16 bg-[var(--theme-bgcolor)] border-t border-[var(--theme-border)] flex items-center justify-between px-4 shrink-0",
                 children: [
                   f.jsx("button", {
                     onClick: () => p(!d),
                     className:
-                      "px-5 py-2 bg-[var(--theme-color-active)] text-white text-sm font-semibold rounded-md shadow hover:bg-[var(--theme-color-active)] transition",
+                      "px-5 py-2 bg-[var(--theme-color-active)] text-[var(--theme-on-primary)] text-sm font-semibold rounded-md shadow hover:bg-[var(--theme-color-active)] transition",
                     children: d ? "Show English" : "Hide English",
                   }),
                   f.jsx("button", {
@@ -300,7 +300,7 @@ var US = {
                         b(null));
                     },
                     className:
-                      "px-5 py-2 bg-[var(--theme-bgcolor)] text-[var(--theme-muted)] text-sm font-semibold rounded-md hover:bg-gray-200 transition",
+                      "px-5 py-2 bg-[var(--theme-bgcolor)] text-[var(--theme-muted)] text-sm font-semibold rounded-md hover:bg-[var(--theme-surface-muted)] transition",
                     children: "Reset",
                   }),
                 ],

@@ -72,7 +72,7 @@ const QA = () => {
                         children: [
                           f.jsx("div", {
                             className:
-                              "w-full max-w-[320px] rounded-2xl bg-white border border-gray-200 shadow-sm p-3 mb-3 flex items-center justify-center",
+                              "w-full max-w-[320px] rounded-2xl bg-[var(--theme-bgcolor)] border border-[var(--theme-border)] shadow-sm p-3 mb-3 flex items-center justify-center",
                             children: f.jsx("img", {
                               src: M.image,
                               alt: `Question ${M.id}`,
@@ -90,7 +90,7 @@ const QA = () => {
                               }),
                               M.scrambled &&
                                 f.jsxs("span", {
-                                  className: "text-[16px] text-gray-500 italic",
+                                  className: "text-[16px] text-[var(--theme-muted)] italic",
                                   children: ["(", M.scrambled, ")"],
                                 }),
                               f.jsxs("div", {
@@ -102,7 +102,7 @@ const QA = () => {
                                     onChange: (Q) => K(M.id, Q.target.value),
                                     disabled: U,
                                     className: `w-[150px] bg-transparent outline-none border-b-2 border-dotted text-center text-[18px]
-                      ${U ? (w[M.id]?.toLowerCase().trim() === M.answer.toLowerCase().trim() ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-gray-500 focus:border-[var(--theme-color-active)]"}`,
+                      ${U ? (w[M.id]?.toLowerCase().trim() === M.answer.toLowerCase().trim() ? "border-[var(--theme-success-border)] text-[var(--theme-success)] font-bold" : "border-[var(--theme-error-border)] text-[var(--theme-error)] font-bold") : "border-[var(--theme-muted)] focus:border-[var(--theme-color-active)]"}`,
                                   }),
                                   f.jsx(rn, {
                                     answer: M.answer,

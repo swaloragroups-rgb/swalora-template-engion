@@ -15,7 +15,7 @@ const rn = ({ answer: g, visible: d }) =>
         : f.jsx("span", {
             className: `
                 inline-flex items-center px-2.5 py-0.5
-                bg-[var(--theme-primary)] text-white text-[12px] font-bold
+                bg-[var(--theme-primary)] text-[var(--theme-on-primary)] text-[12px] font-bold
                 rounded-[4px] shrink-0 text-center
                 shadow-sm select-none
             `,
@@ -113,12 +113,12 @@ const rn = ({ answer: g, visible: d }) =>
                 return f.jsxs(
                   "div",
                   {
-                    className: `relative bg-white rounded-xl shadow-sm border border-gray-100\r
+                    className: `relative bg-[var(--theme-bgcolor)] rounded-xl shadow-sm border border-[var(--theme-border-subtle)]\r
                               flex flex-col items-center justify-center py-7 px-5`,
                     children: [
                       f.jsx("div", {
                         className: `absolute -top-3 -left-3\r
-                                w-7 h-7 rounded-full bg-[var(--theme-color)] text-white\r
+                                w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)]\r
                                 flex items-center justify-center\r
                                 font-extrabold text-xs shadow`,
                         children: W.id,

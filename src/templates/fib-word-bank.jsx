@@ -59,12 +59,12 @@ const VA = () => {
                 }),
               f.jsxs("div", {
                 className:
-                  "bg-white border border-slate-200 rounded-xl p-6 md:p-8 max-w-5xl mx-auto text-sm sm:text-base md:text-lg leading-relaxed shadow-sm",
+                  "bg-[var(--theme-bgcolor)] border border-[var(--theme-border)] rounded-xl p-6 md:p-8 max-w-5xl mx-auto text-sm sm:text-base md:text-lg leading-relaxed shadow-sm",
                 children: [
                   p &&
                     f.jsx("h3", {
                       className:
-                        "text-center font-bold text-xl md:text-2xl mb-4 text-gray-900",
+                        "text-center font-bold text-xl md:text-2xl mb-4 text-[var(--theme-text-strong)]",
                       children: p,
                     }),
                   f.jsx("div", {
@@ -86,7 +86,7 @@ const VA = () => {
                             className: "flex items-center gap-1 py-1 px-1",
                             children: [
                               f.jsxs("span", {
-                                className: "font-semibold text-gray-600",
+                                className: "font-semibold text-[var(--theme-text-secondary)]",
                                 children: ["(", F + 1, ")"],
                               }),
                               f.jsxs("div", {
@@ -103,7 +103,7 @@ const VA = () => {
                                                     bg-transparent
                                                     outline-none font-bold
                                                     transition-colors
-                                                    ${A ? (H ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-gray-500 focus:border-[var(--theme-color)]"}
+                                                    ${A ? (H ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-[var(--theme-muted)] focus:border-[var(--theme-color)]"}
                                                 `,
                                   }),
                                   f.jsx(rn, {

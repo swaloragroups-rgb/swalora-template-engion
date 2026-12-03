@@ -54,7 +54,7 @@ const xN = ({ data: g }) => {
             children: [
               f.jsx("div", {
                 className:
-                  "w-[120px] h-[120px] bg-white rounded-xl p-2 shadow-sm border border-gray-100 flex items-center justify-center",
+                  "w-[120px] h-[120px] bg-[var(--theme-bgcolor)] rounded-xl p-2 shadow-sm border border-[var(--theme-border-subtle)] flex items-center justify-center",
                 children: f.jsx("img", {
                   src: C,
                   alt: "Clue",
@@ -94,7 +94,7 @@ const xN = ({ data: g }) => {
           });
         };
       return f.jsxs("div", {
-        className: "min-h-screen flex flex-col bg-white",
+        className: "min-h-screen flex flex-col bg-[var(--theme-bgcolor)]",
         style: { fontFamily: "'Poppins', sans-serif" },
         children: [
           f.jsxs("div", {
@@ -105,7 +105,7 @@ const xN = ({ data: g }) => {
                 className: "mb-8 text-center",
                 children: f.jsx("h2", {
                   className: "text-[var(--theme-text)] font-bold text-[26px]",
-                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
+                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
               f.jsxs("div", {
@@ -113,7 +113,7 @@ const xN = ({ data: g }) => {
                 children: [
                   f.jsx("div", {
                     className:
-                      "absolute left-1/2 top-0 bottom-0 w-px bg-gray-200 hidden md:block",
+                      "absolute left-1/2 top-0 bottom-0 w-px bg-[var(--theme-surface-muted)] hidden md:block",
                     style: { transform: "translateX(-0.5px)" },
                   }),
                   H.map((M) =>
@@ -129,7 +129,7 @@ const xN = ({ data: g }) => {
                             children: [
                               f.jsx("div", {
                                 className:
-                                  "w-8 h-8 shrink-0 bg-[var(--theme-primary)] text-white rounded-full flex items-center justify-center font-bold text-lg shadow-sm",
+                                  "w-8 h-8 shrink-0 bg-[var(--theme-primary)] text-[var(--theme-on-primary)] rounded-full flex items-center justify-center font-bold text-lg shadow-sm",
                                 children: M.id,
                               }),
                               L(M.id, "left", M.left),

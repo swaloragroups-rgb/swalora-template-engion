@@ -35,7 +35,7 @@ const gN = () => {
             children: [
               f.jsx("h2", {
                 className: "text-xl md:text-2xl font-semibold mb-8",
-                children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
+                children: f.jsxs(f.Fragment, { children: [(window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: window.QUIZ_DATA.titlePrefix }), g.title] }),
               }),
               f.jsx("div", {
                 className: "max-w-4xl mx-auto flex flex-col gap-6",
@@ -73,7 +73,7 @@ const gN = () => {
                       py-1
                       outline-none
                       text-lg
-                      ${b ? (z ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-gray-400 focus:border-[var(--theme-color)]"}
+                      ${b ? (z ? "border-[var(--theme-success-border)] text-[var(--theme-success)]" : "border-[var(--theme-error-border)] text-[var(--theme-error)]") : "border-[var(--theme-border-strong)] focus:border-[var(--theme-color)]"}
                     `,
                             }),
                             f.jsx(rn, {

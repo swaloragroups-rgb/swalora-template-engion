@@ -27,7 +27,7 @@ const IA = ({ data: g }) => {
         K = U.every((H) => H.trim() !== ""),
         F = p.slice(b * v, (b + 1) * v);
       return f.jsxs("div", {
-        className: "min-h-screen flex flex-col bg-white",
+        className: "min-h-screen flex flex-col bg-[var(--theme-bgcolor)]",
         style: { fontFamily: "'Poppins', sans-serif" },
         children: [
           f.jsxs("div", {
@@ -38,7 +38,7 @@ const IA = ({ data: g }) => {
                 className: "mb-8 text-center",
                 children: f.jsx("h2", {
                   className: "text-[var(--theme-text)] font-bold text-[24px]",
-                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
+                  children: f.jsxs(f.Fragment, { children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-[var(--theme-on-primary)] text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), d] }),
                 }),
               }),
               f.jsx("div", {
@@ -50,7 +50,7 @@ const IA = ({ data: g }) => {
                   return f.jsxs(
                     "div",
                     {
-                      className: `flex flex-col md:flex-row items-center gap-8 p-6 rounded-2xl border border-gray-100 bg-[var(--theme-bgcolor)]/40 shadow-sm ${j ? "md:flex-row-reverse" : ""}`,
+                      className: `flex flex-col md:flex-row items-center gap-8 p-6 rounded-2xl border border-[var(--theme-border-subtle)] bg-[var(--theme-bgcolor)]/40 shadow-sm ${j ? "md:flex-row-reverse" : ""}`,
                       children: [
                         f.jsxs("div", {
                           className:
@@ -95,7 +95,7 @@ const IA = ({ data: g }) => {
                         }),
                         f.jsx("div", {
                           className:
-                            "w-[180px] h-[120px] shrink-0 bg-white rounded-xl p-2 shadow-sm border border-gray-100 flex items-center justify-center overflow-hidden",
+                            "w-[180px] h-[120px] shrink-0 bg-[var(--theme-bgcolor)] rounded-xl p-2 shadow-sm border border-[var(--theme-border-subtle)] flex items-center justify-center overflow-hidden",
                           children: f.jsx("img", {
                             src: H.image,
                             alt: "Clue",
