@@ -34,7 +34,7 @@ window.QUIZ_DATA = {
 
     listen_and_play: {
         titlePrefix: "A",
-        "type": "listen-and-play",
+        type: "listen-and-play",
         "title": "Listen and learn the words",
         "words": [
             {
@@ -1959,4 +1959,17 @@ window.QUIZ_DATA = {
     };
 
     window.QUIZ_DATA = walk(window.QUIZ_DATA);
+
+    // The prefix is rendered as its own badge. Remove copied prefixes such as
+    // "A." or "D." from titles so they are never displayed twice.
+    Object.values(window.QUIZ_DATA).forEach((templateData) => {
+        if (!templateData || typeof templateData !== "object") return;
+        const prefix = String(templateData.titlePrefix || "").trim();
+        if (!prefix || typeof templateData.title !== "string") return;
+        const escapedPrefix = prefix.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        templateData.title = templateData.title.replace(
+            new RegExp(`^\\s*${escapedPrefix}\\s*[.)]\\s*`, "i"),
+            "",
+        );
+    });
 })();

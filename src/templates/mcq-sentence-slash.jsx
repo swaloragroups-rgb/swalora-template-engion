@@ -123,11 +123,6 @@ const NA = () => {
               className:
                 "text-[20px] sm:text-[22px] md:text-[26px] font-semibold text-gray-800",
               children: [((g?.titlePrefix || window.QUIZ_DATA?.titlePrefix) && f.jsx("span", { className: "inline-flex items-center justify-center w-7 h-7 rounded-full bg-[var(--theme-color)] text-white text-xs font-bold mr-2 align-middle", children: g?.titlePrefix || window.QUIZ_DATA?.titlePrefix })), 
-                f.jsx("span", {
-                  className:
-                    "text-[var(--theme-color)] font-bold bg-[var(--theme-primary-soft)] px-3 py-1 rounded-full mr-3 text-sm",
-                  children: "A.",
-                }),
                 g.title,
               ],
             }),
