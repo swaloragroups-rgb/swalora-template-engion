@@ -628,7 +628,7 @@ window.QUIZ_DATA = {
 
     fib_with_table: {
         titlePrefix: "D",
-        backgroundImage: "NULL",
+        backgroundImage: "./images/image.png",
         title: "D. Write the naming words in the correct columns.",
         wordBank: [
             "parrot", "lion", "monkey", "child", "mall",
@@ -659,7 +659,7 @@ window.QUIZ_DATA = {
 
     fib_with_InLine: {
         titlePrefix: "A",
-        backgroundImage: "NULL",
+        backgroundImage: "./images/image.png",
         title: "Complete. Use the opposites of the words in brackets.",
         wordBox: ["has", "have", "Can"],
         questions: [
@@ -1906,10 +1906,28 @@ window.QUIZ_DATA = {
 // from /public during development and from the generated dist/ deployment.
 (() => {
     const scriptUrl = document.currentScript?.src || window.location.href;
+    const availableImages = ["1.png", "2.png", "3.png", "4.png", "image.png"];
     const mediaPrefixes = ["./images/", "images/", "./audio/", "audio/"];
 
+    function fallbackImage(fileName) {
+        let hash = 0;
+        for (const character of fileName) hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
+        return availableImages[hash % availableImages.length];
+    }
+
     const resolveMedia = (value) => {
-        if (typeof value !== "string" || !mediaPrefixes.some((prefix) => value.startsWith(prefix))) {
+        if (typeof value !== "string" || value === "") return value;
+
+        const isImagePath = /\.(png|jpe?g|gif|webp|svg)$/i.test(value);
+        if (isImagePath) {
+            const requestedFile = value.split(/[\\/]/).pop();
+            const imageFile = availableImages.includes(requestedFile)
+                ? requestedFile
+                : fallbackImage(requestedFile || value);
+            return new URL(`./images/${imageFile}`, scriptUrl).href;
+        }
+
+        if (!mediaPrefixes.some((prefix) => value.startsWith(prefix))) {
             return value;
         }
         return new URL(value, scriptUrl).href;
